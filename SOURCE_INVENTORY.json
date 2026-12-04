@@ -1,0 +1,2845 @@
+{
+  "legacy": {
+    "filename": "Amazon_KDP_Studio_v5.4.1_RC-next.8_Marked_Contours(1).zip",
+    "sha256": "a815830dab25651b6cc9b4e9d93ce6a42c8ea9110bd12a59bf5e043112f931c8",
+    "entries": 479,
+    "files": [
+      {
+        "path": "Amazon_KDP_Studio_v5.3/baseline/Amazon_KDP_Prompt_Studio_Pro_v5.2_Intro_Studio.zip",
+        "bytes": 814489,
+        "crc32": "88e1ab92"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/baseline/P01_BASELINE.json",
+        "bytes": 11213,
+        "crc32": "c15dc541"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/baseline/v4.2_stable_original.html",
+        "bytes": 380278,
+        "crc32": "f012ff43"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/baseline/v5.0_stable_original.html",
+        "bytes": 384227,
+        "crc32": "02d94248"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/BASELINE_SHA256.json",
+        "bytes": 34859,
+        "crc32": "a803eedd"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/BUILD_MANIFEST.json",
+        "bytes": 2360,
+        "crc32": "169c49f2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/CHANGELOG.md",
+        "bytes": 7580,
+        "crc32": "421b834a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/DEVELOPMENT_STATE.json",
+        "bytes": 22807,
+        "crc32": "7e9d6655"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/ARCHITECTURE.md",
+        "bytes": 888,
+        "crc32": "927ac905"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F011_BASELINE.log",
+        "bytes": 2594,
+        "crc32": "cdc08dd1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F011_FIELD.log",
+        "bytes": 451,
+        "crc32": "1289bf99"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F011_REGRESSION.log",
+        "bytes": 7123,
+        "crc32": "cd299ee3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F02_BASELINE.log",
+        "bytes": 2594,
+        "crc32": "cdc08dd1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F02_FIELD.log",
+        "bytes": 582,
+        "crc32": "c93213f5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F02_P06.log",
+        "bytes": 540,
+        "crc32": "6bd53278"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F02_PROJECT.log",
+        "bytes": 841,
+        "crc32": "4b808b81"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/F02_UNITS.log",
+        "bytes": 3688,
+        "crc32": "c9d0357e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/FINAL_AUDIT_AR.md",
+        "bytes": 13542,
+        "crc32": "2aa376d7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/full-browser.log",
+        "bytes": 259,
+        "crc32": "212fc1b2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/independent.json",
+        "bytes": 1113,
+        "crc32": "b53bfbb7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/p04_regression_p03_browser_isolated.py.log",
+        "bytes": 627,
+        "crc32": "2b71f9b4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/p06_browser_isolated.py.log",
+        "bytes": 548,
+        "crc32": "e9b7fb1d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/p07_browser_isolated.py.log",
+        "bytes": 376,
+        "crc32": "7fd1a62f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/p09_browser_isolated.py.log",
+        "bytes": 309,
+        "crc32": "bb899e73"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/r01_drafts_browser.py.log",
+        "bytes": 225,
+        "crc32": "fd7b9d75"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/r02_browser.py.log",
+        "bytes": 1037,
+        "crc32": "faee60ca"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/r04-retest.log",
+        "bytes": 943,
+        "crc32": "8b504861"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/final-audit/units.log",
+        "bytes": 7184,
+        "crc32": "709a804f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/HOTFIX541_REPORT.md",
+        "bytes": 265,
+        "crc32": "20e13cf6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/KCQ_TEST_RELEASE.md",
+        "bytes": 1606,
+        "crc32": "54ba8c0f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/licenses/R02_LATO_OFL.txt",
+        "bytes": 5377,
+        "crc32": "05306156"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/licenses/R02_NOTO_CORE_OFL.txt",
+        "bytes": 5302,
+        "crc32": "e87b0f5a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/licenses/R02_NOTO_MONO_OFL.txt",
+        "bytes": 5306,
+        "crc32": "a7c8bcb7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P01_BASELINE.md",
+        "bytes": 2743,
+        "crc32": "e2e3c5ac"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P01_browser.log",
+        "bytes": 252,
+        "crc32": "0089527a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P01_original_checks.log",
+        "bytes": 810,
+        "crc32": "2d27c918"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P01_regression.log",
+        "bytes": 1821,
+        "crc32": "085a2ad6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P02_browser.log",
+        "bytes": 252,
+        "crc32": "b38ab7b5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P02_browser_isolated.log",
+        "bytes": 470,
+        "crc32": "7739b4c6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P02_character_tests.log",
+        "bytes": 914,
+        "crc32": "eab2e95d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P02_original_checks.log",
+        "bytes": 810,
+        "crc32": "2d27c918"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P02_regression.log",
+        "bytes": 1733,
+        "crc32": "ecf379c2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P03_browser_isolated.log",
+        "bytes": 619,
+        "crc32": "1f0005b5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P03_original_checks.log",
+        "bytes": 810,
+        "crc32": "2d27c918"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P03_p02_browser.log",
+        "bytes": 470,
+        "crc32": "7739b4c6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P03_p02_character.log",
+        "bytes": 914,
+        "crc32": "eab2e95d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P03_preservation.log",
+        "bytes": 880,
+        "crc32": "3c008283"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P03_regression.log",
+        "bytes": 1837,
+        "crc32": "ed2ab40f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_browser_isolated.log",
+        "bytes": 557,
+        "crc32": "6ac3a7da"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_original_checks.log",
+        "bytes": 810,
+        "crc32": "2d27c918"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_p02_browser.log",
+        "bytes": 470,
+        "crc32": "7739b4c6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_p02_character.log",
+        "bytes": 914,
+        "crc32": "eab2e95d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_p03_browser.log",
+        "bytes": 619,
+        "crc32": "1f0005b5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_preservation.log",
+        "bytes": 237,
+        "crc32": "e7dbc504"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_regression.log",
+        "bytes": 1882,
+        "crc32": "d6dad01e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P04_story_tests.log",
+        "bytes": 831,
+        "crc32": "8b088e3a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_browser_isolated.log",
+        "bytes": 870,
+        "crc32": "121f1160"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_independent_pdf.log",
+        "bytes": 641,
+        "crc32": "55fb4dc1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_original_checks.log",
+        "bytes": 810,
+        "crc32": "2d27c918"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_p02_browser.log",
+        "bytes": 470,
+        "crc32": "7739b4c6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_p02_character.log",
+        "bytes": 914,
+        "crc32": "eab2e95d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_p03_browser.log",
+        "bytes": 619,
+        "crc32": "1f0005b5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_p04_browser.log",
+        "bytes": 557,
+        "crc32": "6ac3a7da"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_p04_story.log",
+        "bytes": 831,
+        "crc32": "8b088e3a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_preservation.log",
+        "bytes": 129,
+        "crc32": "2e64194a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_regression.log",
+        "bytes": 2028,
+        "crc32": "f312ac4e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P05_templates.log",
+        "bytes": 139,
+        "crc32": "f76a5bd1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_BROWSER_TEST_LOG.txt",
+        "bytes": 540,
+        "crc32": "6bd53278"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_FINAL_PRESERVATION_LOG.txt",
+        "bytes": 136,
+        "crc32": "b286b67d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_FINAL_STATIC_LOG.txt",
+        "bytes": 2945,
+        "crc32": "de6dd167"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_FULL_BROWSER_LOG.txt",
+        "bytes": 252,
+        "crc32": "4cfe23be"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_PRESERVATION_LOG.txt",
+        "bytes": 109,
+        "crc32": "611bb501"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_REGRESSION_LOG.txt",
+        "bytes": 4829,
+        "crc32": "9a94124e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_regression_P02.log",
+        "bytes": 470,
+        "crc32": "7739b4c6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_regression_P03.log",
+        "bytes": 619,
+        "crc32": "1f0005b5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_regression_P04.log",
+        "bytes": 557,
+        "crc32": "6ac3a7da"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_regression_P05.log",
+        "bytes": 870,
+        "crc32": "121f1160"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_TEST_REPORT.md",
+        "bytes": 13145,
+        "crc32": "a5364266"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P06_VISUAL_DEMO_LOG.txt",
+        "bytes": 379,
+        "crc32": "8e8190fc"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P07_BROWSER_LOG.txt",
+        "bytes": 368,
+        "crc32": "fcbba827"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P07_ENGINE_LOG.txt",
+        "bytes": 1884,
+        "crc32": "528ba71b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P07_PRESERVATION_LOG.txt",
+        "bytes": 94,
+        "crc32": "8fd1a814"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P07_REGRESSION_LOG.txt",
+        "bytes": 2995,
+        "crc32": "3f3376ed"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P08_BROWSER_LOG.txt",
+        "bytes": 772,
+        "crc32": "343271e3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P08_ENGINE_LOG.txt",
+        "bytes": 1884,
+        "crc32": "528ba71b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P08_P07_REGRESSION_LOG.txt",
+        "bytes": 368,
+        "crc32": "fcbba827"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P08_PRESERVATION_LOG.txt",
+        "bytes": 294,
+        "crc32": "ed5ca1ac"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P08_STATIC_LOG.txt",
+        "bytes": 3143,
+        "crc32": "d010bc27"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_BROWSER_LOG.txt",
+        "bytes": 301,
+        "crc32": "8f5a4350"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_INDEPENDENT_LOG.txt",
+        "bytes": 221,
+        "crc32": "a4d7e8c2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_ORIGINAL_LOG.txt",
+        "bytes": 810,
+        "crc32": "2d27c918"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_P02_LOG.txt",
+        "bytes": 914,
+        "crc32": "eab2e95d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_P04_LOG.txt",
+        "bytes": 831,
+        "crc32": "8b088e3a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_P05_LOG.txt",
+        "bytes": 139,
+        "crc32": "f76a5bd1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_PRESERVATION_LOG.txt",
+        "bytes": 140,
+        "crc32": "649c2e61"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_STATIC_LOG.txt",
+        "bytes": 2486,
+        "crc32": "f7fb3b0d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P09_TEST_REPORT.md",
+        "bytes": 3269,
+        "crc32": "e8545cd8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P10_GUIDE.md",
+        "bytes": 1014,
+        "crc32": "bc2e7f28"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/P11_TEST_LOG.txt",
+        "bytes": 6235,
+        "crc32": "78e36205"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/book-svg-manifest.zip",
+        "bytes": 4968773,
+        "crc32": "52ca53b8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/digital.pdf",
+        "bytes": 1998960,
+        "crc32": "d6c4e12c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/free.pdf",
+        "bytes": 87907,
+        "crc32": "0d129286"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/manifest.json",
+        "bytes": 55461,
+        "crc32": "d1279a2e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/print-page-1.png",
+        "bytes": 73581,
+        "crc32": "10f31b82"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/print-page-14.png",
+        "bytes": 13491,
+        "crc32": "ea846b6a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/print-page-56.png",
+        "bytes": 4536,
+        "crc32": "976c17d0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f011/print.pdf",
+        "bytes": 1121494,
+        "crc32": "77ed4464"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f02/back.png",
+        "bytes": 1100657,
+        "crc32": "84275cf4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f02/digital-test.pdf",
+        "bytes": 11092126,
+        "crc32": "ac69915d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f02/field-full-wrap-preview.png",
+        "bytes": 662993,
+        "crc32": "133e2272"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f02/field-full-wrap.pdf",
+        "bytes": 3050875,
+        "crc32": "6357aa14"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f02/front.png",
+        "bytes": 5315513,
+        "crc32": "e89a9c7c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/f02/full-wrap-test.pdf",
+        "bytes": 123463,
+        "crc32": "e59a436c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/hotfix/ownership-book.pdf",
+        "bytes": 333944,
+        "crc32": "15f30a84"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/hotfix/ownership-pdf.png",
+        "bytes": 59365,
+        "crc32": "4adfb62d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/hotfix/ownership.svg",
+        "bytes": 13203,
+        "crc32": "d65f626d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/hotfix/project-check.txt",
+        "bytes": 841,
+        "crc32": "4b808b81"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/hotfix/source-check.txt",
+        "bytes": 2538,
+        "crc32": "58371692"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/hotfix/templates-check.txt",
+        "bytes": 139,
+        "crc32": "f76a5bd1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/hotfix/test-log.txt",
+        "bytes": 295,
+        "crc32": "cbb8bdae"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/bonus.png",
+        "bytes": 129464,
+        "crc32": "10f5f1fb"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/bonus.svg",
+        "bytes": 14151,
+        "crc32": "d95f3c1c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/certificate-edited.png",
+        "bytes": 708707,
+        "crc32": "9d91d03b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/certificate-edited.svg",
+        "bytes": 18087,
+        "crc32": "7f2aa6ed"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/certificate.png",
+        "bytes": 182039,
+        "crc32": "40f1e1cd"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/certificate.svg",
+        "bytes": 19284,
+        "crc32": "77cf1eae"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/color-test.png",
+        "bytes": 122226,
+        "crc32": "8d6e101d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/color-test.svg",
+        "bytes": 11971,
+        "crc32": "4510722b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/copyright.png",
+        "bytes": 101702,
+        "crc32": "a1f9ee37"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/copyright.svg",
+        "bytes": 6679,
+        "crc32": "4708928c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/dedication.png",
+        "bytes": 122274,
+        "crc32": "d04c82d1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/dedication.svg",
+        "bytes": 11328,
+        "crc32": "22622c15"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/gallery.jpg",
+        "bytes": 240797,
+        "crc32": "9493ad68"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/independent-vector-gallery.pdf",
+        "bytes": 241943,
+        "crc32": "be736391"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/ownership.png",
+        "bytes": 124254,
+        "crc32": "f9020736"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/ownership.svg",
+        "bytes": 12682,
+        "crc32": "5f194b27"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/thanks.png",
+        "bytes": 158070,
+        "crc32": "a89b68de"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/thanks.svg",
+        "bytes": 15082,
+        "crc32": "32a66d6b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/title.png",
+        "bytes": 173074,
+        "crc32": "1983019f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/title.svg",
+        "bytes": 14589,
+        "crc32": "42f2ec78"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/welcome.png",
+        "bytes": 170616,
+        "crc32": "567c1961"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p05/welcome.svg",
+        "bytes": 15703,
+        "crc32": "3485b869"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/character-comparison-demo.png",
+        "bytes": 127384,
+        "crc32": "125b5c50"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/full-wrap-clean.png",
+        "bytes": 267811,
+        "crc32": "8abbd785"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/full-wrap-cover.pdf",
+        "bytes": 90100,
+        "crc32": "b6cafaa0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/full-wrap-guide.png",
+        "bytes": 296226,
+        "crc32": "deadfb93"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/full-wrap-pdf-render.png",
+        "bytes": 1341,
+        "crc32": "8d40ad74"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/gallery.jpg",
+        "bytes": 115556,
+        "crc32": "70cddf36"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/original-cover-banner-demo.jpg",
+        "bytes": 50815,
+        "crc32": "5f83c29d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/original-design-back.png",
+        "bytes": 497392,
+        "crc32": "c755c643"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/original-design-front.png",
+        "bytes": 532895,
+        "crc32": "32719326"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/bonus.png",
+        "bytes": 129464,
+        "crc32": "10f5f1fb"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/bonus.svg",
+        "bytes": 14151,
+        "crc32": "e99b44a1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/certificate-edited.png",
+        "bytes": 708707,
+        "crc32": "9d91d03b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/certificate-edited.svg",
+        "bytes": 18087,
+        "crc32": "58ccecf2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/certificate.png",
+        "bytes": 182039,
+        "crc32": "40f1e1cd"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/certificate.svg",
+        "bytes": 19284,
+        "crc32": "4e04af9d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/color-test.png",
+        "bytes": 122226,
+        "crc32": "8d6e101d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/color-test.svg",
+        "bytes": 11971,
+        "crc32": "e20916ae"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/copyright.png",
+        "bytes": 101702,
+        "crc32": "a1f9ee37"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/copyright.svg",
+        "bytes": 6679,
+        "crc32": "2c85fdd2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/dedication.png",
+        "bytes": 122274,
+        "crc32": "d04c82d1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/dedication.svg",
+        "bytes": 11328,
+        "crc32": "2f81090b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/ownership.png",
+        "bytes": 124254,
+        "crc32": "f9020736"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/ownership.svg",
+        "bytes": 12682,
+        "crc32": "e11646bf"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/thanks.png",
+        "bytes": 158070,
+        "crc32": "a89b68de"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/thanks.svg",
+        "bytes": 15082,
+        "crc32": "79114500"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/title.png",
+        "bytes": 173074,
+        "crc32": "1983019f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/title.svg",
+        "bytes": 14589,
+        "crc32": "fb3d12de"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/welcome.png",
+        "bytes": 170616,
+        "crc32": "567c1961"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/regression-p05/welcome.svg",
+        "bytes": 15703,
+        "crc32": "40bec887"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/showcase-banner.jpg",
+        "bytes": 13220,
+        "crc32": "929e6e71"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/showcase-before-after.png",
+        "bytes": 21947,
+        "crc32": "d00688e4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p06/showcase-spread.png",
+        "bytes": 93952,
+        "crc32": "05fb1d33"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p08/digital.pdf",
+        "bytes": 904189,
+        "crc32": "24d58edc"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p08/freebie.pdf",
+        "bytes": 12328,
+        "crc32": "4886a00e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p08/print-art.png",
+        "bytes": 3328,
+        "crc32": "81d3e94c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p08/print-matter.png",
+        "bytes": 50697,
+        "crc32": "d7a38858"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p08/print.pdf",
+        "bytes": 333308,
+        "crc32": "fa913983"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p08/vector-freebie.pdf",
+        "bytes": 9859,
+        "crc32": "4239559f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p09/external-font-inspection.json",
+        "bytes": 823,
+        "crc32": "07979ff8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p09/external-font-test.pdf",
+        "bytes": 759,
+        "crc32": "a1983d8a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p09/independent-inspection.json",
+        "bytes": 13068,
+        "crc32": "c7cbeb74"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p09/sample-quality-report.json",
+        "bytes": 47760,
+        "crc32": "3306473e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p10/synthetic-backup.zip",
+        "bytes": 1823,
+        "crc32": "8f214660"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/p10/test-log.txt",
+        "bytes": 5613,
+        "crc32": "2932996b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r02/certificate-pdf.png",
+        "bytes": 125706,
+        "crc32": "585d8a49"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r02/ownership-pdf.png",
+        "bytes": 79274,
+        "crc32": "9509ba35"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r02/ownership.svg",
+        "bytes": 29069,
+        "crc32": "74f25ace"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r02/print-report.json",
+        "bytes": 12207,
+        "crc32": "2a895bb9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r02/r02-book.pdf",
+        "bytes": 473291,
+        "crc32": "cac07afc"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r02/welcome-fallback-pdf.png",
+        "bytes": 94834,
+        "crc32": "79f2a2fa"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/digital-report.json",
+        "bytes": 11105,
+        "crc32": "5c2db617"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/digital.pdf",
+        "bytes": 831581,
+        "crc32": "72b83b31"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/freebie-report.json",
+        "bytes": 1315,
+        "crc32": "09f9cbaa"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/freebie.pdf",
+        "bytes": 12328,
+        "crc32": "4886a00e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/print-art.png",
+        "bytes": 3328,
+        "crc32": "81d3e94c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/print-matter.png",
+        "bytes": 47073,
+        "crc32": "f14237cd"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/print-report.json",
+        "bytes": 11320,
+        "crc32": "970133d7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/print.pdf",
+        "bytes": 260705,
+        "crc32": "5ab820e9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/uniform-print.pdf",
+        "bytes": 258185,
+        "crc32": "8c114bd3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/previews/r04/vector-freebie.pdf",
+        "bytes": 9859,
+        "crc32": "4239559f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/browser_acceptance.log",
+        "bytes": 1009,
+        "crc32": "7e9f68c1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/check-project.log",
+        "bytes": 841,
+        "crc32": "4b808b81"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/COZY_FULL_ACCEPTANCE.txt",
+        "bytes": 1619,
+        "crc32": "c725d206"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/H01_H10_ACCEPTANCE.md",
+        "bytes": 2521,
+        "crc32": "618e63b2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/hotfix_browser.log",
+        "bytes": 5719,
+        "crc32": "feb11239"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/p02_character.cjs.log",
+        "bytes": 914,
+        "crc32": "eab2e95d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/p04_story.cjs.log",
+        "bytes": 831,
+        "crc32": "8b088e3a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/p05_templates.cjs.log",
+        "bytes": 139,
+        "crc32": "f76a5bd1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/p09_independent.cjs.log",
+        "bytes": 221,
+        "crc32": "a4d7e8c2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/p10_data.cjs.log",
+        "bytes": 359,
+        "crc32": "da7dd2c6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/p11_integration.cjs.log",
+        "bytes": 131,
+        "crc32": "403fa664"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/r01_page_queue.cjs.log",
+        "bytes": 274,
+        "crc32": "f4ec8c4e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/r01_recovery.cjs.log",
+        "bytes": 600,
+        "crc32": "0076aec4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/README.md",
+        "bytes": 1116,
+        "crc32": "06aa2bff"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/TITLE_LONG_TRACE_ACCEPTANCE.txt",
+        "bytes": 1471,
+        "crc32": "3fb54bc2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/TITLE_TRACE_ACCEPTANCE.txt",
+        "bytes": 1801,
+        "crc32": "55d2a151"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/v54_r05_browser.log",
+        "bytes": 5782,
+        "crc32": "b700f105"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/v54_r06_browser.log",
+        "bytes": 225,
+        "crc32": "7175dfab"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/production-repair/v54_r07_browser.log",
+        "bytes": 5782,
+        "crc32": "948153c9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/PROMPT_ENGINEERING.md",
+        "bytes": 539,
+        "crc32": "77222072"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R01_DRAFTS.log",
+        "bytes": 224,
+        "crc32": "9f139b04"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R01_GUIDE.md",
+        "bytes": 3249,
+        "crc32": "68d5cd95"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R01_HOTFIX.log",
+        "bytes": 302,
+        "crc32": "59158693"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R01_REGRESSION.log",
+        "bytes": 7041,
+        "crc32": "91a57faa"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R02_BROWSER.log",
+        "bytes": 1029,
+        "crc32": "658aecd8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R02_R01_DRAFTS.log",
+        "bytes": 217,
+        "crc32": "8e9e87e9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R02_REGRESSION.log",
+        "bytes": 6755,
+        "crc32": "25f67022"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R04_BASELINE.log",
+        "bytes": 2547,
+        "crc32": "13496ba1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R04_BROWSER.log",
+        "bytes": 936,
+        "crc32": "14959363"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R04_DRAFTS.log",
+        "bytes": 217,
+        "crc32": "8e9e87e9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R04_INDEPENDENT.log",
+        "bytes": 477,
+        "crc32": "0762ba1e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R04_PROJECT.log",
+        "bytes": 841,
+        "crc32": "4b808b81"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R04_R02.log",
+        "bytes": 1029,
+        "crc32": "658aecd8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R04_UNITS.log",
+        "bytes": 3493,
+        "crc32": "181badbf"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/R06_QR_LICENSE.txt",
+        "bytes": 12034,
+        "crc32": "76fdf5fc"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/README_original.md",
+        "bytes": 4342,
+        "crc32": "e0560df1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/references/2.webp",
+        "bytes": 73094,
+        "crc32": "6d4856ba"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/references/3.webp",
+        "bytes": 92232,
+        "crc32": "c1090a6d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/references/4.webp",
+        "bytes": 77954,
+        "crc32": "844dab6c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/references/IMG_8840.jpeg",
+        "bytes": 338228,
+        "crc32": "6eb2914b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/references/IMG_8841.jpeg",
+        "bytes": 200252,
+        "crc32": "ef9892fd"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/references/Screenshot 2026-12-02 073922.webp",
+        "bytes": 93272,
+        "crc32": "f2da5fe4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT.md",
+        "bytes": 6089,
+        "crc32": "d80dacbb"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_F011.md",
+        "bytes": 6499,
+        "crc32": "ec933693"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_F01_previous.md",
+        "bytes": 4541,
+        "crc32": "4893ee57"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_HOTFIX.md",
+        "bytes": 4176,
+        "crc32": "c1cbb156"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P01.md",
+        "bytes": 3107,
+        "crc32": "3f80cb7c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P02.md",
+        "bytes": 3606,
+        "crc32": "6d4d9f2c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P03.md",
+        "bytes": 5207,
+        "crc32": "40e306e3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P04.md",
+        "bytes": 9678,
+        "crc32": "d8e10a37"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P05.md",
+        "bytes": 8965,
+        "crc32": "7126e109"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P07.md",
+        "bytes": 2465,
+        "crc32": "5cd730b4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P08.md",
+        "bytes": 6683,
+        "crc32": "946ec907"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P10.md",
+        "bytes": 3597,
+        "crc32": "03c3ee7a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_P11.md",
+        "bytes": 1706,
+        "crc32": "b6235416"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_R01.md",
+        "bytes": 8776,
+        "crc32": "e9df8264"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_R02.md",
+        "bytes": 3199,
+        "crc32": "556d6511"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_R03_base.md",
+        "bytes": 324,
+        "crc32": "40b8821d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/TEST_REPORT_v5.2.md",
+        "bytes": 236,
+        "crc32": "a67b0b0c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/USER_GUIDE_AR.md",
+        "bytes": 989,
+        "crc32": "0ec5020c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R01_REPORT.md",
+        "bytes": 538,
+        "crc32": "e388d32e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R03_REPORT.md",
+        "bytes": 344,
+        "crc32": "48768aa5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R04_REPORT.md",
+        "bytes": 263,
+        "crc32": "836080c0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R05_REPORT.md",
+        "bytes": 1858,
+        "crc32": "d3828870"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R05_TEST.log",
+        "bytes": 146,
+        "crc32": "6803d6f7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R06_REPORT.md",
+        "bytes": 234,
+        "crc32": "ac533b19"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R06_TEST.log",
+        "bytes": 507,
+        "crc32": "107bded0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R07_REPORT.md",
+        "bytes": 4908,
+        "crc32": "bbe8f6c3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/docs/V54_R07_TEST.log",
+        "bytes": 787,
+        "crc32": "e5d65fb8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/index.html",
+        "bytes": 39425,
+        "crc32": "4ac53dce"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/core/app.js",
+        "bytes": 4159,
+        "crc32": "4220af13"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/core/model.js",
+        "bytes": 3095,
+        "crc32": "5a13b4de"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/core/storage.js",
+        "bytes": 2140,
+        "crc32": "d0e540dc"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/docs/ROADMAP.md",
+        "bytes": 752,
+        "crc32": "b69aaea9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/docs/TEST_REPORT.md",
+        "bytes": 3153,
+        "crc32": "8503ae2d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/engines/page.js",
+        "bytes": 11940,
+        "crc32": "2e12efe0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/engines/print.js",
+        "bytes": 9038,
+        "crc32": "860bf532"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/engines/quality.js",
+        "bytes": 12820,
+        "crc32": "85b6e37c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/engines/release.js",
+        "bytes": 8251,
+        "crc32": "137c2a6b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/engines/story.js",
+        "bytes": 6215,
+        "crc32": "86a098f7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/engines/visual.js",
+        "bytes": 6238,
+        "crc32": "ef2c2dc2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/knowledge/bank.js",
+        "bytes": 53466,
+        "crc32": "703b23e8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/README.md",
+        "bytes": 415,
+        "crc32": "232897de"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/browser_test.py",
+        "bytes": 1438,
+        "crc32": "5cc2d756"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/external_inspection_test.py",
+        "bytes": 956,
+        "crc32": "c99c46d5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/inspect_print.py",
+        "bytes": 1687,
+        "crc32": "ca5aaef7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/local_acceptance.py",
+        "bytes": 4473,
+        "crc32": "78e9ad84"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/model.test.cjs",
+        "bytes": 919,
+        "crc32": "e042427a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/page.test.cjs",
+        "bytes": 1895,
+        "crc32": "63a86975"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/page_browser_test.py",
+        "bytes": 1362,
+        "crc32": "67693d9b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/print.test.cjs",
+        "bytes": 2990,
+        "crc32": "fc8a8dd0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/print_browser_test.py",
+        "bytes": 5584,
+        "crc32": "c87f96a9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/quality.test.cjs",
+        "bytes": 2711,
+        "crc32": "35790a99"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/quality_browser_test.py",
+        "bytes": 2635,
+        "crc32": "0f8897ae"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/release.test.cjs",
+        "bytes": 1818,
+        "crc32": "c27e2a3d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/release_browser_test.py",
+        "bytes": 3377,
+        "crc32": "dd3245eb"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/storage_browser_test.py",
+        "bytes": 1243,
+        "crc32": "2efa6dc5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/story.test.cjs",
+        "bytes": 1687,
+        "crc32": "564de39d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/studio_browser_test.py",
+        "bytes": 1379,
+        "crc32": "999a719c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/visual.test.cjs",
+        "bytes": 5573,
+        "crc32": "a743152b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tests/visual_browser_test.py",
+        "bytes": 1141,
+        "crc32": "9e535294"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/integration-reference/tools/inspect_external.py",
+        "bytes": 3455,
+        "crc32": "565aab22"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/app.js",
+        "bytes": 433421,
+        "crc32": "f0315a7a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/core/advanced-data.js",
+        "bytes": 20411,
+        "crc32": "af31601d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/core/backup-manager.js",
+        "bytes": 9217,
+        "crc32": "146a5d9a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/core/error-manager.js",
+        "bytes": 1243,
+        "crc32": "ae83ba22"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/core/migration-manager.js",
+        "bytes": 878,
+        "crc32": "15c2d0eb"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/core/storage-manager.js",
+        "bytes": 2369,
+        "crc32": "eab5fe78"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/advanced-tracker.js",
+        "bytes": 11644,
+        "crc32": "aee58c12"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/aplus-gift.js",
+        "bytes": 20300,
+        "crc32": "0eb9bde6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/book-manifest.js",
+        "bytes": 7045,
+        "crc32": "a5def0d0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/character-intelligence.js",
+        "bytes": 14238,
+        "crc32": "5f416fee"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/cover-composer-r03.js",
+        "bytes": 17935,
+        "crc32": "5d456b2f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/cover-typography-r04.js",
+        "bytes": 10223,
+        "crc32": "663a01b8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/interior-production-r05.js",
+        "bytes": 5892,
+        "crc32": "3c992aae"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/kcq-artwork.js",
+        "bytes": 4793,
+        "crc32": "e9271989"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/kcq-pdf-reader.js",
+        "bytes": 6146,
+        "crc32": "c5233d05"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/kcq-publication.js",
+        "bytes": 5571,
+        "crc32": "26d2ee56"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/kcq-rules.js",
+        "bytes": 2282,
+        "crc32": "68af60bf"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/knowledge-hub.js",
+        "bytes": 18415,
+        "crc32": "884246a4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/knowledge-xlsx.js",
+        "bytes": 8251,
+        "crc32": "137c2a6b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/premium-matter.js",
+        "bytes": 45840,
+        "crc32": "ea3eb155"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/premium-page.js",
+        "bytes": 997252,
+        "crc32": "a0727f05"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/premium-vector-pdf.js",
+        "bytes": 6245,
+        "crc32": "3a57f183"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/print-pdf-local.js",
+        "bytes": 3663,
+        "crc32": "fb5a932f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/print-production.js",
+        "bytes": 34061,
+        "crc32": "85669e69"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/print-svg-local.js",
+        "bytes": 6957,
+        "crc32": "b09177a7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/production-export-r06.js",
+        "bytes": 3244,
+        "crc32": "888a1f51"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/professional-cover.js",
+        "bytes": 16312,
+        "crc32": "4dff73ae"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/professional-showcase.js",
+        "bytes": 25733,
+        "crc32": "d337aaa1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/qr-local-r06.js",
+        "bytes": 29402,
+        "crc32": "063545d1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/quality-evaluator.js",
+        "bytes": 7154,
+        "crc32": "233e53e4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/quality-gate-r07.js",
+        "bytes": 27339,
+        "crc32": "02e95c87"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/quality-intelligence.js",
+        "bytes": 14537,
+        "crc32": "335eaa7b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/quality-reader.js",
+        "bytes": 8378,
+        "crc32": "c723b4f7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/js/features/smart-story.js",
+        "bytes": 20833,
+        "crc32": "7100977d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/knowledge/KDP_OFFICIAL_RULES.json",
+        "bytes": 4726,
+        "crc32": "12753225"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/knowledge/KDP_PRINT_PROFILES.json",
+        "bytes": 585,
+        "crc32": "fe7d97ee"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/knowledge/KDP_RELEASE_GATE.json",
+        "bytes": 316,
+        "crc32": "fe0384a5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/knowledge/KDP_SOURCE_REGISTRY.json",
+        "bytes": 979,
+        "crc32": "3e1cd840"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/APLUS_GIFT_ACCEPTANCE.json",
+        "bytes": 10892,
+        "crc32": "6b6bd568"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/COVER_PROMPT_ACCEPTANCE.json",
+        "bytes": 1033,
+        "crc32": "404f945a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/DIGITAL_SMOOTHING_ACCEPTANCE.json",
+        "bytes": 3011,
+        "crc32": "d115869e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/FREE_AND_MATTER_SVG_ACCEPTANCE.json",
+        "bytes": 3774,
+        "crc32": "85aa0430"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/FREE_END_CAP_ACCEPTANCE.json",
+        "bytes": 5190,
+        "crc32": "4430b33d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/KDP_ACCEPTANCE_MATRIX.csv",
+        "bytes": 1991,
+        "crc32": "4ce71210"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/KDP_REQUIREMENTS_TRACEABILITY.csv",
+        "bytes": 2470,
+        "crc32": "1513cff4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/KDP_REQUIREMENTS_TRACEABILITY.json",
+        "bytes": 4224,
+        "crc32": "cd9f6dc3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/MARKED_CONTOURS_ACCEPTANCE.json",
+        "bytes": 5868,
+        "crc32": "bb1a50a8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/MARKETING_AND_LINE_TIPS_ACCEPTANCE.json",
+        "bytes": 12753,
+        "crc32": "1262e4a8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/NEXT_RC_2_CHECKPOINT.json",
+        "bytes": 10568,
+        "crc32": "9d65d84e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/NEXT_RC_3_CHECKPOINT.json",
+        "bytes": 5684,
+        "crc32": "1c943672"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/NEXT_RC_4_ROUND_CONTOURS.json",
+        "bytes": 3170,
+        "crc32": "d1117776"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/NEXT_RC_CHECKPOINT.json",
+        "bytes": 4443,
+        "crc32": "de27f4c1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/QUALITY_SMOOTHING_ACCEPTANCE.json",
+        "bytes": 4355,
+        "crc32": "a982ef6a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/qa/TEST_EXECUTION_REPORT.json",
+        "bytes": 2251,
+        "crc32": "2af2ec76"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/README.md",
+        "bytes": 12817,
+        "crc32": "9382879b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/styles/app.css",
+        "bytes": 7157,
+        "crc32": "f3104022"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/styles/utility.css",
+        "bytes": 27704,
+        "crc32": "c1180d8c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/aplus_gift_acceptance.py",
+        "bytes": 1491,
+        "crc32": "fe5ebd98"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/aplus_gift_scenario.js",
+        "bytes": 11646,
+        "crc32": "19e2498c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/browser_acceptance.py",
+        "bytes": 3792,
+        "crc32": "d893553e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/check-project.py",
+        "bytes": 1265,
+        "crc32": "1b19d9a1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/cover_mixed_direction_acceptance.py",
+        "bytes": 1521,
+        "crc32": "70ab4a40"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/cover_mixed_direction_scenario.js",
+        "bytes": 4722,
+        "crc32": "b3392ac7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/cozy_full_acceptance.py",
+        "bytes": 12133,
+        "crc32": "1b0d7400"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/digital_smoothing_acceptance.py",
+        "bytes": 5594,
+        "crc32": "e0f96b4f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/digital_smoothing_scenario.js",
+        "bytes": 3627,
+        "crc32": "b3b8a124"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/f011_field_browser.py",
+        "bytes": 6871,
+        "crc32": "95d5baba"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/f02_field_browser.py",
+        "bytes": 10195,
+        "crc32": "ba947ee1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/free_smoothing_acceptance.py",
+        "bytes": 6162,
+        "crc32": "452abdc2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/free_smoothing_scenario.js",
+        "bytes": 5286,
+        "crc32": "aafcc4e0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/h01_h10_chromium.py",
+        "bytes": 16008,
+        "crc32": "58ad1406"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/hotfix_browser.py",
+        "bytes": 4648,
+        "crc32": "5f3e8dcc"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/kcq_offline_acceptance.py",
+        "bytes": 3668,
+        "crc32": "b73c7584"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/kcq_offline_scenario.js",
+        "bytes": 12459,
+        "crc32": "6f3f184a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/kcq_rules.cjs",
+        "bytes": 1439,
+        "crc32": "cec4dde8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p02_browser_isolated.py",
+        "bytes": 3287,
+        "crc32": "5fa152b7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p02_character.cjs",
+        "bytes": 4931,
+        "crc32": "040a3526"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p03_browser_isolated.py",
+        "bytes": 6464,
+        "crc32": "41bf6747"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p04_browser_isolated.py",
+        "bytes": 6832,
+        "crc32": "e4938cb9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p04_regression_p02_browser_isolated.py",
+        "bytes": 3316,
+        "crc32": "786a95eb"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p04_regression_p03_browser_isolated.py",
+        "bytes": 6493,
+        "crc32": "e5ce198f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p04_story.cjs",
+        "bytes": 7004,
+        "crc32": "9e74f9a6"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p05_browser_isolated.py",
+        "bytes": 10369,
+        "crc32": "ff526e0c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p05_regression_p04_browser_isolated.py",
+        "bytes": 6930,
+        "crc32": "4d7c7580"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p05_regression_p04_regression_p02_browser_isolated.py",
+        "bytes": 3414,
+        "crc32": "8704c7c1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p05_regression_p04_regression_p03_browser_isolated.py",
+        "bytes": 6591,
+        "crc32": "6c3b9460"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p05_templates.cjs",
+        "bytes": 1242,
+        "crc32": "9fd4ba2d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p06_browser_isolated.py",
+        "bytes": 9549,
+        "crc32": "75c5a3bb"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p06_regression_p02.py",
+        "bytes": 3489,
+        "crc32": "a06e5287"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p06_regression_p03.py",
+        "bytes": 6666,
+        "crc32": "fbdc84db"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p06_regression_p04.py",
+        "bytes": 7005,
+        "crc32": "64e29a00"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p06_regression_p05.py",
+        "bytes": 10459,
+        "crc32": "ac3f1d5d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p06_visual_demo.py",
+        "bytes": 6205,
+        "crc32": "177dc3c4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p07_browser_isolated.py",
+        "bytes": 4308,
+        "crc32": "6158c078"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p08_browser_isolated.py",
+        "bytes": 8263,
+        "crc32": "4463287f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p09_browser_isolated.py",
+        "bytes": 4613,
+        "crc32": "9c31f348"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p09_independent.cjs",
+        "bytes": 2056,
+        "crc32": "71f819b5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p10_data.cjs",
+        "bytes": 3719,
+        "crc32": "2db35b99"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/p11_integration.cjs",
+        "bytes": 2302,
+        "crc32": "e52483b4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/r01_drafts_browser.py",
+        "bytes": 2976,
+        "crc32": "accd979c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/r01_page_queue.cjs",
+        "bytes": 2429,
+        "crc32": "dbb7bdc1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/r01_recovery.cjs",
+        "bytes": 7508,
+        "crc32": "acdd3814"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/r02_browser.py",
+        "bytes": 11315,
+        "crc32": "c3064d0b"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/r04_browser.py",
+        "bytes": 10329,
+        "crc32": "e6f3b62d"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/regression_baseline.py",
+        "bytes": 3496,
+        "crc32": "ca66f6c9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/round_contours_acceptance.py",
+        "bytes": 6637,
+        "crc32": "9a782184"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/round_contours_scenario.js",
+        "bytes": 7543,
+        "crc32": "927ff616"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/v54_r05_browser.py",
+        "bytes": 3703,
+        "crc32": "64d82be3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/v54_r06_browser.py",
+        "bytes": 6556,
+        "crc32": "49fc71c9"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tests/v54_r07_browser.py",
+        "bytes": 9611,
+        "crc32": "3742950f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/tools/inspect_external.py",
+        "bytes": 3549,
+        "crc32": "36145315"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/cairo-variable.ttf",
+        "bytes": 599548,
+        "crc32": "7890cea7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-01.woff2",
+        "bytes": 23528,
+        "crc32": "8694c268"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-02.woff2",
+        "bytes": 17196,
+        "crc32": "2a374306"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-03.woff2",
+        "bytes": 8104,
+        "crc32": "063bcf1c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-04.woff2",
+        "bytes": 30896,
+        "crc32": "5ff0e1ff"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-05.woff2",
+        "bytes": 33820,
+        "crc32": "621dee0c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-06.woff2",
+        "bytes": 16648,
+        "crc32": "960ecee1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-07.woff2",
+        "bytes": 4576,
+        "crc32": "f6258cfe"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-08.woff2",
+        "bytes": 8852,
+        "crc32": "db5ffab4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-09.woff2",
+        "bytes": 29732,
+        "crc32": "919b2794"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-10.woff2",
+        "bytes": 1640,
+        "crc32": "5b0c03ef"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-11.woff2",
+        "bytes": 11624,
+        "crc32": "106a876f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-12.woff2",
+        "bytes": 31432,
+        "crc32": "810bbf11"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-13.woff2",
+        "bytes": 6836,
+        "crc32": "ac699d5a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-14.woff2",
+        "bytes": 8872,
+        "crc32": "be06b224"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-15.woff2",
+        "bytes": 5888,
+        "crc32": "e3e9a9ab"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-16.woff2",
+        "bytes": 39252,
+        "crc32": "13326644"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-17.woff2",
+        "bytes": 5432,
+        "crc32": "17a9b11f"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-18.woff2",
+        "bytes": 7816,
+        "crc32": "23eec6ef"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-19.woff2",
+        "bytes": 39084,
+        "crc32": "fc2e98b2"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-20.woff2",
+        "bytes": 5484,
+        "crc32": "bfa32014"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-21.woff2",
+        "bytes": 7748,
+        "crc32": "856f8989"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-22.woff2",
+        "bytes": 10256,
+        "crc32": "42ae99a5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-23.woff2",
+        "bytes": 8932,
+        "crc32": "5a0a306e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-24.woff2",
+        "bytes": 9996,
+        "crc32": "762fef19"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-25.woff2",
+        "bytes": 9024,
+        "crc32": "c9ee18a8"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-26.woff2",
+        "bytes": 10584,
+        "crc32": "8ac752a7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-27.woff2",
+        "bytes": 9448,
+        "crc32": "c81c1b8c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-28.woff2",
+        "bytes": 9900,
+        "crc32": "e031b6df"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/google-29.woff2",
+        "bytes": 8940,
+        "crc32": "f0c71f17"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/fonts/kdp-fonts.css",
+        "bytes": 18319,
+        "crc32": "f7f5e2a5"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/bidi-1.0.3.min.js",
+        "bytes": 12148,
+        "crc32": "26662180"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/cairo-data.js",
+        "bytes": 799425,
+        "crc32": "1cf00aae"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/fabric.min.js",
+        "bytes": 313283,
+        "crc32": "88087e94"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/fontkit-1.1.1.js",
+        "bytes": 758440,
+        "crc32": "59fb87bc"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/iconify-icon-2.1.0.js",
+        "bytes": 23739,
+        "crc32": "4899b6db"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/imagetracer.js",
+        "bytes": 19976,
+        "crc32": "5c0404b1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/jsQR.js",
+        "bytes": 256885,
+        "crc32": "f9242fcd"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/jszip-3.10.1.js",
+        "bytes": 97630,
+        "crc32": "d538c831"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/pdf-lib.min.js",
+        "bytes": 525099,
+        "crc32": "2d6a25da"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/pdfjs-core.js",
+        "bytes": 1032479,
+        "crc32": "22bb7e8c"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/pdfjs-worker.js",
+        "bytes": 2428370,
+        "crc32": "dc0c9e68"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/ph-icons.js",
+        "bytes": 19465,
+        "crc32": "2cd87454"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/qrcodejs-1.0.0.js",
+        "bytes": 19927,
+        "crc32": "4c5db902"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/js/xlsx-0.20.3.js",
+        "bytes": 951904,
+        "crc32": "b031dda1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/bidi-js-1.0.3.txt",
+        "bytes": 1071,
+        "crc32": "8aa7cb3a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/fabric.txt",
+        "bytes": 961,
+        "crc32": "6be7bc66"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/font-bangers.txt",
+        "bytes": 4479,
+        "crc32": "d421b5a4"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/font-cairo.txt",
+        "bytes": 4473,
+        "crc32": "bab6d88e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/font-fredoka.txt",
+        "bytes": 4388,
+        "crc32": "58462992"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/font-jetbrainsmono.txt",
+        "bytes": 4399,
+        "crc32": "ac2b57e1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/font-poppins.txt",
+        "bytes": 4385,
+        "crc32": "1cd85f33"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/font-tajawal.txt",
+        "bytes": 4464,
+        "crc32": "70f9a9c3"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/fontkit.txt",
+        "bytes": 1077,
+        "crc32": "11849551"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/iconify.txt",
+        "bytes": 1083,
+        "crc32": "1c0a1011"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/imagetracer.txt",
+        "bytes": 1211,
+        "crc32": "3e00ce6e"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/jsqr.txt",
+        "bytes": 11358,
+        "crc32": "753025d7"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/jszip.txt",
+        "bytes": 33753,
+        "crc32": "79ab3710"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/pdf-lib.txt",
+        "bytes": 1070,
+        "crc32": "1bc3b3e1"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/pdfjs.txt",
+        "bytes": 10174,
+        "crc32": "1ea3b7b0"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/phosphor.txt",
+        "bytes": 1071,
+        "crc32": "413ae182"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/qrcodejs.txt",
+        "bytes": 1111,
+        "crc32": "2776812a"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/tailwind.txt",
+        "bytes": 1071,
+        "crc32": "0a0227bf"
+      },
+      {
+        "path": "Amazon_KDP_Studio_v5.3/vendor/licenses/xlsx.txt",
+        "bytes": 11355,
+        "crc32": "a4a274d9"
+      }
+    ]
+  },
+  "r03": {
+    "filename": "KDP_Codex_Full_Repair_Package_R03(1).zip",
+    "sha256": "8cc3625d32b919a86614848540fd58736bc2772cc3be2421a1ce00b0f604a2c5",
+    "entries": 28,
+    "files": [
+      {
+        "path": "ACCEPTANCE_TEST_MATRIX.md",
+        "bytes": 11037,
+        "crc32": "250b39be"
+      },
+      {
+        "path": "BASELINE_REVIEW.md",
+        "bytes": 4345,
+        "crc32": "f105a054"
+      },
+      {
+        "path": "BUG_REGISTER.json",
+        "bytes": 29892,
+        "crc32": "aa9bfeab"
+      },
+      {
+        "path": "DETAILED_AUDIT_REPORT.md",
+        "bytes": 25715,
+        "crc32": "9dde179e"
+      },
+      {
+        "path": "EVIDENCE_INDEX.md",
+        "bytes": 1384,
+        "crc32": "d70f8d1f"
+      },
+      {
+        "path": "MASTER_REPAIR_PROMPT.md",
+        "bytes": 8545,
+        "crc32": "9c495c18"
+      },
+      {
+        "path": "PROMPT_SYNC_SPEC.md",
+        "bytes": 5305,
+        "crc32": "7dbefef0"
+      },
+      {
+        "path": "README_AR.md",
+        "bytes": 1930,
+        "crc32": "13b2ca04"
+      },
+      {
+        "path": "REGRESSION_CHECKLIST.md",
+        "bytes": 4042,
+        "crc32": "69e3d298"
+      },
+      {
+        "path": "REPAIR_ROADMAP.md",
+        "bytes": 5838,
+        "crc32": "71734421"
+      },
+      {
+        "path": "USAGE_OPTIMIZATION_PROTOCOL.md",
+        "bytes": 7580,
+        "crc32": "990815b0"
+      },
+      {
+        "path": "USER_GUIDE_BLUEPRINT_AR.md",
+        "bytes": 5128,
+        "crc32": "19d81830"
+      },
+      {
+        "path": "UX_HELP_GUIDE_SPEC.md",
+        "bytes": 4769,
+        "crc32": "ea699389"
+      },
+      {
+        "path": "VECTOR_REPAIR_SPEC.md",
+        "bytes": 5995,
+        "crc32": "2334716a"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 042923.webp",
+        "bytes": 68798,
+        "crc32": "672c0c3a"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 053010.webp",
+        "bytes": 78402,
+        "crc32": "fa178185"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 161952.webp",
+        "bytes": 36642,
+        "crc32": "cce0e953"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 162019.webp",
+        "bytes": 39054,
+        "crc32": "578f7475"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 162701.webp",
+        "bytes": 32332,
+        "crc32": "264d9f5a"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 162932.webp",
+        "bytes": 49998,
+        "crc32": "7f033675"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 163335.webp",
+        "bytes": 166394,
+        "crc32": "516514be"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 164254.webp",
+        "bytes": 202896,
+        "crc32": "60a297c0"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 171240.webp",
+        "bytes": 172526,
+        "crc32": "973e9130"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 173757.webp",
+        "bytes": 157526,
+        "crc32": "bb656484"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 173849.webp",
+        "bytes": 167558,
+        "crc32": "d82a82e8"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 174909.webp",
+        "bytes": 179004,
+        "crc32": "caae6833"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 175148.webp",
+        "bytes": 41716,
+        "crc32": "4bc9aa9c"
+      },
+      {
+        "path": "evidence/Screenshot 2026-12-04 175504.webp",
+        "bytes": 2636,
+        "crc32": "7cbbdac0"
+      }
+    ]
+  },
+  "alpha": {
+    "filename": "KDP_Studio_v6_Alpha01.zip",
+    "sha256": "c806aec792546140e1a348718f4b2d732f5e758ea2a54f85b5ee5ceca2d1321b",
+    "entries": 48,
+    "files": [
+      {
+        "path": "KDP_Studio_v6_Alpha01/README_AR.md",
+        "bytes": 3373,
+        "crc32": "8be7121d"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/app/core.js",
+        "bytes": 10472,
+        "crc32": "3774539b"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/app/ui.css",
+        "bytes": 4584,
+        "crc32": "98bbf2f3"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/app/ui.js",
+        "bytes": 23672,
+        "crc32": "74c7aa46"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/DEVELOPMENT_STATE.json",
+        "bytes": 837,
+        "crc32": "b9a84d5f"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/MASTER_PLAN_AR.md",
+        "bytes": 5558,
+        "crc32": "c56fd3ff"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/REQUIREMENTS_TRACEABILITY.json",
+        "bytes": 39253,
+        "crc32": "2a00c751"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/SOURCE_REVIEW_AR.md",
+        "bytes": 4723,
+        "crc32": "0bc3a715"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/alpha01-identity.png",
+        "bytes": 170221,
+        "crc32": "b7ca932d"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/alpha01-knowledge.png",
+        "bytes": 125442,
+        "crc32": "1cd1df7a"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/browser-tests.log",
+        "bytes": 1864,
+        "crc32": "d2e1ba29"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/core-tests.log",
+        "bytes": 294,
+        "crc32": "7c3c9680"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/file-browser-blocked.log",
+        "bytes": 1864,
+        "crc32": "d2e1ba29"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/docs/isolated-browser.log",
+        "bytes": 317,
+        "crc32": "ef1e5cd3"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/index.html",
+        "bytes": 1000,
+        "crc32": "36d4dc65"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/ACCEPTANCE_TEST_MATRIX.md",
+        "bytes": 11037,
+        "crc32": "250b39be"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/BASELINE_REVIEW.md",
+        "bytes": 4345,
+        "crc32": "f105a054"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/BUG_REGISTER.json",
+        "bytes": 29892,
+        "crc32": "aa9bfeab"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/DETAILED_AUDIT_REPORT.md",
+        "bytes": 25715,
+        "crc32": "9dde179e"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/EVIDENCE_INDEX.md",
+        "bytes": 1384,
+        "crc32": "d70f8d1f"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/MASTER_REPAIR_PROMPT.md",
+        "bytes": 8545,
+        "crc32": "9c495c18"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/PROMPT_SYNC_SPEC.md",
+        "bytes": 5305,
+        "crc32": "7dbefef0"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/README_AR.md",
+        "bytes": 1930,
+        "crc32": "13b2ca04"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/REGRESSION_CHECKLIST.md",
+        "bytes": 4042,
+        "crc32": "69e3d298"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/REPAIR_ROADMAP.md",
+        "bytes": 5838,
+        "crc32": "71734421"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/USAGE_OPTIMIZATION_PROTOCOL.md",
+        "bytes": 7580,
+        "crc32": "990815b0"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/USER_GUIDE_BLUEPRINT_AR.md",
+        "bytes": 5128,
+        "crc32": "19d81830"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/UX_HELP_GUIDE_SPEC.md",
+        "bytes": 4769,
+        "crc32": "ea699389"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/VECTOR_REPAIR_SPEC.md",
+        "bytes": 5995,
+        "crc32": "2334716a"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 042923.webp",
+        "bytes": 68798,
+        "crc32": "672c0c3a"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 053010.webp",
+        "bytes": 78402,
+        "crc32": "fa178185"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 161952.webp",
+        "bytes": 36642,
+        "crc32": "cce0e953"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 162019.webp",
+        "bytes": 39054,
+        "crc32": "578f7475"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 162701.webp",
+        "bytes": 32332,
+        "crc32": "264d9f5a"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 162932.webp",
+        "bytes": 49998,
+        "crc32": "7f033675"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 163335.webp",
+        "bytes": 166394,
+        "crc32": "516514be"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 164254.webp",
+        "bytes": 202896,
+        "crc32": "60a297c0"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 171240.webp",
+        "bytes": 172526,
+        "crc32": "973e9130"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 173757.webp",
+        "bytes": 157526,
+        "crc32": "bb656484"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 173849.webp",
+        "bytes": 167558,
+        "crc32": "d82a82e8"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 174909.webp",
+        "bytes": 179004,
+        "crc32": "caae6833"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 175148.webp",
+        "bytes": 41716,
+        "crc32": "4bc9aa9c"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/R03/evidence/Screenshot 2026-12-04 175504.webp",
+        "bytes": 2636,
+        "crc32": "7cbbdac0"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/STATIC_SOURCE_INDEX.json",
+        "bytes": 174758,
+        "crc32": "6a03a3fc"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/legacy_inventory.json",
+        "bytes": 85854,
+        "crc32": "4e5c2658"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/reference/r03_inventory.json",
+        "bytes": 4405,
+        "crc32": "2526b673"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/tests/browser.py",
+        "bytes": 4800,
+        "crc32": "3429d534"
+      },
+      {
+        "path": "KDP_Studio_v6_Alpha01/tests/core.test.cjs",
+        "bytes": 2707,
+        "crc32": "652d0822"
+      }
+    ]
+  },
+  "market": {
+    "filename": "KDP_Market_Intelligence_v5.5_Plan.zip",
+    "sha256": "be152445af3f15fd3d34a6b92d7a066ecf5a983849e5b178be5968a3bd89fd9e",
+    "entries": 8,
+    "files": [
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/",
+        "bytes": 0,
+        "crc32": "00000000"
+      },
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/R03_USAGE_REFERENCE.md",
+        "bytes": 7580,
+        "crc32": "990815b0"
+      },
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/ACCEPTANCE_MATRIX.md",
+        "bytes": 3881,
+        "crc32": "d3f5a919"
+      },
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/SPEC_DATA_SCORING.md",
+        "bytes": 4365,
+        "crc32": "95e2aeaf"
+      },
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/README_AR.md",
+        "bytes": 860,
+        "crc32": "0a15507e"
+      },
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/RESEARCH_PROMPT_AR.md",
+        "bytes": 1824,
+        "crc32": "eb529e17"
+      },
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/START_CODEX_AR.md",
+        "bytes": 1353,
+        "crc32": "006b1bbd"
+      },
+      {
+        "path": "KDP_Market_Intelligence_v5.5_Plan/MASTER_PLAN_AR.md",
+        "bytes": 12252,
+        "crc32": "c29498bf"
+      }
+    ]
+  }
+}

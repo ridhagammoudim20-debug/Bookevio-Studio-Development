@@ -1,0 +1,189 @@
+{
+  "note": "One shared implementation owner per extension; linked baseline IDs preserve acceptance; no duplicate services.",
+  "groups": [
+    {
+      "origin": "NEW-01",
+      "group": "BFT",
+      "owner": "SeriesService / ProjectRepository",
+      "existingIds": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "r02Ids": [
+        "BFT-001",
+        "BFT-002",
+        "BFT-003",
+        "BFT-004",
+        "BFT-005",
+        "BFT-006",
+        "BFT-007",
+        "BFT-008"
+      ],
+      "start": "D03",
+      "gate": "D08"
+    },
+    {
+      "origin": "NEW-02",
+      "group": "PLB",
+      "owner": "PromptEngine / PromptRevisionStore",
+      "existingIds": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "r02Ids": [
+        "PLB-001",
+        "PLB-002",
+        "PLB-003",
+        "PLB-004",
+        "PLB-005",
+        "PLB-006",
+        "PLB-007",
+        "PLB-008"
+      ],
+      "start": "D04",
+      "gate": "D05"
+    },
+    {
+      "origin": "NEW-04",
+      "group": "CMP",
+      "owner": "ContentPlanner / KnowledgeHub / PromptEngine",
+      "existingIds": [
+        "V6-EVT-02",
+        "V6-PAI-03",
+        "V6-UX-03",
+        "V6-KHI-02",
+        "V6-VEC-02",
+        "V6-TPL-04",
+        "V6-PRT-03"
+      ],
+      "r02Ids": [
+        "CMP-001",
+        "CMP-002",
+        "CMP-003",
+        "CMP-004",
+        "CMP-005",
+        "CMP-006"
+      ],
+      "start": "D04",
+      "gate": "D05"
+    },
+    {
+      "origin": "NEW-06",
+      "group": "CLR",
+      "owner": "ArtworkEngine / AssetStore / SharedEditor",
+      "existingIds": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "r02Ids": [
+        "CLR-001",
+        "CLR-002",
+        "CLR-003",
+        "CLR-004",
+        "CLR-005",
+        "CLR-006",
+        "CLR-007"
+      ],
+      "start": "D05",
+      "gate": "D08"
+    },
+    {
+      "origin": "NEW-11",
+      "group": "LIC",
+      "owner": "AssetRepository / QualityGate / PublishingPackager",
+      "existingIds": [
+        "V6-FND-06",
+        "V6-KHI-06",
+        "V6-EVT-04",
+        "V6-MKT-03",
+        "V6-QA-02",
+        "V6-QA-03",
+        "REC-011"
+      ],
+      "r02Ids": [
+        "LIC-001",
+        "LIC-002",
+        "LIC-003",
+        "LIC-004",
+        "LIC-005",
+        "LIC-006"
+      ],
+      "start": "D02",
+      "gate": "D09"
+    },
+    {
+      "origin": "NEW-12",
+      "group": "JOB",
+      "owner": "JobRunner / Repository",
+      "existingIds": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "r02Ids": [
+        "JOB-001",
+        "JOB-002",
+        "JOB-003",
+        "JOB-004",
+        "JOB-005",
+        "JOB-006",
+        "JOB-007"
+      ],
+      "start": "D01",
+      "gate": "D08"
+    },
+    {
+      "origin": "NEW-13",
+      "group": "STO",
+      "owner": "Repository / AssetStore / FilePort",
+      "existingIds": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "r02Ids": [
+        "STO-001",
+        "STO-002",
+        "STO-003",
+        "STO-004",
+        "STO-005",
+        "STO-006",
+        "STO-007"
+      ],
+      "start": "D01",
+      "gate": "D09"
+    }
+  ]
+}

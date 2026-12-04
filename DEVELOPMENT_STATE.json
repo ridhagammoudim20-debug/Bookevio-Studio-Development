@@ -1,0 +1,31 @@
+{
+  "target": "Bookevio Studio v1.0 Portable Professional Edition",
+  "blueprintRevision": "R02",
+  "status": "BLUEPRINT_ONLY",
+  "currentBatch": "D00",
+  "implementation": "NOT_STARTED_NEW_REPOSITORY",
+  "releaseGate": "NO_GO",
+  "requirements": {
+    "legacy": 59,
+    "baseline": 51,
+    "r02": 49,
+    "total": 159,
+    "passed": 0
+  },
+  "next": "Complete D00 source audit, then implement D01 after gate; no code execution implied by this package.",
+  "deferred": [
+    "Desktop",
+    "Web/SaaS",
+    "cloud sync",
+    "direct AI API",
+    "Market Intelligence",
+    "unapproved NEW-03/05/07/08/09/10/14/15 additions"
+  ],
+  "tests": {
+    "referenceArchiveIntegrity": "PASS",
+    "newApplication": "NOT_RUN"
+  },
+  "blockers": [],
+  "artifacts": [],
+  "note": "Historical Alpha01 is reference only. All active test results NOT_RUN."
+}

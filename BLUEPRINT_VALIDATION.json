@@ -1,0 +1,50 @@
+{
+  "scope": "Documentation and packaging only; not application acceptance",
+  "checks": {
+    "original110IdsAndText": "PASS",
+    "uniqueIds": "PASS",
+    "testCoverageMapping": "PASS",
+    "allActiveTestsNotRun": "PASS",
+    "allIdsPresentInMaster": "PASS",
+    "referenceHashesAndArchiveCRC": "PASS"
+  },
+  "counts": {
+    "legacy": 59,
+    "baseline": 51,
+    "r02": 49,
+    "total": 159,
+    "tests": 159
+  },
+  "references": [
+    {
+      "key": "legacy",
+      "file": "Amazon_KDP_Studio_v5.4.1_RC-next.8_Marked_Contours(1).zip",
+      "sha256": "a815830dab25651b6cc9b4e9d93ce6a42c8ea9110bd12a59bf5e043112f931c8",
+      "crc": "PASS"
+    },
+    {
+      "key": "r03",
+      "file": "KDP_Codex_Full_Repair_Package_R03(1).zip",
+      "sha256": "8cc3625d32b919a86614848540fd58736bc2772cc3be2421a1ce00b0f604a2c5",
+      "crc": "PASS"
+    },
+    {
+      "key": "alpha",
+      "file": "KDP_Studio_v6_Alpha01.zip",
+      "sha256": "c806aec792546140e1a348718f4b2d732f5e758ea2a54f85b5ee5ceca2d1321b",
+      "crc": "PASS"
+    },
+    {
+      "key": "market",
+      "file": "KDP_Market_Intelligence_v5.5_Plan.zip",
+      "sha256": "be152445af3f15fd3d34a6b92d7a066ecf5a983849e5b178be5968a3bd89fd9e",
+      "crc": "PASS"
+    }
+  ],
+  "limitations": [
+    "No semantic audit of every legacy source file in R02; D00 required",
+    "No application code built or runtime tests performed",
+    "Proposed data contracts and performance budgets to be finalized in D00/D01",
+    "Tool compatibility is instruction format portability, not tested execution in Claude/IDE/Codex"
+  ]
+}

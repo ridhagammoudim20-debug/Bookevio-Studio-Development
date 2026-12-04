@@ -1,0 +1,3283 @@
+{
+  "product": "Bookevio Studio v1.0",
+  "revision": "R02",
+  "legacyCount": 59,
+  "baselineConsolidatedCount": 51,
+  "r02ExtensionCount": 49,
+  "total": 159,
+  "note": "All historical requirement IDs/text preserved. R02 extends shared components. All OPEN, no inherited test passes.",
+  "items": [
+    {
+      "id": "BUG-001",
+      "phase": "P02",
+      "requirement": "توحيد Character DNA والمعاينة والقائمة وموجهات العربية والإنجليزية؛ إزالة تضارب القط والجرو، وتوحيد نوع ورقة المرجع فردي/2×2/2×3/زوايا/تعابير/وضعيات.",
+      "acceptance": "تغيير نوع الشخصية ونوع الورقة ينعكس على كل المخرجات دون قيم قديمة؛ تحميل مرجع واعتماده وإعادة فتحه.",
+      "evidence": "161952,162019",
+      "status": "OPEN",
+      "newWorkstream": "Identity",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-BUG-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-001",
+      "phase": "P02",
+      "requirement": "مكتبة صور فردية للبطل كامل الجسم وحده دون قص أو إطار؛ وضعيات الترحيب والإشارة يميناً ويساراً وحمل لوحة والاحتفال والوداع والجلوس؛ رفع واعتماد الأصل الملون/أبيض وأسود/شفاف وربط SVG عند الملاءمة.",
+      "acceptance": "اختيار وضعية معتمدة في صفحة تمهيدية دون تغيير هوية البطل؛ حفظ واستعادة الأصول.",
+      "evidence": "161952,162019",
+      "status": "OPEN",
+      "newWorkstream": "Identity",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "UI-001",
+      "phase": "P02",
+      "requirement": "ألوان مميزة ثابتة للتصنيفات (الوجه، العين، الجسم، الملابس، الأحذية، الإكسسوارات وغيرها) مع علامة اختيار مستقلة؛ RTL وداكن وفاتح.",
+      "acceptance": "تمييز التصنيف والاختيار بصرياً دون الاعتماد على اللون وحده؛ لا تسرب لألوان الواجهة إلى الموجه.",
+      "evidence": "162701",
+      "status": "OPEN",
+      "newWorkstream": "Identity",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UI-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-002",
+      "phase": "P02",
+      "requirement": "استيراد وتصدير مكتبة الملامح JSON/CSV/XLSX؛ تصنيف وبحث وتعديل ودمج غير مدمر وتعيين أعمدة ومعاينة قبل الاستيراد.",
+      "acceptance": "Round-trip بالعربية والإنجليزية، تكرار ومعرفات ثابتة وملف غير صالح دون فقد البيانات.",
+      "evidence": "162932",
+      "status": "OPEN",
+      "newWorkstream": "Identity",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-003",
+      "phase": "P03",
+      "requirement": "مكتبة أحداث قابلة للاستيراد والتصدير والتصنيف الرئيسي والفرعي والوسوم؛ المنزل، الغابة، المدرسة، الشاطئ، الأنشطة الخارجية والمعاملات وغيرها؛ انتماء متعدد.",
+      "acceptance": "استيراد حدث جديد وتصفية حسب البيئة وحفظ التعديلات وإعادة الاستيراد.",
+      "evidence": "162932",
+      "status": "OPEN",
+      "newWorkstream": "Planning",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-003"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "INT-001",
+      "phase": "P03",
+      "requirement": "ربط اقتراحات الأحداث ببيئات المشاهد، اختيار بيئة أو عدة بيئات ومجموعات أحداث وتسلسل منطقي وانتقالات؛ حماية المشاهد المعتمدة عند التصفية.",
+      "acceptance": "التبديل منزل/غابة يحدث الاقتراحات فوراً؛ المشاهد المعتمدة لا تختفي أو تتكرر.",
+      "evidence": "162932",
+      "status": "OPEN",
+      "newWorkstream": "Planning",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-INT-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "UI-002",
+      "phase": "P04",
+      "requirement": "إعادة تنظيم الاستوديو الحديث R03 للصفحات التمهيدية والختامية، أقسام قابلة للطي، معاينة واحدة متزامنة، إعدادات حسب نوع الصفحة.",
+      "acceptance": "تعديل النص والزخرفة والكثافة والطبقات يظهر في المعاينة والتصدير.",
+      "evidence": "163335",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UI-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "ARCH-001",
+      "phase": "P04",
+      "requirement": "اعتماد الاستوديو الحديث حصراً وإلغاء واجهة القديم المستقلة؛ نقل الوظائف والقوالب المفيدة وترحيل المسودات دون حذف المحركات قبل فحص التبعيات.",
+      "acceptance": "استوديو واحد؛ ترحيل مشروع قديم واختبار جميع القوالب وعدم تكرار الصفحات.",
+      "evidence": "163335",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-ARCH-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-001",
+      "phase": "P05",
+      "requirement": "الغلاف: معاينة ثابتة كبيرة بجوار إعدادات ذات تمرير مستقل، أمامي/خلفي/full wrap، zoom/fit/fullscreen وإظهار حدود القص والكعب والهوامش.",
+      "acceptance": "التعديل والمعاينة في الوقت نفسه؛ مقارنة PDF مع المعاينة واختبار مقاسات مختلفة.",
+      "evidence": "164254",
+      "status": "OPEN",
+      "newWorkstream": "Cover",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D07",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-004",
+      "phase": "P05",
+      "requirement": "تحرير مباشر للغلاف: تحديد وسحب وتحجيم ومحاذاة وطبقات وقفل وإخفاء وتراجع؛ حفظ نموذج موحد؛ حماية الغلاف المرفوع الكامل من تراكب النص.",
+      "acceptance": "تحريك عنصر وتصدير ثم إعادة فتح مطابق؛ غلاف مرفوع بلا نص مكرر.",
+      "evidence": "164254",
+      "status": "OPEN",
+      "newWorkstream": "Cover",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-004"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D07",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-002",
+      "phase": "P06",
+      "requirement": "استوديو العينات: إعدادات، اختيار محتوى، أمثلة ملونة، تصميم ومعاينة، جودة وتصدير؛ رفع بانر وأمثلة وربطها بالأصول.",
+      "acceptance": "مسار واضح ومعاينة كاملة لكل الصفحات دون ازدواجية.",
+      "evidence": "171240",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "IMP-005",
+      "phase": "P06",
+      "requirement": "زر إنتاج عينة PDF تسويقية مستقلة بنقرة واحدة؛ قالب اختياري نحو 10 صفحات: غلاف وبانر ومميزات ومقارنة وأمثلة ملونة ورسومات فعلية واختبار ألوان وختام؛ قابلة للتعديل؛ حزمة A+ منفصلة.",
+      "acceptance": "PDF قابل للفتح ويضم الصور الفعلية بالترتيب؛ النقص الاختياري لا يمنع الإنتاج ويبلغ عنه.",
+      "evidence": "171240",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-005"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "KDP-001",
+      "phase": "P06",
+      "requirement": "تمييز Read Sample التلقائي عن PDF التسويقي المستقل وعن وحدات A+؛ لا تدع إمكانية رفع PDF كبديل رسمي؛ تحقق من القواعد الرسمية الحالية ومصدرها وتاريخها.",
+      "acceptance": "ملفات A+ بحسب الوحدات والصيغ الفعلية، لا ادعاء قبول أمازون، لا بيانات تسويقية مضللة.",
+      "evidence": "171240",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-KDP-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": []
+    },
+    {
+      "id": "BUG-002",
+      "phase": "P01",
+      "requirement": "معالجة السبب الجذري لتشوه SVG: النقاط والأطراف والوصلات والزوايا والدوائر والفراغات الداخلية والمنحنيات؛ تمييز خلل المصدر والتحويل والتصدير والعارض.",
+      "acceptance": "إعادة إنتاج العيوب المرفقة وإصلاحها على أصول حقيقية مع مقارنة قبل/بعد عند 800%.",
+      "evidence": "042923,053010",
+      "status": "OPEN",
+      "newWorkstream": "Artwork",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-BUG-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-006",
+      "phase": "P01",
+      "requirement": "محرك تصحيح هندسي موضعي موحد، يحافظ على شكل الرسم والهوية والمساحات المغلقة والزوايا والتفاصيل؛ عدم الاكتفاء بـ DPI أو smoothing شامل.",
+      "acceptance": "اختبارات دوائر ونهايات وT/Y junctions وزوايا وثقوب؛ رفض تصحيح يضر الأصل.",
+      "evidence": "042923,053010",
+      "status": "OPEN",
+      "newWorkstream": "Artwork",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-006"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": []
+    },
+    {
+      "id": "QA-001",
+      "phase": "P01",
+      "requirement": "فحص هندسي وبصري لكل SVG وصفحة PDF فعلية، تحديد مناطق العيوب وتقارير وأدلة تكبير متزامنة، تمييز vector/raster/hybrid.",
+      "acceptance": "تغطية موثقة لكل الأصول المشمولة؛ تحقق مستقل من PDF ومساراته.",
+      "evidence": "042923,053010",
+      "status": "OPEN",
+      "newWorkstream": "Artwork",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-QA-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-003",
+      "phase": "P07",
+      "requirement": "إعادة هندسة واجهة صانع الكتاب: ترتيب الصور أولاً، تبويبات المعالجة الجماعية، التصحيح، التكوين، المعاينة، الجودة، التصدير؛ لا محرر دائم.",
+      "acceptance": "تنقل بلا فقد بيانات، معاينة متطابقة مع PDF، استعمال عملي لكتاب كبير.",
+      "evidence": "173757",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-003"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "ARCH-002",
+      "phase": "P07",
+      "requirement": "محرك واحد ونموذج صفحات موحد للمعالجة والتحرير والتصدير، وضع سريع واحترافي من نفس البيانات، زر إنتاج وفحص تلقائي.",
+      "acceptance": "عدم تكرار معالجة أو صفحات؛ المخرجات تستعمل الإصدار المعتمد نفسه.",
+      "evidence": "173757",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-ARCH-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-004",
+      "phase": "P07",
+      "requirement": "شبكة مصغرات كبيرة افتراضية؛ سحب وإفلات وتحديد متعدد وحذف وتراجع واستبدال وترقيم؛ النقر المزدوج يفتح محرر نافذة فقط (بديل لمس/لوحة مفاتيح)؛ إغلاق النافذة يحفظ ثم يغلق.",
+      "acceptance": "ترتيب 100 رسمة؛ تحرير وحفظ وتحديث المصغرة وSVG وPDF؛ فشل الحفظ يبقي النافذة والمسودة؛ حماية التعديل اليدوي.",
+      "evidence": "173757",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-004"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-005",
+      "phase": "P08",
+      "requirement": "إعادة تصميم التتبع: لوحة مشاهد وجدول وتسلسل وخريطة كتاب مكتملة وحالات فارغة مفهومة؛ توضيح مصادر البيانات.",
+      "acceptance": "المشاهد والأصول الحقيقية تظهر مع الحالة؛ لا أرقام مجهولة المصدر.",
+      "evidence": "173849",
+      "status": "OPEN",
+      "newWorkstream": "Artwork",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-005"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": []
+    },
+    {
+      "id": "INT-002",
+      "phase": "P08",
+      "requirement": "ربط المرحلة 02 و06 و07 و08 تلقائياً؛ معرفات ثابتة للمشاهد والأصول والصفحات؛ عدم إعادة رفع الملفات أو إنشاء ترتيب مستقل.",
+      "acceptance": "إضافة/حذف/تعديل/ترتيب أصل ينعكس في التتبع دون حذف الحدث تلقائياً.",
+      "evidence": "173849",
+      "status": "OPEN",
+      "newWorkstream": "Artwork",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-INT-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": []
+    },
+    {
+      "id": "DATA-001",
+      "phase": "P00",
+      "requirement": "مصدر واحد لحساب الصفحات والأصول، مع خريطة طباعة ورقمي وعينة منفصلة؛ توضيح صفحات بيضاء واستكمال الحد الأدنى والغلاف المستقل.",
+      "acceptance": "عدد وترتيب الصفحات يطابق PDF الفعلي؛ بيان كل صفحة مضافة وسببها.",
+      "evidence": "173849",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-DATA-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "QA-002",
+      "phase": "P09",
+      "requirement": "فاحص ذكي تلقائي عند رفع/تعديل أي أصل أو إعداد مؤثر؛ فحص انتقائي ثم شامل عند التصدير؛ حالات ناجح/فشل/تحذير/لم يفحص/قديم/قيد الفحص/بشري.",
+      "acceptance": "تغيير ملف يبطل النتائج القديمة ويفحص المتأثر فقط؛ لا نجاح بلا دليل ولا اعتماد مع خطأ حرج.",
+      "evidence": "174909",
+      "status": "OPEN",
+      "newWorkstream": "QA",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-QA-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": []
+    },
+    {
+      "id": "INT-003",
+      "phase": "P09",
+      "requirement": "ربط منسق الجودة بكل المراحل ومحرك التصحيح الحالي؛ استدعاء الملفات المنتجة داخلياً دون إعادة رفع؛ الانتقال من الخطأ للصفحة.",
+      "acceptance": "تحديث تلقائي بعد تغيير المقاس أو الأصل أو الكعب أو SVG؛ منع نتائج مهام قديمة من الكتابة فوق الحديثة.",
+      "evidence": "174909",
+      "status": "OPEN",
+      "newWorkstream": "QA",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-INT-003"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-006",
+      "phase": "P09",
+      "requirement": "لوحة جودة واضحة: الحالة، المشاكل والإصلاحات، الفحص الفني، KDP، SEO، التقارير؛ عرض التغطية وتاريخ ونسخة القواعد ودرجة محسوبة بشفافية.",
+      "acceptance": "تقرير PDF/JSON واقعي؛ التفريق بين نتيجة فنية وقبول أمازون الخارجي.",
+      "evidence": "174909",
+      "status": "OPEN",
+      "newWorkstream": "QA",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-006"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-007",
+      "phase": "P00",
+      "requirement": "القائمة الجانبية العامة: كامل/أيقونات/مخفية، زر إظهار دائم، عرض قابل للتعديل ووضع تركيز يطوي صندوق الموجه؛ حفظ التفضيل RTL/LTR.",
+      "acceptance": "استعادة المساحة فعلياً دون إعادة تحميل أو ضياع تعديلات أو zoom.",
+      "evidence": "175148",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-007"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "BUG-003",
+      "phase": "P00",
+      "requirement": "نظام إشعارات موحد، اختفاء النجاح تلقائياً، إغلاق يدوي، إزالة التكرار، إنهاء إشعار المعالجة؛ مؤشر حفظ هادئ، تسجيل أخطاء الحفظ.",
+      "acceptance": "تعديلات متتابعة لا تراكم رسائل؛ فشل الحفظ ظاهر ولا يدعي نجاحاً.",
+      "evidence": "175504",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-BUG-003"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-007",
+      "phase": "P03",
+      "requirement": "زر توليد موجه قصة كاملة بعد الدفعات اعتماداً على DNA والأحداث المعتمدة؛ قصة ومشاهد عربية وإنجليزية بترميز UTF-8؛ خيارات النوع والمدة.",
+      "acceptance": "موجه من البيانات الفعلية؛ استيراد نتيجة AI خارجية وتصدير نص موحد دون ادعاء AI محلي.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Planning",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-007"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "INT-004",
+      "phase": "P03",
+      "requirement": "ربط القصة بمعرفات المشاهد والصفحات، تعليق صوتي وموجهات صور وحركة وكاميرا وبيانات YouTube اختيارية؛ إعادة التوليد عند تغير المصادر.",
+      "acceptance": "مطابقة IDs والتسلسل واللغتين؛ حفظ نصوص وموجهات وStoryboard JSON.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Planning",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-INT-004"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-008",
+      "phase": "P04",
+      "requirement": "قالب ترحيب اختياري: البطل كامل الجسم يشير إلى لوحة يعرف فيها باسمه ورحلته؛ الرفيق يعرف بنفسه في مساحة صغيرة ويتحدى القارئ أن يجده؛ نص ديناميكي AR/EN؛ أبيض وأسود أو ملون وفق المنتج.",
+      "acceptance": "لا وعد بوجود الرفيق بكل الصفحات دون تحقق؛ قالب قابل للتعديل ويصدر مرة واحدة؛ ربط الوضعيات.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-008"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "IMP-009",
+      "phase": "P01",
+      "requirement": "حلقة ذاتية تكشف العيوب ثم تصلح وتعيد الفحص عند 800% وتصعد باستراتيجية مناسبة عند الفشل؛ جميع الملفات والأصول والمخرجات؛ توقف آمن وحفظ أفضل نتيجة.",
+      "acceptance": "عيوب مرجعية متعددة + حالات سليمة؛ تغطية 100%، لا عيوب حرجة معلومة غير معالجة عند اعتماد النسخة؛ تقرير محاولات وأدلة.",
+      "evidence": "042923,053010",
+      "status": "OPEN",
+      "newWorkstream": "Artwork",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-IMP-009"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-001",
+      "phase": "P10",
+      "requirement": "قوالب المشاريع والسلاسل — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "نسخ انتقائي للهوية والقوالب دون نقل حالات قديمة؛ اختبار إنشاء جزء جديد.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "REC-002",
+      "phase": "P10",
+      "requirement": "مدير مكتبة الكتب — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "عرض المشاريع والحالة والتقدم والأرشفة دون تكرار مدير المشاريع.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-002"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "REC-003",
+      "phase": "P10",
+      "requirement": "حزمة النشر بنقرة واحدة — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "ZIP للمخرجات الفعلية والبيانات والعينة وA+ والقصة وQA والنسخة الاحتياطية؛ manifest وhashes.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-003"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-004",
+      "phase": "P09",
+      "requirement": "فاحص قابلية التلوين — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "قياس المساحات المغلقة وأصغر المناطق وكثافة الخطوط وفق العمر؛ درجات تقديرية معايرة.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "QA",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-004"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "REC-005",
+      "phase": "P09",
+      "requirement": "اتساق الشخصية — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "فصل تطابق DNA النصي عن البصري؛ مراجعة بشرية عند غياب نموذج رؤية موثوق.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "QA",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-005"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-006",
+      "phase": "P09",
+      "requirement": "الرفيق المخفي — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "حالة لكل مشهد وموضع اختياري وصفحة حلول؛ لا ادعاء اكتشاف دون دليل.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "QA",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-006"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-007",
+      "phase": "P04",
+      "requirement": "الأنشطة الإضافية — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "قوالب متاهة ووصل نقاط وفروق وظلال ورسم البطل؛ تحقق الحلول وعدم توليد نشاط خاطئ.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-007"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-008",
+      "phase": "P04",
+      "requirement": "صفحة الترويج للسلسلة — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "ربط أغلفة الكتب الفعلية وحالة النشر؛ نص صادق وقابل للتعديل.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-008"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-009",
+      "phase": "P10",
+      "requirement": "هوية الناشر الموحدة — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "شعار وألوان وخطوط وقوالب ونصوص قانونية قابلة لإعادة الاستخدام.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-009"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "REC-010",
+      "phase": "P07",
+      "requirement": "استيراد دفعات ذكي — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "مطابقة scene IDs ثم الأسماء، شاشة مراجعة التعارضات دون ربط تخميني صامت.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-010"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": [
+        "BFT",
+        "JOB"
+      ]
+    },
+    {
+      "id": "REC-011",
+      "phase": "P00",
+      "requirement": "تاريخ إصدارات الأصول — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "أصل غير قابل للتغيير ونقاط استعادة ونسخ مصححة وتعديل يدوي وحدود تخزين.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-011"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "PLB",
+        "LIC",
+        "STO"
+      ]
+    },
+    {
+      "id": "REC-012",
+      "phase": "P10",
+      "requirement": "كشف التكرار بين الكتب — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "توسيع exact/perceptual fingerprints مع استثناء القوالب المشتركة ومراجعة التشابه.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-012"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "REC-013",
+      "phase": "P10",
+      "requirement": "معالج إنشاء كتاب جديد — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "مدخلات موحدة موزعة على المراحل؛ عدم إعادة إدخال البيانات.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-013"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "REC-014",
+      "phase": "P10",
+      "requirement": "وضع سريع شامل — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "تفعيل القوالب والأتمتة في نفس المحركات مع نقاط تحقق.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Publishing",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-014"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "REC-015",
+      "phase": "P00",
+      "requirement": "استعادة المشروع — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "اختبار إغلاق مفاجئ وامتلاء التخزين وفشل الكتابة وترحيل البيانات واستعادة ZIP.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-015"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "STO"
+      ]
+    },
+    {
+      "id": "REC-016",
+      "phase": "P00",
+      "requirement": "توحيد عرض المراحل — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "حصر STAGE_RENDERERS وإزالة wrapping المكرر بعد اختبار التبعيات.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-016"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-017",
+      "phase": "P00",
+      "requirement": "منسق تحديث مركزي — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "events/versioning/invalidation، منع حلقات التحديث والتعارض.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-017"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "JOB"
+      ]
+    },
+    {
+      "id": "REC-018",
+      "phase": "P00",
+      "requirement": "مصدر بيانات موحد — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "IDs وschema migration وmanifest مشترك، حفظ توافق النسخ القديمة.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-018"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "STO"
+      ]
+    },
+    {
+      "id": "REC-019",
+      "phase": "P07",
+      "requirement": "توحيد المعاينة والتصدير — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "نفس خطة الصفحة ونفس الإصدار؛ تحقق PDF مستقل.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Assembly",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-019"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-020",
+      "phase": "P11",
+      "requirement": "تنظيف الكود الميت — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "حذف بعد إثبات عدم الاستعمال واختبارات regression فقط.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Integration",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-020"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D10",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-021",
+      "phase": "P11",
+      "requirement": "تحديث التوثيق — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "دليل عربي/إنجليزي وتشغيل file:// بدون إنترنت أو خادم.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Integration",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-021"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D10",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-022",
+      "phase": "P11",
+      "requirement": "اختبار قبول متصفح شامل — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "اختبار E2E على مشروعين واقعيين، أدلة وملفات فعلية، لا نجاح مفترض.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Integration",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-022"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D10",
+      "r02Extensions": []
+    },
+    {
+      "id": "REC-023",
+      "phase": "P01",
+      "requirement": "اختبارات هندسية مرجعية دائمة — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
+      "acceptance": "fixtures مصطنعة وحقيقية لكل فئات التشوهات وnegative controls وPDF عند 800%.",
+      "evidence": "",
+      "status": "OPEN",
+      "newWorkstream": "Artwork",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-REC-023"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": []
+    },
+    {
+      "id": "BUG-004",
+      "phase": "P00",
+      "requirement": "مزامنة الموجهات حسب المشروع والكتاب والمرحلة والعنصر وإصدار البيانات؛ عزل التعديلات اليدوية ومنع تسرب موجه قديم أو نتيجة async متأخرة.",
+      "acceptance": "اختبار مشروعين قط وجرو، تبديل سريع، تغيير العنوان والهوية والمقاس والصفحة واللغة، تعديل يدوي ثم تبديل وعودة؛ النسخ والتنزيل يطابقان السياق والإصدار، لا بيانات قديمة.",
+      "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-BUG-004"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "PLB"
+      ]
+    },
+    {
+      "id": "UX-008",
+      "phase": "P00",
+      "requirement": "ربط الموجه بصرياً ووظيفياً بالقسم المنتج له؛ بطاقة سياقية موحدة تعرض الهدف والمصادر والمرفقات والمخرج والخطوة التالية والحالة وأدوات النسخ والتحديث والتحرير والتنزيل.",
+      "acceptance": "كل موجه مرتبط بعنصر صحيح؛ لا موجه دفعات في صانع الكتاب دون سبب واضح؛ الانتقال للمصدر والعودة، طي البطاقة، تحديث الحالة، وفحص النسخ والتصدير.",
+      "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-008"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "PLB"
+      ]
+    },
+    {
+      "id": "DOC-001",
+      "phase": "P11",
+      "requirement": "دليل استخدام تفصيلي عربي وإنجليزي محلي HTML قابل للبحث، ونسخة PDF أو Markdown قابلة للقراءة خارج التطبيق؛ مطابق للبناء النهائي ويغطي كل المراحل والوظائف والأخطاء والاستعادة.",
+      "acceptance": "مطابقة الدليل الفعلي لكل مرحلة وأزرارها، صور من الإصدار النهائي، روابط صحيحة دون إنترنت، سيناريو كتاب كامل واختبار مستخدم جديد.",
+      "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
+      "status": "OPEN",
+      "newWorkstream": "Integration",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-DOC-001"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D10",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-009",
+      "phase": "P00",
+      "requirement": "مساعدة سياقية لكل قسم وحقل ووظيفة مع شرح الغرض والمدخلات والمخرج والخطوة التالية والأخطاء؛ تلميحات وأيقونة مساعدة وأمثلة قابلة للطي دون إغراق الواجهة.",
+      "acceptance": "جرد تغطية المساعدة وربط المعرفات بالدليل؛ تحقق RTL/LTR ولوحة المفاتيح واللمس والوصول دون إنترنت، عدم حجب العمل.",
+      "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-009"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "UX-010",
+      "phase": "P00",
+      "requirement": "توحيد نظام تصميم القوائم والأزرار والاختيارات وتجميعها حسب الوظيفة والأولوية؛ فصل الإنتاج والتحرير والفحص والتصدير والحذف؛ تطبيقه في المراحل الثماني.",
+      "acceptance": "فحص جميع المراحل في أحجام شاشة وثيمات مختلفة، عدم تداخل أو قص أو ازدواجية، حالات تركيز وتعطيل وتحميل واضحة، أزرار تعمل فعلياً ومقارنة قبل/بعد.",
+      "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
+      "status": "OPEN",
+      "newWorkstream": "Foundation",
+      "source": "R03/BUG_REGISTER.json",
+      "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-UX-010"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-FND-01",
+      "group": "FND",
+      "requirement": "نواة مستقلة عن DOM والمنصة؛ واجهات async للتخزين والأصول والملفات والمهام وPDF والذكاء الاصطناعي، مع محول محلي فقط حالياً.",
+      "acceptance": "اختبار النواة بمحول ذاكرة وبمحول محلي فعلي؛ لا استدعاءات DOM أو network داخل قواعد المجال.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-FND-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "JOB",
+        "STO"
+      ]
+    },
+    {
+      "id": "V6-FND-02",
+      "group": "FND",
+      "requirement": "مخرج تشغيل file:// بلا خادم أو تثبيت أو CDN أو fetch لموارد محلية غير مدعومة؛ JS كلاسيكي مجمع وتبعيات وخطوط مرخصة محلية؛ أدوات التطوير لا تلزم المستخدم.",
+      "acceptance": "فك ZIP في مسار جديد يحوي العربية والمسافات، فتح index.html في Chrome وEdge مع الشبكة مقطوعة، إثبات جميع الوظائف الأساسية وعدم طلب HTTP.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-FND-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-FND-03",
+      "group": "FND",
+      "requirement": "IndexedDB للأصول والبيانات المعاملية حيث يدعمه المتصفح؛ localStorage للتفضيلات الصغيرة فقط؛ كشف عدم توفر التخزين، وضع آمن مع تصدير صريح، لا نجاح حفظ وهمي.",
+      "acceptance": "اختبار quota وفشل المعاملة وإغلاق مفاجئ وتعارض تبويبين؛ آخر حالة سليمة قابلة للاستعادة؛ لا فقد مسودة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-FND-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "JOB",
+        "STO"
+      ]
+    },
+    {
+      "id": "V6-FND-04",
+      "group": "FND",
+      "requirement": "صيغة .kdpstudio و.kdplibrary بصيغة ZIP مع manifest/schemaVersion وhashes ومراجع مستقرة وأصول أصلية ومعالجة وإصدارات؛ ترحيل v5 وAlpha01 غير مدمر.",
+      "acceptance": "نقل بين مجلدين وملفي متصفح وجهازين عند توفرهما؛ تطابق البصمات والعلاقات؛ رفض الأرشيف التالف واجتياز round-trip.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-FND-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "BFT",
+        "STO"
+      ]
+    },
+    {
+      "id": "V6-FND-05",
+      "group": "FND",
+      "requirement": "فصل portable build عن المصدر؛ تجهيز capability adapters ونموذج revisions وchange log للويب والمكتبي لاحقاً فقط؛ لا Electron/Tauri أو SaaS أو حسابات أو API مدفوعة الآن.",
+      "acceptance": "لا تبعيات تشغيل خاصة بمنصة في النواة؛ وثيقة امتداد لاحقة؛ بناء محلي قابل للتكرار دون خدمة خارجية.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-FND-05"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "STO"
+      ]
+    },
+    {
+      "id": "V6-FND-06",
+      "group": "FND",
+      "requirement": "أمن المدخلات: حدود الحجم وعدد الملفات وفك الضغط، منع path traversal وZIP bombs وHTML/SVG نشط وexternal refs، حماية CSV formulas؛ لا تنفيذ تعليمات مستوردة.",
+      "acceptance": "عينات هجومية آمنة ترفض قبل الحفظ أو العرض؛ لا تعديل للمصدر أو الشبكة؛ تقرير سبب الرفض.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-FND-06"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "LIC"
+      ]
+    },
+    {
+      "id": "V6-UX-01",
+      "group": "UX",
+      "requirement": "قائمة رئيسية: القيادة، المشاريع والسلاسل، تخصيص الكتاب، المعرفة، الإنتاج بست مراحل، التسويق والنشر، أدوات عامة؛ السوق مؤجل؛ لا لوحة إنتاج متكاملة موازية.",
+      "acceptance": "مصفوفة تنقل كاملة؛ كل وظيفة قديمة ذات موقع جديد؛ التتبع والجودة مستمران.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-UX-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-UX-02",
+      "group": "UX",
+      "requirement": "شريط علوي للكتاب النشط والحفظ واللغة والثيم؛ لوحات قابلة لتغيير العرض والطي، وضع تركيز، مبسط/احترافي/خبير من نفس البيانات؛ RTL/LTR واستجابة للشاشات.",
+      "acceptance": "لقطات فعلية عربية وإنجليزية فاتحة وداكنة بأحجام متعددة؛ لوحة مفاتيح ولمس؛ لا تداخل أو فقد مسودة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-UX-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-UX-03",
+      "group": "UX",
+      "requirement": "مستعرضات محلية صغيرة للأساليب والملامح والأماكن والقوالب مع شرح وإرشاد للجمهور؛ معاينات مرخصة أو أصلية؛ لا اعتماد على الشبكة.",
+      "acceptance": "اختيار مرئي يغير التفاصيل والموجه الصحيح؛ إظهار المكتبة كاملة عند تجاوز الترشيح.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-UX-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "CMP"
+      ]
+    },
+    {
+      "id": "V6-UX-04",
+      "group": "UX",
+      "requirement": "بطاقة موجه سياقية موحدة بجانب المنتج: الغرض والمصادر والمرفقات والمخرج والخطوة التالية ونسخ/تنزيل/تحديث/تحرير وحالة قديم؛ مساعدة مرتبطة بدليل محلي.",
+      "acceptance": "جرد كل أنواع الموجهات واختبار النسخ والتعديل وإخفاء اللوحة واستعادة السياق.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-UX-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "PLB"
+      ]
+    },
+    {
+      "id": "V6-UX-05",
+      "group": "UX",
+      "requirement": "شبكة كبيرة للصفحات والرسومات، بحث وفرز وتحديد متعدد وسحب وترتيب؛ نقر مزدوج أو لمس/لوحة مفاتيح يفتح محرراً؛ حفظ قبل الإغلاق وإبقاء المسودة عند الفشل.",
+      "acceptance": "100 رسمة؛ لا ترتيب مكرر؛ فشل الحفظ يمنع الإغلاق ويظهر السبب؛ معاينة وتصدير متطابقان.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-UX-05"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D01",
+      "r02Extensions": [
+        "STO"
+      ]
+    },
+    {
+      "id": "V6-PAI-01",
+      "group": "PAI",
+      "requirement": "معالج اختياري لإنشاء كتاب من قالب مشروع، يدعم تخصيص نوع الكتاب والجمهور والمهارة والهدف واللغة والسلسلة والناشر؛ فصل نوع الكتاب عن الموضوع والأسلوب والشخصية والخط والنشاط.",
+      "acceptance": "إنشاء Cozy وMandala وتعليمي وواقعي من نفس النموذج دون حقول إلزامية غير ملائمة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-PAI-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "V6-PAI-02",
+      "group": "PAI",
+      "requirement": "مكتبة أساليب تشمل Bold & Easy, Kawaii, Chibi, Cartoon, Minimalist, Cozy/Hygge, Realistic, Intricate, Mandala, Zentangle, Geometric/Low Poly, Stained Glass, Doodle, Retro, Fantasy؛ تصنيف متعدد لا قائمة جامدة.",
+      "acceptance": "توليد مواصفات مشتركة من تركيبات مختلفة؛ إضافة أسلوب مخصص وتصديره واستعادته.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-PAI-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-PAI-03",
+      "group": "PAI",
+      "requirement": "خطوط Monoline وVariable weight وDouble outline وSketch وHatching وContinuous line وFilled shapes؛ تعقيد L1–L6؛ توصية في الاتجاهين بين الجمهور والأسلوب؛ ليست قواعد عمرية إلزامية.",
+      "acceptance": "تحذير عند تعقيد مرتفع لصغير السن مع حل قابل للتجاوز؛ حماية الفروق الفنية المقصودة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-PAI-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": [
+        "CMP"
+      ]
+    },
+    {
+      "id": "V6-PAI-04",
+      "group": "PAI",
+      "requirement": "Project/Audience/Artistic/Character/Environment/Story/Template/Print/Brand DNA في مصدر واحد مع إصدارات وتبعيات؛ لا تغيير صامت لأصول معتمدة.",
+      "acceptance": "تغيير المقاس أو الهوية يبطل فقط التبعيات؛ لا حذف الرسم؛ مقارنة الإصدار القديم والجديد.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-PAI-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-KHI-01",
+      "group": "KHI",
+      "requirement": "مركز عام مستقل مع وصول سياقي من المشروع والمشاهد والشخصية والملامح والأماكن والقوالب؛ تحديث بعد الاستيراد دون فقد إعدادات المشروع.",
+      "acceptance": "استيراد عين جديدة داخل سياق الشخصية ثم اختيارها؛ العودة للسياق نفسه.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-KHI-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-KHI-02",
+      "group": "KHI",
+      "requirement": "تصنيفات شجرية ووسوم متعددة وروابط IDs بين الشخصيات والملامح والملابس والأماكن وخصائصها والأحداث والأساليب والقوالب والأنشطة والأصول والطباعة؛ أسماء ووصف AR/EN.",
+      "acceptance": "بحث وتصفية متعددة وإدارة التصنيفات دون قطع العلاقات عند إعادة التسمية.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-KHI-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": [
+        "CMP"
+      ]
+    },
+    {
+      "id": "V6-KHI-03",
+      "group": "KHI",
+      "requirement": "تصدير كامل أو فرعي أو عناصر محددة أو نتائج التصفية؛ JSON/CSV/XLSX، قالب فارغ وأمثلة وتصنيفات وفهرس مختصر؛ حزمة AI ZIP بمخطط وإصدار وقواعد استيراد وموجه.",
+      "acceptance": "تصدير قالب العيون والأحداث والمطبخ؛ استيراد بيانات جديدة صحيحة بلا فقد الحقول أو العلاقات.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-KHI-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": [
+        "PLB"
+      ]
+    },
+    {
+      "id": "V6-KHI-04",
+      "group": "KHI",
+      "requirement": "مولد موجه تغذية قابل للتخصيص: النوع الفرعي والجمهور والأسلوب والبيئة والعدد واللغة والتعليمات؛ تعبئة من المشروع قابلة للتعديل؛ أوضاع إضافة/توسيع/استكمال/ترجمة/تصنيف/تحسين/تنويع/ربط/إصلاح/أصول.",
+      "acceptance": "تغيير الفلاتر يغير الموجه والمخطط والفهرس الصحيحين؛ لا طلب صور إلزامي عند إثراء النصوص.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-KHI-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-KHI-05",
+      "group": "KHI",
+      "requirement": "استيراد معاينة وربط الأعمدة والتحقق من schema والتكرار الدقيق والتشابه المحتمل والتعارضات؛ اعتماد انتقائي وتقرير وتراجع؛ لا دمج تخميني.",
+      "acceptance": "اختبار Unicode وCSV مقتبس وXLSX وملف ناقص ومعرف متكرر وعلاقة مجهولة؛ rollback كامل.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-KHI-05"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-KHI-06",
+      "group": "KHI",
+      "requirement": "تحليل التغطية حسب جمهور/نوع/مكان/أسلوب، اقتراح إثراء النواقص؛ مكتبة عامة وإصدارات immutable وsnapshots داخل المشاريع، أصل مرئي اختياري.",
+      "acceptance": "تعديل تعريف عام لا يغير كتاباً سابقاً؛ تقرير أعداد مشتق من البيانات الحقيقية.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-KHI-06"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D03",
+      "r02Extensions": [
+        "LIC"
+      ]
+    },
+    {
+      "id": "V6-CHR-01",
+      "group": "CHR",
+      "requirement": "تصنيف ملامح الوجه والعيون والنسب والفرو والملابس والأحذية والإكسسوارات والتعبيرات والوضعيات حسب النوع والأسلوب والجمهور؛ معاينة وألوان تصنيف مستقلة عن حالة الاختيار.",
+      "acceptance": "تبديل نوع قط/جرو وملامحه يحدث كل الموجهات دون تسرب؛ عرض المكتبة غير المفلترة متاح.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-CHR-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-CHR-02",
+      "group": "CHR",
+      "requirement": "اعتماد مرجع البطل والرفيق والثانوي بعد الرفع؛ Character Sheet فردي و2×2 و2×3 وزوايا وتعابير ووضعيات؛ حفظ المرجع والأصل ونسخه وتصديره.",
+      "acceptance": "اختبار جميع أنواع الورقة مع الصور المعتمدة، اختلاف المعاينة والقائمة والموجه ممنوع.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-CHR-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-CHR-03",
+      "group": "CHR",
+      "requirement": "مكتبة وضعيات فردية كاملة الجسم (ترحيب/إشارة يمين ويسار/لوحة/احتفال/وداع/جلوس) وأصول ملونة أو خطية أو شفافة؛ استخدام نفس الهوية في الصفحات والغلاف.",
+      "acceptance": "إعادة استخدام الوضعية بلا قص أو تغيير غير مصرح به، وحفظ واستعادة الأصل.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-CHR-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-CHR-04",
+      "group": "CHR",
+      "requirement": "Environment DNA للمكان الرئيسي والفرعي والعمارة والأثاث والديكور والفصل والوقت والطقس والمزاج والكثافة والعناصر الثابتة والمرجع؛ حفظ المكان كسجل قابل لإعادة الاستخدام.",
+      "acceptance": "تكرار المكان عبر المشاهد يحافظ على العناصر المعتمدة؛ الانتقال يذكر سياقه؛ حفظ نسخة مستقلة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-CHR-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-EVT-01",
+      "group": "EVT",
+      "requirement": "مكتبة أحداث متعددة التصنيفات بالعمر والنوع والموضوع والمكان والشخصية والموسم والتعقيد والمشاعر والهدف والدور القصصي؛ ترشيح مرن دون حذف ما اعتمد.",
+      "acceptance": "اختيار منزل وغابة ثم تغيير الفلاتر؛ الأحداث المعتمدة باقية ولا تتكرر.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-EVT-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-EVT-02",
+      "group": "EVT",
+      "requirement": "تخطيط الأحداث والنتائج والانتقالات والملابس والأدوات والشخصيات والأماكن؛ قصة اختيارية وتسلسل منطقي وكشف تكرار؛ خطة صفحات وفصول وأنشطة.",
+      "acceptance": "مشاهد ذات IDs وترتيب واحد؛ اختبار قصة انتقال ومشروع Mandala بلا قصة أو بطل.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-EVT-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": [
+        "CMP"
+      ]
+    },
+    {
+      "id": "V6-EVT-03",
+      "group": "EVT",
+      "requirement": "موجه قصة كاملة AR/EN بعد اعتماد المشاهد، وموجهات فيديو اختيارية (تعليق، حركة، كاميرا، YouTube) من IDs الفعلية؛ استيراد نص خارجي وStoryboard JSON.",
+      "acceptance": "تغيير المشهد يبطل القصة المتأثرة؛ لا فيديو مولد محلياً أو محتوى غير موجود.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-EVT-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-EVT-04",
+      "group": "EVT",
+      "requirement": "تتبع مستمر من التخطيط إلى الإنتاج والصفحات والجودة؛ سجل prompt/scene/asset/page/revision ونصوص وملاحظات وحالة وأصول أصلية ومعالجة.",
+      "acceptance": "تبديل ترتيب الصفحة لا يغير الحدث؛ تعديل الأصل يحدّث جميع التبعيات بلا إعادة رفع.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-EVT-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": [
+        "BFT",
+        "PLB",
+        "LIC",
+        "JOB"
+      ]
+    },
+    {
+      "id": "V6-VEC-01",
+      "group": "VEC",
+      "requirement": "SVG أصلي افتراضياً للمشاريع الجديدة؛ Raster بديل فوري على مستوى الكتاب/الدفعة/المشهد؛ Hybrid طريقة تركيب، لا توليد مزدوج إجباري؛ الإعداد لا يغير الرسومات السابقة.",
+      "acceptance": "تبديل الصيغة يغير فقط كتلة المخرج والتعليمات التقنية؛ المشهد وDNA ثابتان؛ مشروع جديد SVG.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-VEC-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-VEC-02",
+      "group": "VEC",
+      "requirement": "محرك موجهات حتمي من سياق bookId/stage/function/targetId/language/variant/revision؛ مكونات مشتركة وتخصص حسب الشخصية والمشهد والغلاف والصفحات والتسويق؛ عزل التحرير اليدوي والتحديث.",
+      "acceptance": "اختبار قط وجرو وتبديل سريع وتغيير عنوان وهوية ولغة ومقاس؛ نسخ وتنزيل يطابقان السياق؛ رفض async قديم.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-VEC-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": [
+        "PLB",
+        "CMP"
+      ]
+    },
+    {
+      "id": "V6-VEC-03",
+      "group": "VEC",
+      "requirement": "Native SVG source حقيقي: paths/shapes/viewBox وإغلاق مقصود وسلامة المنحنيات؛ لا raster مضمن في الوضع الخالص؛ Raster بدقة مناسبة للحجم الفعلي؛ لا ادعاء قدرة مزود غير متوفرة.",
+      "acceptance": "استيراد SVG حقيقي وSVG مزيف يحتوي image وPNG/WebP/JPG؛ تصنيف المحتوى لا الامتداد وإظهار السبب.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-VEC-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D02",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "V6-VEC-04",
+      "group": "VEC",
+      "requirement": "مراجعة فنية بشرية أو AI خارجي اختيارياً؛ مقارنة نسختين فقط إذا وجدت فعلياً؛ إصلاح SVG أو الانتقال لنقطي حسب الجمالية؛ لا درجات فنية مختلقة.",
+      "acceptance": "عدم توفر المقارنة = NOT_RUN؛ اختيار النسخة النهائية بموافقة المستخدم، حماية البديل والأصل.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-VEC-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D04",
+      "r02Extensions": [
+        "PLB"
+      ]
+    },
+    {
+      "id": "V6-VEC-05",
+      "group": "VEC",
+      "requirement": "مسار موحد للاستيراد والربط والمعالجة والحقن: native مباشر، raster تصحيح/تحويل اختياري، hybrid طبقات؛ حماية الأصول الأصلية وإصداراتها.",
+      "acceptance": "ملف SVG خالص سليم لا يمر بتحويل نقطي؛ PDF فعلي يحتفظ بمساراته؛ Raster لا يعلن vector.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-VEC-05"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D02",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "V6-VEC-06",
+      "group": "VEC",
+      "requirement": "تصحيح هندسي موضعي تكيفي عند 800%: نهايات ووصلات وزوايا ونقاط وثقوب ودوائر ومنحنيات ودرجات؛ preserve topology والهوية والتفاوت المقصود؛ بدائل محدودة مع rollback.",
+      "acceptance": "fixtures إيجابية وسلبية وكل الأصول، قبل/بعد بنفس الإحداثيات والتكبير؛ رفض التدهور والتوقف المحدود والمراجعة البشرية.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-VEC-06"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D05",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "V6-TPL-01",
+      "group": "TPL",
+      "requirement": "تمييز قالب مشروع عن قالب صفحة؛ تصنيف حسب الجمهور والأسلوب والوظيفة والمقاس؛ مستعرض محلي، تخصيص وحفظ واستيراد وتصدير قوالب فرعية.",
+      "acceptance": "قالب أطفال وقالب Cozy وقالب كبار؛ تطبيق مع الحفاظ على نص المستخدم.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-TPL-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-TPL-02",
+      "group": "TPL",
+      "requirement": "محرر حديث موحد للصفحات التمهيدية والختامية يحفظ الطبقات والنص والزخرفة والكثافة والمقاس وundo/redo؛ ستة نماذج أساسية سابقة مع دعم الأنواع الإضافية.",
+      "acceptance": "جرد القوالب الستة من المصدر قبل بناء البدائل؛ كل نوع يظهر في المعاينة وPDF مرة واحدة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-TPL-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-TPL-03",
+      "group": "TPL",
+      "requirement": "العنوان والحقوق والملكية والترحيب بالبطل والرفيق والتعليمات والشهادة والنشاط والترويج للسلسلة والختام؛ اختيارية حسب المشروع؛ نص قابل للتحرير، دعم SVG وHybrid.",
+      "acceptance": "الرفيق لا يوعد بوجوده دون تحقق؛ الأنشطة متاهة/نقاط/فروق/ظلال/ارسم ولوّن/أرقام بحلول صحيحة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-TPL-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "V6-TPL-04",
+      "group": "TPL",
+      "requirement": "خطة صفحات canonical واحدة للطبعة والرقمي والعينة كل حسب غرضه؛ أصل الرسم منفصل عن موضعه؛ fit/fill/crop وهوامش مستقلة وإطار وترقيم وظهر فارغ.",
+      "acceptance": "عدد وترتيب PDF مطابق للخطة؛ تمييز سبب كل صفحة مضافة، تصدير دون تكرار أو غلاف داخل PDF الطباعة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-TPL-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": [
+        "CMP"
+      ]
+    },
+    {
+      "id": "V6-PRT-01",
+      "group": "PRT",
+      "requirement": "توصية المقاس والورق والحبر والخطوط والتعقيد بناء على الجمهور والأسلوب والأداة؛ مستعرض مقاسات؛ دعم ملفات خارج KDP منفصلة.",
+      "acceptance": "اختبار 8.5×8.5 و8.5×11 و6×9؛ تنبيه عند أقلام كحولية/مائية؛ لا ادعاء ورق غير متاح.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-PRT-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-PRT-02",
+      "group": "PRT",
+      "requirement": "قاعدة قواعد KDP محلية ذات مصدر رسمي وسوق وتاريخ وإصدار؛ مقاس/عدد صفحات/حبر/ورق/bleed/هوامش/كعب/دقة/خطوط؛ تحديث اختياري بإذن، لا ادعاء قواعد حديثة بلا تحقق.",
+      "acceptance": "fixtures الحدود وتحديث القاعدة وإبطال النتائج؛ فصل توصيات تصميمية عن متطلبات رسمية؛ الحظر عند مواصفة غير صالحة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-PRT-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-PRT-03",
+      "group": "PRT",
+      "requirement": "حساب الدقة الفعلية بعد التحجيم، الهوامش والقص والكعب من العدد النهائي؛ تكييف الموجهات والقوالب والغلاف تلقائياً؛ تكلفة طباعة تقديرية بمصدر وتاريخ.",
+      "acceptance": "تغيير الورق والمقاس والصفحات يحدث التبعيات؛ المقاسات من PDF الفعلي؛ فحص مستقل.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-PRT-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D06",
+      "r02Extensions": [
+        "CMP"
+      ]
+    },
+    {
+      "id": "V6-COV-01",
+      "group": "COV",
+      "requirement": "واجهة أمامي/خلفي/full wrap، إعدادات ومعاينة جنباً إلى جنب مستقلة التمرير وقابلة لتغيير الحجم، zoom/fit/fullscreen، طبقات وسحب وتحجيم وقص وقفل ومحاذاة وتراجع.",
+      "acceptance": "تعديل ثم حفظ واستعادة ومقارنة PDF؛ اختبار مقاسات وكعب مختلفة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-COV-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D07",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-COV-02",
+      "group": "COV",
+      "requirement": "تمييز artwork-only من غلاف كامل بنص؛ حماية النصوص والعنوان والشارة والباركود؛ موجهات من هوية المشروع، عينات حقيقية، حساب الكعب من العدد الفعلي.",
+      "acceptance": "غلاف مرفوع لا يتلقى نصاً ثانياً؛ المعاينة الإرشادية لا تظهر في ملف الطباعة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-COV-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D07",
+      "r02Extensions": []
+    },
+    {
+      "id": "V6-MKT-01",
+      "group": "MKT",
+      "requirement": "مركز مستقل خارج الإنتاج: عينة PDF مستقلة وهدايا وبانر مرفوع وأمثلة قبل/بعد ملونة اختيارية، أصول A+ منفصلة، موجهات وتسويق صادق.",
+      "acceptance": "تصدير عينة نحو 10 صفحات قابلة للتعديل؛ نقص الأصول الاختيارية لا يمنعها ويبلغ؛ لا خلط Read Sample مع A+.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-MKT-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "CLR"
+      ]
+    },
+    {
+      "id": "V6-MKT-02",
+      "group": "MKT",
+      "requirement": "إدارة بيانات النشر والوصف والكلمات المفتاحية والسلسلة وهوية الناشر وقوالب نسخ المشاريع؛ كشف التكرار بين الكتب مع استثناء القوالب المشتركة.",
+      "acceptance": "جزء جديد يحتفظ بالهوية المطلوبة دون حالات قديمة؛ تقرير تكرار دقيق/تشابه للمراجعة.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-MKT-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "BFT"
+      ]
+    },
+    {
+      "id": "V6-MKT-03",
+      "group": "MKT",
+      "requirement": "حزمة نشر ZIP بنقرة واحدة للمخرجات الموجودة فعلياً وmanifest وhashes وQA والقصة والنسخة الاحتياطية؛ عدم ادعاء نشر أو قبول خارجي.",
+      "acceptance": "فتح جميع الملفات والتحقق من البصمات وربط إصداراتها؛ لا نشر فعلي أو دفع.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-MKT-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D08",
+      "r02Extensions": [
+        "LIC",
+        "JOB"
+      ]
+    },
+    {
+      "id": "V6-QA-01",
+      "group": "QA",
+      "requirement": "فحص مستمر انتقائي عند تغير الأصل أو الإعداد، ثم شامل للـPDF والغلاف الفعليين؛ حالات PASS/FAIL/WARNING/NOT_RUN/STALE/RUNNING/HUMAN_REVIEW/BLOCKED؛ بصمة تبعيات.",
+      "acceptance": "تغيير أصل أو مقاس أو قاعدة يبطل النتائج المتأثرة؛ مهمة قديمة لا تستبدل الجديدة؛ الانتقال إلى الخطأ.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-QA-01"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": [
+        "JOB",
+        "STO"
+      ]
+    },
+    {
+      "id": "V6-QA-02",
+      "group": "QA",
+      "requirement": "فحص هندسي وتقني مستقل عن فني: المسارات، raster/hybrid، دقة، trim/bleed/margins/fonts/blank/spine، قابلية التلوين حسب الأسلوب؛ اتساق بصري والرفيق وحلول الأنشطة بدليل أو بشري.",
+      "acceptance": "فحص ملفات PDF نفسها بأداة مستقلة؛ تسجيل التغطية لكل صفحة وأصل، لا ادعاء جمالية أو رؤية دون دليل.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-QA-02"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": [
+        "CLR",
+        "LIC"
+      ]
+    },
+    {
+      "id": "V6-QA-03",
+      "group": "QA",
+      "requirement": "تقرير قابل للتصدير عربي/إنجليزي بدرجات شفافة وإصدارات قواعد وأدلة وصور قبل/بعد عند 800%؛ تغطية كاملة لا أربع مناطق فقط؛ بوابة Go/No-Go.",
+      "acceptance": "كل صفحات وأصول النطاق محسوبة؛ عيب حرج أو فحص إلزامي غير منفذ = NO_GO؛ اختبار الورق الفعلي خارجي.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-QA-03"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": [
+        "LIC"
+      ]
+    },
+    {
+      "id": "V6-QA-04",
+      "group": "QA",
+      "requirement": "دليل HTML محلي قابل للبحث AR/EN ومساعدة سياقية وصور من الإصدار النهائي؛ اختبار قبول E2E أربعة أنواع كتب واستعادة ومقارنة PDF.",
+      "acceptance": "مطابقة الدليل لكل وظيفة؛ لا نتائج تاريخية موروثة؛ التشغيل file:// offline فعلي.",
+      "status": "OPEN",
+      "source": "conversation decisions; consolidated specification",
+      "implementationPaths": [],
+      "testIds": [
+        "AT-V6-QA-04"
+      ],
+      "evidenceArtifacts": [],
+      "batch": "D09",
+      "r02Extensions": []
+    },
+    {
+      "id": "BFT-001",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "إنشاء قوالب سلاسل قابلة لإعادة الاستخدام وإصداراتها",
+      "acceptance": "حفظ قالب ثم إغلاق وإعادة فتح وتصديره واستعادته، مع تطابق خصائصه ومعرفاته.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-001"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "BFT-002",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "إنشاء كتب متعددة دفعة واحدة بعد معاينة المتغيرات",
+      "acceptance": "إنشاء ستة كتب مستقلة من جدول، 40 مشهداً لكل كتاب، بمعرفات فريدة؛ رفض عنوان/معرف مكرر حسب السياسة مع تقرير؛ إعادة المحاولة لا تنشئ نسخاً زائدة.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-002"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "BFT-003",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "توريث انتقائي للخصائص مع overrides ونسخ مثبتة",
+      "acceptance": "تغيير شخصية كتاب لا يغير الناشر أو كتب السلسلة الأخرى؛ إظهار مصدر كل قيمة؛ الكتاب المعتمد لا يتغير تلقائياً.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-003"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "BFT-004",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "توليد حزم الموجهات الجماعية من سياقات مثبتة",
+      "acceptance": "240 موجه مشهد لـ6 كتب ×40؛ ربط bookId/sceneId/promptRevision صحيح؛ عزل القط والجرو عند التبديل؛ export manifest وإعادة استيراد نتائج وفق معرفاتها.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-004"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "BFT-005",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "كشف التكرار بين الكتب مع استثناء القوالب المشتركة المقصودة",
+      "acceptance": "كشف ملفات متطابقة بالبصمة؛ عرض شبه متطابق كمشتبه لا حكم نهائي؛ لا حذف أو دمج آلي؛ استثناء القوالب المرخصة المشتركة مسجل.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-005"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "BFT-006",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "لوحة متابعة السلسلة من الحالة الفعلية",
+      "acceptance": "اختبار 6 كتب بحالات مخططة/معالجة/معتمدة/فاشلة؛ عد صحيح، إبطال الحالة عند تغيير الأصل.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-006"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "BFT-007",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "معالجة وتصدير جماعي عبر JOB دون إعادة الناجح",
+      "acceptance": "إيقاف دفعة بعد بعض النتائج وإعادة فتحها؛ استئناف الفاشل/المعلق فقط؛ ملفات مستقلة لكل كتاب وسجل أخطاء.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-007"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "BFT-008",
+      "group": "BFT",
+      "origin": "NEW-01",
+      "requirement": "تحديثات السلسلة بمعاينة فرق وتأثير وتأكيد صريح",
+      "acceptance": "معاينة قائمة الكتب والحقول المتأثرة؛ تحديث كتابين مختارين فقط؛ حماية المعتمد وإبطال المخرجات المتأثرة؛ تراجع آمن.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-MKT-02",
+        "V6-PAI-01",
+        "V6-FND-04",
+        "V6-EVT-04",
+        "REC-001",
+        "REC-002",
+        "REC-009",
+        "REC-010",
+        "REC-012",
+        "REC-013",
+        "REC-014"
+      ],
+      "implementationOwner": "SeriesService / ProjectRepository",
+      "startBatch": "D03",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-BFT-008"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-001",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "إدارة إصدارات الموجهات ونصها وسياقها الفعلي",
+      "acceptance": "تعديل موجه ثم تغيير DNA؛ الإصدار القديم وsnapshot والنص الفعلي يبقون قابلين للفتح والتصدير.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-001"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-002",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "ربط الموجه بالنتيجة الفعلية وأصلها",
+      "acceptance": "استيراد رسم وربطه بإصدار واحد أو تعيين unknown صراحة عند غياب الدليل؛ عدم ربطه تلقائياً بإصدار أحدث.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-002"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-003",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "مقارنة الإصدارات والنتائج المتاحة",
+      "acceptance": "فرق نصي قبل/بعد ومعاينات متزامنة عند توفر الأصلين؛ missing result يظهر NOT_RUN؛ لا نتيجة مصطنعة.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-003"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-004",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "ملفات تخصيص المزودين مع capabilities وقواعد إخراج",
+      "acceptance": "تبديل ملف مزود يغير الصياغة التقنية المسموحة فقط، لا الهوية؛ مزود غير مثبت القدرة على SVG يظهر تنبيهاً ولا يعد بمخرج أصلي.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-004"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-005",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "موجه تصحيحي من عيوب مثبتة ومناطقها",
+      "acceptance": "إدراج العيب ومعرف الأصل والإحداثيات/مرجع الدليل حيث يتوفر؛ حماية الخصائص المعتمدة؛ عدم إضافة عيب غير مسجل.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-005"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-006",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "مكتبة التعليمات المجربة ضمن Knowledge Hub",
+      "acceptance": "ترقية تعليمة بعد اعتماد بشري؛ تصنيف واستيراد وتصدير فرعي، مع provenance ومراجعة التعارض والتكرار.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-006"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-007",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "تقييم الموجه تقنياً وفنياً بصورة منفصلة",
+      "acceptance": "إظهار قياسات تقنية قابلة للتكرار وملاحظات بشرية منفصلة؛ لا استنتاج جودة فنية من عدد التعليمات أو تقييم رقمي مصطنع.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-007"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "PLB-008",
+      "group": "PLB",
+      "origin": "NEW-02",
+      "requirement": "حماية التعديل اليدوي وإظهار قدم الموجه",
+      "acceptance": "تغيير المقاس ثم عرض stale/diff؛ اختيار إعادة التوليد أو حفظ النسخة المعدلة أو دمج يدوي؛ async قديم لا يستبدل النص.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-02",
+        "V6-VEC-04",
+        "V6-EVT-04",
+        "V6-UX-04",
+        "V6-KHI-03",
+        "BUG-004",
+        "UX-008",
+        "REC-011"
+      ],
+      "implementationOwner": "PromptEngine / PromptRevisionStore",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-PLB-008"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CMP-001",
+      "group": "CMP",
+      "origin": "NEW-04",
+      "requirement": "مكتبة تكوينات مرئية مصنفة حسب نوع الكتاب والأسلوب والجمهور",
+      "acceptance": "معاينة محلية لستة أنواع: مركزي، أثلاث، قريب، واسع، غير متماثل، متماثل؛ إضافة قالب مخصص وتصديره واستعادته.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-EVT-02",
+        "V6-PAI-03",
+        "V6-UX-03",
+        "V6-KHI-02",
+        "V6-VEC-02",
+        "V6-TPL-04",
+        "V6-PRT-03"
+      ],
+      "implementationOwner": "ContentPlanner / KnowledgeHub / PromptEngine",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-CMP-001"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CMP-002",
+      "group": "CMP",
+      "origin": "NEW-04",
+      "requirement": "إعداد تكوين قابل للتحرير على مستوى الكتاب والمشهد",
+      "acceptance": "تغيير الحجم والزاوية والكثافة والموضع وإطار الأمان؛ يرث المشهد default مع override مستقل؛ Mandala لا يطلب بطلاً.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-EVT-02",
+        "V6-PAI-03",
+        "V6-UX-03",
+        "V6-KHI-02",
+        "V6-VEC-02",
+        "V6-TPL-04",
+        "V6-PRT-03"
+      ],
+      "implementationOwner": "ContentPlanner / KnowledgeHub / PromptEngine",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-CMP-002"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CMP-003",
+      "group": "CMP",
+      "origin": "NEW-04",
+      "requirement": "توصيات تكوين متكيفة مع العمر والأسلوب والمقاس",
+      "acceptance": "اقتراح مساحة تلوين واسعة لصغير السن وتكوين متناظر لـMandala؛ تحذير من تعارض مع منع القص وإمكانية تجاوز توصية فنية صراحة.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-EVT-02",
+        "V6-PAI-03",
+        "V6-UX-03",
+        "V6-KHI-02",
+        "V6-VEC-02",
+        "V6-TPL-04",
+        "V6-PRT-03"
+      ],
+      "implementationOwner": "ContentPlanner / KnowledgeHub / PromptEngine",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-CMP-003"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CMP-004",
+      "group": "CMP",
+      "origin": "NEW-04",
+      "requirement": "معاينة تخطيطية وإرشادات موضعية قابلة للتعديل",
+      "acceptance": "عرض مخطط في مقاسين 8.5×8.5 و8.5×11؛ تغير المعاينة مع الضبط؛ إرشادات التحرير لا تتسرب إلى PDF.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-EVT-02",
+        "V6-PAI-03",
+        "V6-UX-03",
+        "V6-KHI-02",
+        "V6-VEC-02",
+        "V6-TPL-04",
+        "V6-PRT-03"
+      ],
+      "implementationOwner": "ContentPlanner / KnowledgeHub / PromptEngine",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-CMP-004"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CMP-005",
+      "group": "CMP",
+      "origin": "NEW-04",
+      "requirement": "ربط التكوين بمحرك الموجهات والمعاينة والتبعيات",
+      "acceptance": "تغيير تكوين مشهد يغير الموجه المستهدف فقط؛ تبديل SVG/Raster يحفظ التكوين؛ الأصل المعتمد يبقى ونتيجة مرتبطة قديمة تُوسم stale.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-EVT-02",
+        "V6-PAI-03",
+        "V6-UX-03",
+        "V6-KHI-02",
+        "V6-VEC-02",
+        "V6-TPL-04",
+        "V6-PRT-03"
+      ],
+      "implementationOwner": "ContentPlanner / KnowledgeHub / PromptEngine",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-CMP-005"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CMP-006",
+      "group": "CMP",
+      "origin": "NEW-04",
+      "requirement": "فحص التكوين الفعلي عند توفر أدلة كافية",
+      "acceptance": "اختبار SVG بحدود معلومة، مقارنة داخل الصفحة؛ فصل فحص القص/حدود الطباعة الحتمي عن الحكم الفني أو قياس البطل غير المؤكد؛ HUMAN_REVIEW عند العجز.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-EVT-02",
+        "V6-PAI-03",
+        "V6-UX-03",
+        "V6-KHI-02",
+        "V6-VEC-02",
+        "V6-TPL-04",
+        "V6-PRT-03"
+      ],
+      "implementationOwner": "ContentPlanner / KnowledgeHub / PromptEngine",
+      "startBatch": "D04",
+      "gateBatch": "D05",
+      "testIds": [
+        "AT-CMP-006"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CLR-001",
+      "group": "CLR",
+      "origin": "NEW-06",
+      "requirement": "إدارة لوحات الألوان المحلية واستيرادها وتصديرها",
+      "acceptance": "إنشاء palette بألوان محددة وتسميات وحفظها وإعادة استخدامها في كتابين؛ round-trip دون تغير القيم.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "implementationOwner": "ArtworkEngine / AssetStore / SharedEditor",
+      "startBatch": "D05",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-CLR-001"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CLR-002",
+      "group": "CLR",
+      "origin": "NEW-06",
+      "requirement": "تعبئة مناطق SVG القابلة للتحديد مع الحفاظ على الأصل",
+      "acceptance": "fixtures لأشكال مغلقة وفتحات داخلية fill-rule وتحويلات؛ مناطق مستقلة تتلون دون تسرب؛ فشل مدعوم بوضوح ولا تحويل صامت.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "implementationOwner": "ArtworkEngine / AssetStore / SharedEditor",
+      "startBatch": "D05",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-CLR-002"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CLR-003",
+      "group": "CLR",
+      "origin": "NEW-06",
+      "requirement": "تعبئة Raster مع تحمل وحدود قابلة للمعاينة",
+      "acceptance": "PNG وWebP بحواف anti-alias، مساحات متصلة وفجوة؛ معاينة قبل الالتزام، كشف تجاوز المنطقة أو تنبيه، حفظ الأصل بالبصمة.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "implementationOwner": "ArtworkEngine / AssetStore / SharedEditor",
+      "startBatch": "D05",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-CLR-003"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CLR-004",
+      "group": "CLR",
+      "origin": "NEW-06",
+      "requirement": "إصدارات مشتقات التلوين وتراجع وإعادة",
+      "acceptance": "لون ثلاث مناطق، undo/redo وحفظ وإعادة فتح؛ الأصل الخطي مطابق للبصمة؛ نسخة ملونة لا تستبدل أصل صفحة الكتاب.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "implementationOwner": "ArtworkEngine / AssetStore / SharedEditor",
+      "startBatch": "D05",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-CLR-004"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CLR-005",
+      "group": "CLR",
+      "origin": "NEW-06",
+      "requirement": "مقارنة قبل/بعد وتصدير SVG/Raster/Hybrid وفق المخرج الحقيقي",
+      "acceptance": "نفس الأصل والقص والمقياس؛ تصنيف صحيح بعد الحفظ؛ PDF لعينة ملونة يحفظ المسارات حيث المدعوم، فحص مستقل، إظهار raster/hybrid صراحة.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "implementationOwner": "ArtworkEngine / AssetStore / SharedEditor",
+      "startBatch": "D05",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-CLR-005"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CLR-006",
+      "group": "CLR",
+      "origin": "NEW-06",
+      "requirement": "استخدام المشتق في A+ والعينة والغلاف بصورة اختيارية",
+      "acceptance": "اختيار النسخة الملونة المعتمدة فقط؛ عند تغيير الأصل يظهر stale؛ عينة مستقلة ولا يغيّر PDF الخطي ولا يَعِد بتلوين غير موجود.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "implementationOwner": "ArtworkEngine / AssetStore / SharedEditor",
+      "startBatch": "D05",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-CLR-006"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "CLR-007",
+      "group": "CLR",
+      "origin": "NEW-06",
+      "requirement": "ترقيم مناطق التلوين ومفتاح الألوان والتحقق من التسرب",
+      "acceptance": "نموذج مناطق قابلة للفصل وأرقام مقروءة داخل الحدود ومفتاح مطابق؛ فحص عدم فقد منطقة/رقم، تحذير للفجوات؛ مراجعة بشرية للتعقيد والجمالية.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-VEC-03",
+        "V6-VEC-05",
+        "V6-VEC-06",
+        "V6-MKT-01",
+        "V6-TPL-03",
+        "V6-QA-02",
+        "REC-004",
+        "UX-002",
+        "IMP-005"
+      ],
+      "implementationOwner": "ArtworkEngine / AssetStore / SharedEditor",
+      "startBatch": "D05",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-CLR-007"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "LIC-001",
+      "group": "LIC",
+      "origin": "NEW-11",
+      "requirement": "سجل مصدر وترخيص لكل أصل وخط وقالب مع دليل وإصدار",
+      "acceptance": "استيراد ملفات متنوعة بمصادر معلومة ومجهولة؛ الحقول المجهولة تبقى UNKNOWN، دليل محلي مرفق وبصمة، حفظ واستعادة.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-06",
+        "V6-KHI-06",
+        "V6-EVT-04",
+        "V6-MKT-03",
+        "V6-QA-02",
+        "V6-QA-03",
+        "REC-011"
+      ],
+      "implementationOwner": "AssetRepository / QualityGate / PublishingPackager",
+      "startBatch": "D02",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-LIC-001"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "LIC-002",
+      "group": "LIC",
+      "origin": "NEW-11",
+      "requirement": "توريث provenance للمشتقات مع عدم توسيع الحقوق تلقائياً",
+      "acceptance": "تصحيح SVG وتلوين ونسخ كتاب؛ يحتفظ المشتق بروابط جميع المصادر والقيود، دون إعلان ترخيص أوسع.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-06",
+        "V6-KHI-06",
+        "V6-EVT-04",
+        "V6-MKT-03",
+        "V6-QA-02",
+        "V6-QA-03",
+        "REC-011"
+      ],
+      "implementationOwner": "AssetRepository / QualityGate / PublishingPackager",
+      "startBatch": "D02",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-LIC-002"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "LIC-003",
+      "group": "LIC",
+      "origin": "NEW-11",
+      "requirement": "مراجعة الحقوق ونطاق الاستخدام التجاري والإفصاحات",
+      "acceptance": "اختبار حالات UNKNOWN وREVIEW_REQUIRED وREVIEWED وRESTRICTED؛ تسجيل المراجع ووقت القرار ودليله، وعدم منح PASS تلقائياً.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-06",
+        "V6-KHI-06",
+        "V6-EVT-04",
+        "V6-MKT-03",
+        "V6-QA-02",
+        "V6-QA-03",
+        "REC-011"
+      ],
+      "implementationOwner": "AssetRepository / QualityGate / PublishingPackager",
+      "startBatch": "D02",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-LIC-003"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "LIC-004",
+      "group": "LIC",
+      "origin": "NEW-11",
+      "requirement": "فحص الحقوق للمخرجات الفعلية وبوابة النشر",
+      "acceptance": "مخرج يستخدم أصلاً مقيداً أو غير مراجع: NO_GO للنشر التجاري؛ مشروع مسودة يبقى متاحاً؛ بعد بديل معتمد إعادة فحص؛ لا منع تصدير نسخة احتياطية.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-06",
+        "V6-KHI-06",
+        "V6-EVT-04",
+        "V6-MKT-03",
+        "V6-QA-02",
+        "V6-QA-03",
+        "REC-011"
+      ],
+      "implementationOwner": "AssetRepository / QualityGate / PublishingPackager",
+      "startBatch": "D02",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-LIC-004"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "LIC-005",
+      "group": "LIC",
+      "origin": "NEW-11",
+      "requirement": "تقرير حقوق وإفصاح AI قابل للتصدير",
+      "acceptance": "manifest للأصول المستخدمة فعلياً وحقوقها والقيود/المجهول؛ لا يتضمن بيانات خاصة غير لازمة؛ تطابق الإصدار؛ نموذج إفصاح للمراجعة البشرية فقط.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-06",
+        "V6-KHI-06",
+        "V6-EVT-04",
+        "V6-MKT-03",
+        "V6-QA-02",
+        "V6-QA-03",
+        "REC-011"
+      ],
+      "implementationOwner": "AssetRepository / QualityGate / PublishingPackager",
+      "startBatch": "D02",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-LIC-005"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "LIC-006",
+      "group": "LIC",
+      "origin": "NEW-11",
+      "requirement": "جرد تراخيص مكتبات البرنامج والخطوط والموارد الموزعة",
+      "acceptance": "SBOM/THIRD_PARTY_NOTICES ومصادر وإصدارات وأذونات توزيع؛ أي رخصة غير واضحة تمنع التوزيع المعني حتى مراجعتها؛ لا ربط بنجاح فحص محتوى الكتاب.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-06",
+        "V6-KHI-06",
+        "V6-EVT-04",
+        "V6-MKT-03",
+        "V6-QA-02",
+        "V6-QA-03",
+        "REC-011"
+      ],
+      "implementationOwner": "AssetRepository / QualityGate / PublishingPackager",
+      "startBatch": "D02",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-LIC-006"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "JOB-001",
+      "group": "JOB",
+      "origin": "NEW-12",
+      "requirement": "طابور دائم موحد للمعالجة والفحص والمعاينات والتصدير",
+      "acceptance": "تسجيل 10 مهام من كتابين وتبعياتها، عرض حالة فعلية وتقدم محسوب؛ إغلاق وإعادة فتح يعرض آخر checkpoint.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "implementationOwner": "JobRunner / Repository",
+      "startBatch": "D01",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-JOB-001"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "JOB-002",
+      "group": "JOB",
+      "origin": "NEW-12",
+      "requirement": "إيقاف مؤقت وإلغاء واستئناف عند حدود آمنة",
+      "acceptance": "إيقاف دفعة بعد عنصر مكتمل، إلغاء عنصر آخر؛ استعادة الأصول الأصلية؛ لا ادعاء استمرار بعد الإغلاق.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "implementationOwner": "JobRunner / Repository",
+      "startBatch": "D01",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-JOB-002"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "JOB-003",
+      "group": "JOB",
+      "origin": "NEW-12",
+      "requirement": "إعادة المحاولة دون تكرار المخرجات الناجحة",
+      "acceptance": "حقن فشل بين إنتاج الملف وتسجيل المهمة ثم إعادة التشغيل؛ لا نسخ مكررة أو ملف جزئي معتمد؛ الحفاظ على نتيجة ناجحة.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "implementationOwner": "JobRunner / Repository",
+      "startBatch": "D01",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-JOB-003"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "JOB-004",
+      "group": "JOB",
+      "origin": "NEW-12",
+      "requirement": "عزل السياق والتبعيات وإبطال النتائج القديمة",
+      "acceptance": "تغيير bookId/إصدار أصل أثناء مهمة؛ لا كتابة في كتاب آخر أو اعتماد ناتج stale؛ إدارة المهام التابعة بشكل صحيح.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "implementationOwner": "JobRunner / Repository",
+      "startBatch": "D01",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-JOB-004"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "JOB-005",
+      "group": "JOB",
+      "origin": "NEW-12",
+      "requirement": "تنفيذ محدود الموارد وتجاوب الواجهة",
+      "acceptance": "دفعة 100 أصل ضمن ملف اختبار معلن؛ قياس زمن التفاعل والذاكرة حسب البيئة، fallback بلا workers عند الحجب؛ يمكن طلب إلغاء بأمان.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "implementationOwner": "JobRunner / Repository",
+      "startBatch": "D01",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-JOB-005"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "JOB-006",
+      "group": "JOB",
+      "origin": "NEW-12",
+      "requirement": "سجل أخطاء ومحاولات وتقرير استئناف",
+      "acceptance": "فشل مصدر تالف وامتلاء مساحة؛ السبب والتوقيت والمدخل والخطوة؛ retry محدود ولا حلقة لا نهائية؛ تصدير تقرير.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "implementationOwner": "JobRunner / Repository",
+      "startBatch": "D01",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-JOB-006"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "JOB-007",
+      "group": "JOB",
+      "origin": "NEW-12",
+      "requirement": "تنسيق الوصول بين التبويبات والتعافي من الانقطاع",
+      "acceptance": "تبويبان يحاولان المهمة نفسها؛ عامل واحد أو رفض آمن؛ إغلاق أثناء التنفيذ ثم INTERRUPTED/استئناف، لا SUCCEEDED بلا دليل.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-EVT-04",
+        "V6-QA-01",
+        "V6-MKT-03",
+        "REC-010",
+        "REC-017"
+      ],
+      "implementationOwner": "JobRunner / Repository",
+      "startBatch": "D01",
+      "gateBatch": "D08",
+      "testIds": [
+        "AT-JOB-007"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "STO-001",
+      "group": "STO",
+      "origin": "NEW-13",
+      "requirement": "حساب المساحة بحسب نوع الأصل والمشروع والإصدارات",
+      "acceptance": "مقارنة مجموع bytes الفعلية مع الفئات والتخزين المشترك دون احتساب مزدوج؛ quota مجهول يظهر مجهولاً، لا قيم افتراضية كحقائق.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "implementationOwner": "Repository / AssetStore / FilePort",
+      "startBatch": "D01",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-STO-001"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "STO-002",
+      "group": "STO",
+      "origin": "NEW-13",
+      "requirement": "إزالة التكرار الفيزيائي مع حماية هويات الأصول",
+      "acceptance": "استيراد نفس الملف مرتين في كتابين؛ نسخة bytes واحدة ومراجع/حقوق مستقلة؛ حذف مرجع لا يحذف المحتوى المشترك.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "implementationOwner": "Repository / AssetStore / FilePort",
+      "startBatch": "D01",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-STO-002"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "STO-003",
+      "group": "STO",
+      "origin": "NEW-13",
+      "requirement": "معاينات مصغرة وتحميل كسول وإدارة الذاكرة",
+      "acceptance": "شبكة 100 أصل مع صور فعلية، قياس عدد الأصول المحملة وزمن الاستجابة وتحرير object URLs؛ لا تحميل كل الملفات الأصلية دفعة واحدة بلا سبب.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "implementationOwner": "Repository / AssetStore / FilePort",
+      "startBatch": "D01",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-STO-003"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "STO-004",
+      "group": "STO",
+      "origin": "NEW-13",
+      "requirement": "معالجة quota وفشل التخزين وتعارض البيانات",
+      "acceptance": "حقن فشل قبل/أثناء commit وتجربة تخزين حقيقية؛ آخر نسخة سليمة ومسودة قابلة للتصدير؛ لا علامة حفظ كاذبة ولا فقد سابق.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "implementationOwner": "Repository / AssetStore / FilePort",
+      "startBatch": "D01",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-STO-004"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "STO-005",
+      "group": "STO",
+      "origin": "NEW-13",
+      "requirement": "تنظيف آمن للأصول غير المرتبطة وcache",
+      "acceptance": "dry-run على أصول مستخدمة في كتاب/تاريخ/مهمة/مكتبة؛ يمنع حذفها، يعرض orphan فقط؛ موافقة صريحة واستعادة من backup؛ لا حذف آلي للأصل.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "implementationOwner": "Repository / AssetStore / FilePort",
+      "startBatch": "D01",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-STO-005"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "STO-006",
+      "group": "STO",
+      "origin": "NEW-13",
+      "requirement": "أرشفة ونقل المشاريع والمكتبات مع تحقق سلامة",
+      "acceptance": "تصدير مشروع كبير ثم استعادة في ملف متصفح مستقل؛ تطابق البصمات والروابط والموجهات والحقوق والمشتقات؛ رفض أرشيف تالف؛ لا حذف الأصل تلقائياً.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "implementationOwner": "Repository / AssetStore / FilePort",
+      "startBatch": "D01",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-STO-006"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    },
+    {
+      "id": "STO-007",
+      "group": "STO",
+      "origin": "NEW-13",
+      "requirement": "ميزانية أداء واختبار حمل قابل للتكرار",
+      "acceptance": "6 كتب×40 مشهداً و100 صفحة معاينة، قياس زمن الاستيراد والتصفح والتصدير والذاكرة في جهاز محدد؛ توثيق حدود الملفات والنتيجة؛ لا PASS إن تجاوزت الميزانية المثبتة مسبقاً.",
+      "status": "OPEN",
+      "source": "R02 — approved feature scope; detailed specification synthesized",
+      "relatedRequirements": [
+        "V6-FND-01",
+        "V6-FND-03",
+        "V6-FND-04",
+        "V6-FND-05",
+        "V6-UX-05",
+        "V6-QA-01",
+        "REC-011",
+        "REC-015",
+        "REC-018"
+      ],
+      "implementationOwner": "Repository / AssetStore / FilePort",
+      "startBatch": "D01",
+      "gateBatch": "D09",
+      "testIds": [
+        "AT-STO-007"
+      ],
+      "implementationPaths": [],
+      "evidence": []
+    }
+  ]
+}
