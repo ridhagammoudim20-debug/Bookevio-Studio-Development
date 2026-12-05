@@ -13,23 +13,17 @@
       "requirement": "توحيد Character DNA والمعاينة والقائمة وموجهات العربية والإنجليزية؛ إزالة تضارب القط والجرو، وتوحيد نوع ورقة المرجع فردي/2×2/2×3/زوايا/تعابير/وضعيات.",
       "acceptance": "تغيير نوع الشخصية ونوع الورقة ينعكس على كل المخرجات دون قيم قديمة؛ تحميل مرجع واعتماده وإعادة فتحه.",
       "evidence": "161952,162019",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Identity",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/core/promptEngine.ts",
-        "src/components/BookSetupView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-BUG-001"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-001",
@@ -47,8 +41,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UI-001",
@@ -66,8 +59,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-002",
@@ -85,8 +77,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-003",
@@ -104,8 +95,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "INT-001",
@@ -123,8 +113,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UI-002",
@@ -142,8 +131,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "ARCH-001",
@@ -161,8 +149,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-001",
@@ -180,8 +167,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D07",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-004",
@@ -199,8 +185,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D07",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-002",
@@ -220,8 +205,7 @@
       "batch": "D08",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "IMP-005",
@@ -241,8 +225,7 @@
       "batch": "D08",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "KDP-001",
@@ -260,8 +243,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D08",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "BUG-002",
@@ -279,8 +261,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D05",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-006",
@@ -298,8 +279,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D05",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "QA-001",
@@ -317,8 +297,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D05",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-003",
@@ -336,8 +315,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "ARCH-002",
@@ -355,8 +333,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-004",
@@ -374,8 +351,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-005",
@@ -393,8 +369,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D05",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "INT-002",
@@ -412,8 +387,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D05",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "DATA-001",
@@ -421,24 +395,17 @@
       "requirement": "مصدر واحد لحساب الصفحات والأصول، مع خريطة طباعة ورقمي وعينة منفصلة؛ توضيح صفحات بيضاء واستكمال الحد الأدنى والغلاف المستقل.",
       "acceptance": "عدد وترتيب الصفحات يطابق PDF الفعلي؛ بيان كل صفحة مضافة وسببها.",
       "evidence": "173849",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/core/qaEngine.ts",
-        "src/core/types.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-DATA-001"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "QA-002",
@@ -456,8 +423,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D09",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "INT-003",
@@ -475,8 +441,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D09",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-006",
@@ -494,8 +459,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D09",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-007",
@@ -503,22 +467,17 @@
       "requirement": "القائمة الجانبية العامة: كامل/أيقونات/مخفية، زر إظهار دائم، عرض قابل للتعديل ووضع تركيز يطوي صندوق الموجه؛ حفظ التفضيل RTL/LTR.",
       "acceptance": "استعادة المساحة فعلياً دون إعادة تحميل أو ضياع تعديلات أو zoom.",
       "evidence": "175148",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/App.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-UX-007"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "IMPLEMENTED_UNVERIFIED"
+      "r02Extensions": []
     },
     {
       "id": "BUG-003",
@@ -526,22 +485,17 @@
       "requirement": "نظام إشعارات موحد، اختفاء النجاح تلقائياً، إغلاق يدوي، إزالة التكرار، إنهاء إشعار المعالجة؛ مؤشر حفظ هادئ، تسجيل أخطاء الحفظ.",
       "acceptance": "تعديلات متتابعة لا تراكم رسائل؛ فشل الحفظ ظاهر ولا يدعي نجاحاً.",
       "evidence": "175504",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/App.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-BUG-003"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-007",
@@ -559,8 +513,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "INT-004",
@@ -578,8 +531,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-008",
@@ -597,8 +549,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "IMP-009",
@@ -616,8 +567,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D05",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-001",
@@ -637,8 +587,7 @@
       "batch": "D08",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-002",
@@ -658,8 +607,7 @@
       "batch": "D08",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-003",
@@ -677,8 +625,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D08",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-004",
@@ -698,8 +645,7 @@
       "batch": "D09",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-005",
@@ -717,8 +663,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D09",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-006",
@@ -736,8 +681,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D09",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-007",
@@ -755,8 +699,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-008",
@@ -774,8 +717,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-009",
@@ -795,8 +737,7 @@
       "batch": "D08",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-010",
@@ -817,8 +758,7 @@
       "r02Extensions": [
         "BFT",
         "JOB"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-011",
@@ -826,28 +766,21 @@
       "requirement": "تاريخ إصدارات الأصول — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
       "acceptance": "أصل غير قابل للتغيير ونقاط استعادة ونسخ مصححة وتعديل يدوي وحدود تخزين.",
       "evidence": "",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/App.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-REC-011"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "PLB",
         "LIC",
         "STO"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "REC-012",
@@ -867,8 +800,7 @@
       "batch": "D08",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-013",
@@ -888,8 +820,7 @@
       "batch": "D08",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-014",
@@ -909,8 +840,7 @@
       "batch": "D08",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "REC-015",
@@ -918,26 +848,19 @@
       "requirement": "استعادة المشروع — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
       "acceptance": "اختبار إغلاق مفاجئ وامتلاء التخزين وفشل الكتابة وترحيل البيانات واستعادة ZIP.",
       "evidence": "",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/App.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-REC-015"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "TEST_RESULTS.json"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "STO"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "REC-016",
@@ -945,22 +868,17 @@
       "requirement": "توحيد عرض المراحل — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
       "acceptance": "حصر STAGE_RENDERERS وإزالة wrapping المكرر بعد اختبار التبعيات.",
       "evidence": "",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/components/ProductionStagesView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-REC-016"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-017",
@@ -968,26 +886,19 @@
       "requirement": "منسق تحديث مركزي — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
       "acceptance": "events/versioning/invalidation، منع حلقات التحديث والتعارض.",
       "evidence": "",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/core/jobRunner.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-REC-017"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "JOB"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "REC-018",
@@ -995,27 +906,19 @@
       "requirement": "مصدر بيانات موحد — تطوير الموجود إن وجد، وعدم إنشاء وظيفة موازية.",
       "acceptance": "IDs وschema migration وmanifest مشترك، حفظ توافق النسخ القديمة.",
       "evidence": "",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/core/types.ts",
-        "src/core/storage.ts",
-        "src/core/seedData.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-REC-018"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "TEST_RESULTS.json"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "STO"
-      ],
-      "auditStatus": "IMPLEMENTED_VERIFIED"
+      ]
     },
     {
       "id": "REC-019",
@@ -1033,8 +936,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-020",
@@ -1052,8 +954,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D10",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-021",
@@ -1071,8 +972,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D10",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-022",
@@ -1090,8 +990,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D10",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "REC-023",
@@ -1109,8 +1008,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D05",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "BUG-004",
@@ -1118,26 +1016,19 @@
       "requirement": "مزامنة الموجهات حسب المشروع والكتاب والمرحلة والعنصر وإصدار البيانات؛ عزل التعديلات اليدوية ومنع تسرب موجه قديم أو نتيجة async متأخرة.",
       "acceptance": "اختبار مشروعين قط وجرو، تبديل سريع، تغيير العنوان والهوية والمقاس والصفحة واللغة، تعديل يدوي ثم تبديل وعودة؛ النسخ والتنزيل يطابقان السياق والإصدار، لا بيانات قديمة.",
       "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/core/promptEngine.ts",
-        "src/components/ProductionStagesView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-BUG-004"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "TEST_RESULTS.json"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "PLB"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "UX-008",
@@ -1145,25 +1036,19 @@
       "requirement": "ربط الموجه بصرياً ووظيفياً بالقسم المنتج له؛ بطاقة سياقية موحدة تعرض الهدف والمصادر والمرفقات والمخرج والخطوة التالية والحالة وأدوات النسخ والتحديث والتحرير والتنزيل.",
       "acceptance": "كل موجه مرتبط بعنصر صحيح؛ لا موجه دفعات في صانع الكتاب دون سبب واضح؛ الانتقال للمصدر والعودة، طي البطاقة، تحديث الحالة، وفحص النسخ والتصدير.",
       "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/components/ProductionStagesView.tsx",
-        "src/components/BookSetupView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-UX-008"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "PLB"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "DOC-001",
@@ -1181,8 +1066,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D10",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "UX-009",
@@ -1194,18 +1078,13 @@
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/components/ProductionStagesView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-UX-009"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "PLACEHOLDER"
+      "r02Extensions": []
     },
     {
       "id": "UX-010",
@@ -1213,226 +1092,150 @@
       "requirement": "توحيد نظام تصميم القوائم والأزرار والاختيارات وتجميعها حسب الوظيفة والأولوية؛ فصل الإنتاج والتحرير والفحص والتصدير والحذف؛ تطبيقه في المراحل الثماني.",
       "acceptance": "فحص جميع المراحل في أحجام شاشة وثيمات مختلفة، عدم تداخل أو قص أو ازدواجية، حالات تركيز وتعطيل وتحميل واضحة، أزرار تعمل فعلياً ومقارنة قبل/بعد.",
       "evidence": "طلب المستخدم بعد الحزمة الأولى؛ PROMPT_SYNC_SPEC.md / UX_HELP_GUIDE_SPEC.md",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "newWorkstream": "Foundation",
       "source": "R03/BUG_REGISTER.json",
       "note": "Legacy stage numbers are historical; preserve functional acceptance, apply six-stage architecture.",
-      "implementationPaths": [
-        "src/App.tsx",
-        "src/index.css"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-UX-010"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-FND-01",
       "group": "FND",
       "requirement": "نواة مستقلة عن DOM والمنصة؛ واجهات async للتخزين والأصول والملفات والمهام وPDF والذكاء الاصطناعي، مع محول محلي فقط حالياً.",
       "acceptance": "اختبار النواة بمحول ذاكرة وبمحول محلي فعلي؛ لا استدعاءات DOM أو network داخل قواعد المجال.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/core/promptEngine.ts",
-        "src/core/qaEngine.ts",
-        "src/core/jobRunner.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-FND-01"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "TEST_RESULTS.json",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "JOB",
         "STO"
-      ],
-      "auditStatus": "IMPLEMENTED_VERIFIED"
+      ]
     },
     {
       "id": "V6-FND-02",
       "group": "FND",
       "requirement": "مخرج تشغيل file:// بلا خادم أو تثبيت أو CDN أو fetch لموارد محلية غير مدعومة؛ JS كلاسيكي مجمع وتبعيات وخطوط مرخصة محلية؛ أدوات التطوير لا تلزم المستخدم.",
       "acceptance": "فك ZIP في مسار جديد يحوي العربية والمسافات، فتح index.html في Chrome وEdge مع الشبكة مقطوعة، إثبات جميع الوظائف الأساسية وعدم طلب HTTP.",
-      "status": "BLOCKED",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "vite.portable.config.ts",
-        "scripts/build-portable.mjs",
-        "dist-portable/index.html",
-        "index.html",
-        "src/index.css"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-FND-02"
       ],
-      "evidenceArtifacts": [
-        "dist-portable/BUILD_MANIFEST.json",
-        "PORTABLE_BUILD_REPORT.md",
-        "BLOCKERS.md",
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "BLOCKED"
+      "r02Extensions": []
     },
     {
       "id": "V6-FND-03",
       "group": "FND",
       "requirement": "IndexedDB للأصول والبيانات المعاملية حيث يدعمه المتصفح؛ localStorage للتفضيلات الصغيرة فقط؛ كشف عدم توفر التخزين، وضع آمن مع تصدير صريح، لا نجاح حفظ وهمي.",
       "acceptance": "اختبار quota وفشل المعاملة وإغلاق مفاجئ وتعارض تبويبين؛ آخر حالة سليمة قابلة للاستعادة؛ لا فقد مسودة.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/App.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-FND-03"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "TEST_RESULTS.json",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "JOB",
         "STO"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-FND-04",
       "group": "FND",
       "requirement": "صيغة .kdpstudio و.kdplibrary بصيغة ZIP مع manifest/schemaVersion وhashes ومراجع مستقرة وأصول أصلية ومعالجة وإصدارات؛ ترحيل v5 وAlpha01 غير مدمر.",
       "acceptance": "نقل بين مجلدين وملفي متصفح وجهازين عند توفرهما؛ تطابق البصمات والعلاقات؛ رفض الأرشيف التالف واجتياز round-trip.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/components/ProjectsFactoryView.tsx",
-        "src/components/KnowledgeHubView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-FND-04"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "BFT",
         "STO"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-FND-05",
       "group": "FND",
       "requirement": "فصل portable build عن المصدر؛ تجهيز capability adapters ونموذج revisions وchange log للويب والمكتبي لاحقاً فقط؛ لا Electron/Tauri أو SaaS أو حسابات أو API مدفوعة الآن.",
       "acceptance": "لا تبعيات تشغيل خاصة بمنصة في النواة؛ وثيقة امتداد لاحقة؛ بناء محلي قابل للتكرار دون خدمة خارجية.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "vite.portable.config.ts",
-        "scripts/build-portable.mjs",
-        "src/core/storage.ts",
-        "src/core/types.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-FND-05"
       ],
-      "evidenceArtifacts": [
-        "dist-portable/BUILD_MANIFEST.json",
-        "PORTABLE_BUILD_REPORT.md",
-        "TEST_RESULTS.json"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "STO"
-      ],
-      "auditStatus": "IMPLEMENTED_VERIFIED"
+      ]
     },
     {
       "id": "V6-FND-06",
       "group": "FND",
       "requirement": "أمن المدخلات: حدود الحجم وعدد الملفات وفك الضغط، منع path traversal وZIP bombs وHTML/SVG نشط وexternal refs، حماية CSV formulas؛ لا تنفيذ تعليمات مستوردة.",
       "acceptance": "عينات هجومية آمنة ترفض قبل الحفظ أو العرض؛ لا تعديل للمصدر أو الشبكة؛ تقرير سبب الرفض.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/qaEngine.ts",
-        "src/core/storage.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-FND-06"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "TEST_RESULTS.json"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "LIC"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-UX-01",
       "group": "UX",
       "requirement": "قائمة رئيسية: القيادة، المشاريع والسلاسل، تخصيص الكتاب، المعرفة، الإنتاج بست مراحل، التسويق والنشر، أدوات عامة؛ السوق مؤجل؛ لا لوحة إنتاج متكاملة موازية.",
       "acceptance": "مصفوفة تنقل كاملة؛ كل وظيفة قديمة ذات موقع جديد؛ التتبع والجودة مستمران.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/App.tsx",
-        "src/components/DashboardView.tsx",
-        "src/components/BlueprintTraceabilityView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-UX-01"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-UX-02",
       "group": "UX",
       "requirement": "شريط علوي للكتاب النشط والحفظ واللغة والثيم؛ لوحات قابلة لتغيير العرض والطي، وضع تركيز، مبسط/احترافي/خبير من نفس البيانات؛ RTL/LTR واستجابة للشاشات.",
       "acceptance": "لقطات فعلية عربية وإنجليزية فاتحة وداكنة بأحجام متعددة؛ لوحة مفاتيح ولمس؛ لا تداخل أو فقد مسودة.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/App.tsx",
-        "src/core/i18n.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-UX-02"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts",
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-UX-03",
@@ -1441,44 +1244,32 @@
       "acceptance": "اختيار مرئي يغير التفاصيل والموجه الصحيح؛ إظهار المكتبة كاملة عند تجاوز الترشيح.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/BookSetupView.tsx",
-        "src/components/KnowledgeHubView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-UX-03"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "CMP"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      ]
     },
     {
       "id": "V6-UX-04",
       "group": "UX",
       "requirement": "بطاقة موجه سياقية موحدة بجانب المنتج: الغرض والمصادر والمرفقات والمخرج والخطوة التالية ونسخ/تنزيل/تحديث/تحرير وحالة قديم؛ مساعدة مرتبطة بدليل محلي.",
       "acceptance": "جرد كل أنواع الموجهات واختبار النسخ والتعديل وإخفاء اللوحة واستعادة السياق.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/ProductionStagesView.tsx",
-        "src/core/promptEngine.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-UX-04"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "PLB"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-UX-05",
@@ -1487,20 +1278,15 @@
       "acceptance": "100 رسمة؛ لا ترتيب مكرر؛ فشل الحفظ يمنع الإغلاق ويظهر السبب؛ معاينة وتصدير متطابقان.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/ProductionStagesView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-UX-05"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D01",
       "r02Extensions": [
         "STO"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      ]
     },
     {
       "id": "V6-PAI-01",
@@ -1509,21 +1295,15 @@
       "acceptance": "إنشاء Cozy وMandala وتعليمي وواقعي من نفس النموذج دون حقول إلزامية غير ملائمة.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/ProjectsFactoryView.tsx",
-        "src/components/BookSetupView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-PAI-01"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      ]
     },
     {
       "id": "V6-PAI-02",
@@ -1532,19 +1312,13 @@
       "acceptance": "توليد مواصفات مشتركة من تركيبات مختلفة؛ إضافة أسلوب مخصص وتصديره واستعادته.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/BookSetupView.tsx",
-        "src/core/seedData.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-PAI-02"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
-      "r02Extensions": [],
-      "auditStatus": "PLACEHOLDER"
+      "r02Extensions": []
     },
     {
       "id": "V6-PAI-03",
@@ -1553,20 +1327,15 @@
       "acceptance": "تحذير عند تعقيد مرتفع لصغير السن مع حل قابل للتجاوز؛ حماية الفروق الفنية المقصودة.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/BookSetupView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-PAI-03"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
       "r02Extensions": [
         "CMP"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      ]
     },
     {
       "id": "V6-PAI-04",
@@ -1581,28 +1350,22 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D03",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-KHI-01",
       "group": "KHI",
       "requirement": "مركز عام مستقل مع وصول سياقي من المشروع والمشاهد والشخصية والملامح والأماكن والقوالب؛ تحديث بعد الاستيراد دون فقد إعدادات المشروع.",
       "acceptance": "استيراد عين جديدة داخل سياق الشخصية ثم اختيارها؛ العودة للسياق نفسه.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/KnowledgeHubView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-KHI-01"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-KHI-02",
@@ -1611,43 +1374,32 @@
       "acceptance": "بحث وتصفية متعددة وإدارة التصنيفات دون قطع العلاقات عند إعادة التسمية.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/KnowledgeHubView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-KHI-02"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
       "r02Extensions": [
         "CMP"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      ]
     },
     {
       "id": "V6-KHI-03",
       "group": "KHI",
       "requirement": "تصدير كامل أو فرعي أو عناصر محددة أو نتائج التصفية؛ JSON/CSV/XLSX، قالب فارغ وأمثلة وتصنيفات وفهرس مختصر؛ حزمة AI ZIP بمخطط وإصدار وقواعد استيراد وموجه.",
       "acceptance": "تصدير قالب العيون والأحداث والمطبخ؛ استيراد بيانات جديدة صحيحة بلا فقد الحقول أو العلاقات.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/components/KnowledgeHubView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-KHI-03"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
       "r02Extensions": [
         "PLB"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-KHI-04",
@@ -1656,39 +1408,28 @@
       "acceptance": "تغيير الفلاتر يغير الموجه والمخطط والفهرس الصحيحين؛ لا طلب صور إلزامي عند إثراء النصوص.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/KnowledgeHubView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-KHI-04"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
-      "r02Extensions": [],
-      "auditStatus": "PLACEHOLDER"
+      "r02Extensions": []
     },
     {
       "id": "V6-KHI-05",
       "group": "KHI",
       "requirement": "استيراد معاينة وربط الأعمدة والتحقق من schema والتكرار الدقيق والتشابه المحتمل والتعارضات؛ اعتماد انتقائي وتقرير وتراجع؛ لا دمج تخميني.",
       "acceptance": "اختبار Unicode وCSV مقتبس وXLSX وملف ناقص ومعرف متكرر وعلاقة مجهولة؛ rollback كامل.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/components/KnowledgeHubView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-KHI-05"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D03",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-KHI-06",
@@ -1705,8 +1446,7 @@
       "batch": "D03",
       "r02Extensions": [
         "LIC"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-CHR-01",
@@ -1721,8 +1461,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-CHR-02",
@@ -1737,8 +1476,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-CHR-03",
@@ -1753,8 +1491,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-CHR-04",
@@ -1769,8 +1506,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-EVT-01",
@@ -1785,8 +1521,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-EVT-02",
@@ -1803,8 +1538,7 @@
       "batch": "D04",
       "r02Extensions": [
         "CMP"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-EVT-03",
@@ -1819,8 +1553,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-EVT-04",
@@ -1840,75 +1573,57 @@
         "PLB",
         "LIC",
         "JOB"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-VEC-01",
       "group": "VEC",
       "requirement": "SVG أصلي افتراضياً للمشاريع الجديدة؛ Raster بديل فوري على مستوى الكتاب/الدفعة/المشهد؛ Hybrid طريقة تركيب، لا توليد مزدوج إجباري؛ الإعداد لا يغير الرسومات السابقة.",
       "acceptance": "تبديل الصيغة يغير فقط كتلة المخرج والتعليمات التقنية؛ المشهد وDNA ثابتان؛ مشروع جديد SVG.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/types.ts",
-        "src/core/promptEngine.ts",
-        "src/components/BookSetupView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-VEC-01"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D04",
-      "r02Extensions": [],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-VEC-02",
       "group": "VEC",
       "requirement": "محرك موجهات حتمي من سياق bookId/stage/function/targetId/language/variant/revision؛ مكونات مشتركة وتخصص حسب الشخصية والمشهد والغلاف والصفحات والتسويق؛ عزل التحرير اليدوي والتحديث.",
       "acceptance": "اختبار قط وجرو وتبديل سريع وتغيير عنوان وهوية ولغة ومقاس؛ نسخ وتنزيل يطابقان السياق؛ رفض async قديم.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/promptEngine.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-VEC-02"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D04",
       "r02Extensions": [
         "PLB",
         "CMP"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-VEC-03",
       "group": "VEC",
       "requirement": "Native SVG source حقيقي: paths/shapes/viewBox وإغلاق مقصود وسلامة المنحنيات؛ لا raster مضمن في الوضع الخالص؛ Raster بدقة مناسبة للحجم الفعلي؛ لا ادعاء قدرة مزود غير متوفرة.",
       "acceptance": "استيراد SVG حقيقي وSVG مزيف يحتوي image وPNG/WebP/JPG؛ تصنيف المحتوى لا الامتداد وإظهار السبب.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/qaEngine.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-VEC-03"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D02",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-VEC-04",
@@ -1925,8 +1640,7 @@
       "batch": "D04",
       "r02Extensions": [
         "PLB"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-VEC-05",
@@ -1943,8 +1657,7 @@
       "batch": "D02",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-VEC-06",
@@ -1961,8 +1674,7 @@
       "batch": "D05",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-TPL-01",
@@ -1977,8 +1689,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-TPL-02",
@@ -1993,8 +1704,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-TPL-03",
@@ -2011,8 +1721,7 @@
       "batch": "D06",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-TPL-04",
@@ -2029,8 +1738,7 @@
       "batch": "D06",
       "r02Extensions": [
         "CMP"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-PRT-01",
@@ -2045,8 +1753,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-PRT-02",
@@ -2061,30 +1768,24 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D06",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "V6-PRT-03",
       "group": "PRT",
       "requirement": "حساب الدقة الفعلية بعد التحجيم، الهوامش والقص والكعب من العدد النهائي؛ تكييف الموجهات والقوالب والغلاف تلقائياً؛ تكلفة طباعة تقديرية بمصدر وتاريخ.",
       "acceptance": "تغيير الورق والمقاس والصفحات يحدث التبعيات؛ المقاسات من PDF الفعلي؛ فحص مستقل.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/qaEngine.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-PRT-03"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D06",
       "r02Extensions": [
         "CMP"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-COV-01",
@@ -2093,18 +1794,13 @@
       "acceptance": "تعديل ثم حفظ واستعادة ومقارنة PDF؛ اختبار مقاسات وكعب مختلفة.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/ProductionStagesView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-COV-01"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D07",
-      "r02Extensions": [],
-      "auditStatus": "PLACEHOLDER"
+      "r02Extensions": []
     },
     {
       "id": "V6-COV-02",
@@ -2113,18 +1809,13 @@
       "acceptance": "غلاف مرفوع لا يتلقى نصاً ثانياً؛ المعاينة الإرشادية لا تظهر في ملف الطباعة.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/ProductionStagesView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-COV-02"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D07",
-      "r02Extensions": [],
-      "auditStatus": "PLACEHOLDER"
+      "r02Extensions": []
     },
     {
       "id": "V6-MKT-01",
@@ -2133,20 +1824,15 @@
       "acceptance": "تصدير عينة نحو 10 صفحات قابلة للتعديل؛ نقص الأصول الاختيارية لا يمنعها ويبلغ؛ لا خلط Read Sample مع A+.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/MarketingPublishingView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-MKT-01"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D08",
       "r02Extensions": [
         "CLR"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      ]
     },
     {
       "id": "V6-MKT-02",
@@ -2155,20 +1841,15 @@
       "acceptance": "جزء جديد يحتفظ بالهوية المطلوبة دون حالات قديمة؛ تقرير تكرار دقيق/تشابه للمراجعة.",
       "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/components/MarketingPublishingView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-MKT-02"
       ],
-      "evidenceArtifacts": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D08",
       "r02Extensions": [
         "BFT"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      ]
     },
     {
       "id": "V6-MKT-03",
@@ -2186,55 +1867,43 @@
       "r02Extensions": [
         "LIC",
         "JOB"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-QA-01",
       "group": "QA",
       "requirement": "فحص مستمر انتقائي عند تغير الأصل أو الإعداد، ثم شامل للـPDF والغلاف الفعليين؛ حالات PASS/FAIL/WARNING/NOT_RUN/STALE/RUNNING/HUMAN_REVIEW/BLOCKED؛ بصمة تبعيات.",
       "acceptance": "تغيير أصل أو مقاس أو قاعدة يبطل النتائج المتأثرة؛ مهمة قديمة لا تستبدل الجديدة؛ الانتقال إلى الخطأ.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/qaEngine.ts",
-        "src/components/ProductionStagesView.tsx"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-QA-01"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D09",
       "r02Extensions": [
         "JOB",
         "STO"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-QA-02",
       "group": "QA",
       "requirement": "فحص هندسي وتقني مستقل عن فني: المسارات، raster/hybrid، دقة، trim/bleed/margins/fonts/blank/spine، قابلية التلوين حسب الأسلوب؛ اتساق بصري والرفيق وحلول الأنشطة بدليل أو بشري.",
       "acceptance": "فحص ملفات PDF نفسها بأداة مستقلة؛ تسجيل التغطية لكل صفحة وأصل، لا ادعاء جمالية أو رؤية دون دليل.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "conversation decisions; consolidated specification",
-      "implementationPaths": [
-        "src/core/qaEngine.ts"
-      ],
+      "implementationPaths": [],
       "testIds": [
         "AT-V6-QA-02"
       ],
-      "evidenceArtifacts": [
-        "tests/foundation.test.ts"
-      ],
+      "evidenceArtifacts": [],
       "batch": "D09",
       "r02Extensions": [
         "CLR",
         "LIC"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      ]
     },
     {
       "id": "V6-QA-03",
@@ -2251,8 +1920,7 @@
       "batch": "D09",
       "r02Extensions": [
         "LIC"
-      ],
-      "auditStatus": "NOT_STARTED"
+      ]
     },
     {
       "id": "V6-QA-04",
@@ -2267,8 +1935,7 @@
       ],
       "evidenceArtifacts": [],
       "batch": "D09",
-      "r02Extensions": [],
-      "auditStatus": "NOT_STARTED"
+      "r02Extensions": []
     },
     {
       "id": "BFT-001",
@@ -2297,13 +1964,8 @@
       "testIds": [
         "AT-BFT-001"
       ],
-      "implementationPaths": [
-        "src/components/ProjectsFactoryView.tsx"
-      ],
-      "evidence": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "BFT-002",
@@ -2333,8 +1995,7 @@
         "AT-BFT-002"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "BFT-003",
@@ -2364,8 +2025,7 @@
         "AT-BFT-003"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "BFT-004",
@@ -2395,8 +2055,7 @@
         "AT-BFT-004"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "BFT-005",
@@ -2426,8 +2085,7 @@
         "AT-BFT-005"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "BFT-006",
@@ -2456,14 +2114,8 @@
       "testIds": [
         "AT-BFT-006"
       ],
-      "implementationPaths": [
-        "src/components/DashboardView.tsx",
-        "src/components/ProjectsFactoryView.tsx"
-      ],
-      "evidence": [
-        "D01_FOUNDATION_REPORT.md"
-      ],
-      "auditStatus": "PLACEHOLDER"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "BFT-007",
@@ -2493,8 +2145,7 @@
         "AT-BFT-007"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "BFT-008",
@@ -2524,8 +2175,7 @@
         "AT-BFT-008"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "PLB-001",
@@ -2533,7 +2183,7 @@
       "origin": "NEW-02",
       "requirement": "إدارة إصدارات الموجهات ونصها وسياقها الفعلي",
       "acceptance": "تعديل موجه ثم تغيير DNA؛ الإصدار القديم وsnapshot والنص الفعلي يبقون قابلين للفتح والتصدير.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-VEC-02",
@@ -2551,14 +2201,8 @@
       "testIds": [
         "AT-PLB-001"
       ],
-      "implementationPaths": [
-        "src/core/promptEngine.ts",
-        "src/core/types.ts"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "PLB-002",
@@ -2585,8 +2229,7 @@
         "AT-PLB-002"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "PLB-003",
@@ -2613,8 +2256,7 @@
         "AT-PLB-003"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "PLB-004",
@@ -2622,7 +2264,7 @@
       "origin": "NEW-02",
       "requirement": "ملفات تخصيص المزودين مع capabilities وقواعد إخراج",
       "acceptance": "تبديل ملف مزود يغير الصياغة التقنية المسموحة فقط، لا الهوية؛ مزود غير مثبت القدرة على SVG يظهر تنبيهاً ولا يعد بمخرج أصلي.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-VEC-02",
@@ -2640,13 +2282,8 @@
       "testIds": [
         "AT-PLB-004"
       ],
-      "implementationPaths": [
-        "src/core/promptEngine.ts"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "PLB-005",
@@ -2673,8 +2310,7 @@
         "AT-PLB-005"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "PLB-006",
@@ -2701,8 +2337,7 @@
         "AT-PLB-006"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "PLB-007",
@@ -2729,8 +2364,7 @@
         "AT-PLB-007"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "PLB-008",
@@ -2757,8 +2391,7 @@
         "AT-PLB-008"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CMP-001",
@@ -2784,8 +2417,7 @@
         "AT-CMP-001"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CMP-002",
@@ -2811,8 +2443,7 @@
         "AT-CMP-002"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CMP-003",
@@ -2838,8 +2469,7 @@
         "AT-CMP-003"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CMP-004",
@@ -2865,8 +2495,7 @@
         "AT-CMP-004"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CMP-005",
@@ -2892,8 +2521,7 @@
         "AT-CMP-005"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CMP-006",
@@ -2919,8 +2547,7 @@
         "AT-CMP-006"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CLR-001",
@@ -2948,8 +2575,7 @@
         "AT-CLR-001"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CLR-002",
@@ -2977,8 +2603,7 @@
         "AT-CLR-002"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CLR-003",
@@ -3006,8 +2631,7 @@
         "AT-CLR-003"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CLR-004",
@@ -3035,8 +2659,7 @@
         "AT-CLR-004"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CLR-005",
@@ -3064,8 +2687,7 @@
         "AT-CLR-005"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CLR-006",
@@ -3093,8 +2715,7 @@
         "AT-CLR-006"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "CLR-007",
@@ -3122,8 +2743,7 @@
         "AT-CLR-007"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "LIC-001",
@@ -3149,8 +2769,7 @@
         "AT-LIC-001"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "LIC-002",
@@ -3176,8 +2795,7 @@
         "AT-LIC-002"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "LIC-003",
@@ -3203,8 +2821,7 @@
         "AT-LIC-003"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "LIC-004",
@@ -3230,8 +2847,7 @@
         "AT-LIC-004"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "LIC-005",
@@ -3257,8 +2873,7 @@
         "AT-LIC-005"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "LIC-006",
@@ -3266,7 +2881,7 @@
       "origin": "NEW-11",
       "requirement": "جرد تراخيص مكتبات البرنامج والخطوط والموارد الموزعة",
       "acceptance": "SBOM/THIRD_PARTY_NOTICES ومصادر وإصدارات وأذونات توزيع؛ أي رخصة غير واضحة تمنع التوزيع المعني حتى مراجعتها؛ لا ربط بنجاح فحص محتوى الكتاب.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-06",
@@ -3283,14 +2898,8 @@
       "testIds": [
         "AT-LIC-006"
       ],
-      "implementationPaths": [
-        "package.json",
-        "D00_SOURCE_AUDIT.md"
-      ],
-      "evidence": [
-        "D00_SOURCE_AUDIT.md"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "JOB-001",
@@ -3298,7 +2907,7 @@
       "origin": "NEW-12",
       "requirement": "طابور دائم موحد للمعالجة والفحص والمعاينات والتصدير",
       "acceptance": "تسجيل 10 مهام من كتابين وتبعياتها، عرض حالة فعلية وتقدم محسوب؛ إغلاق وإعادة فتح يعرض آخر checkpoint.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-01",
@@ -3315,14 +2924,8 @@
       "testIds": [
         "AT-JOB-001"
       ],
-      "implementationPaths": [
-        "src/core/jobRunner.ts",
-        "src/core/storage.ts"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "JOB-002",
@@ -3348,8 +2951,7 @@
         "AT-JOB-002"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "JOB-003",
@@ -3375,8 +2977,7 @@
         "AT-JOB-003"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "JOB-004",
@@ -3384,7 +2985,7 @@
       "origin": "NEW-12",
       "requirement": "عزل السياق والتبعيات وإبطال النتائج القديمة",
       "acceptance": "تغيير bookId/إصدار أصل أثناء مهمة؛ لا كتابة في كتاب آخر أو اعتماد ناتج stale؛ إدارة المهام التابعة بشكل صحيح.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-01",
@@ -3401,13 +3002,8 @@
       "testIds": [
         "AT-JOB-004"
       ],
-      "implementationPaths": [
-        "src/core/jobRunner.ts"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "JOB-005",
@@ -3433,8 +3029,7 @@
         "AT-JOB-005"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "JOB-006",
@@ -3460,8 +3055,7 @@
         "AT-JOB-006"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "JOB-007",
@@ -3469,7 +3063,7 @@
       "origin": "NEW-12",
       "requirement": "تنسيق الوصول بين التبويبات والتعافي من الانقطاع",
       "acceptance": "تبويبان يحاولان المهمة نفسها؛ عامل واحد أو رفض آمن؛ إغلاق أثناء التنفيذ ثم INTERRUPTED/استئناف، لا SUCCEEDED بلا دليل.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-01",
@@ -3486,14 +3080,8 @@
       "testIds": [
         "AT-JOB-007"
       ],
-      "implementationPaths": [
-        "src/core/jobRunner.ts",
-        "src/App.tsx"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "STO-001",
@@ -3501,7 +3089,7 @@
       "origin": "NEW-13",
       "requirement": "حساب المساحة بحسب نوع الأصل والمشروع والإصدارات",
       "acceptance": "مقارنة مجموع bytes الفعلية مع الفئات والتخزين المشترك دون احتساب مزدوج؛ quota مجهول يظهر مجهولاً، لا قيم افتراضية كحقائق.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-01",
@@ -3520,13 +3108,8 @@
       "testIds": [
         "AT-STO-001"
       ],
-      "implementationPaths": [
-        "src/core/storage.ts"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "STO-002",
@@ -3534,7 +3117,7 @@
       "origin": "NEW-13",
       "requirement": "إزالة التكرار الفيزيائي مع حماية هويات الأصول",
       "acceptance": "استيراد نفس الملف مرتين في كتابين؛ نسخة bytes واحدة ومراجع/حقوق مستقلة؛ حذف مرجع لا يحذف المحتوى المشترك.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-01",
@@ -3553,13 +3136,8 @@
       "testIds": [
         "AT-STO-002"
       ],
-      "implementationPaths": [
-        "src/core/storage.ts"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "STO-003",
@@ -3587,8 +3165,7 @@
         "AT-STO-003"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "STO-004",
@@ -3596,7 +3173,7 @@
       "origin": "NEW-13",
       "requirement": "معالجة quota وفشل التخزين وتعارض البيانات",
       "acceptance": "حقن فشل قبل/أثناء commit وتجربة تخزين حقيقية؛ آخر نسخة سليمة ومسودة قابلة للتصدير؛ لا علامة حفظ كاذبة ولا فقد سابق.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-01",
@@ -3615,14 +3192,8 @@
       "testIds": [
         "AT-STO-004"
       ],
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/App.tsx"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "STO-005",
@@ -3650,8 +3221,7 @@
         "AT-STO-005"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     },
     {
       "id": "STO-006",
@@ -3659,7 +3229,7 @@
       "origin": "NEW-13",
       "requirement": "أرشفة ونقل المشاريع والمكتبات مع تحقق سلامة",
       "acceptance": "تصدير مشروع كبير ثم استعادة في ملف متصفح مستقل؛ تطابق البصمات والروابط والموجهات والحقوق والمشتقات؛ رفض أرشيف تالف؛ لا حذف الأصل تلقائياً.",
-      "status": "IN_PROGRESS",
+      "status": "OPEN",
       "source": "R02 — approved feature scope; detailed specification synthesized",
       "relatedRequirements": [
         "V6-FND-01",
@@ -3678,15 +3248,8 @@
       "testIds": [
         "AT-STO-006"
       ],
-      "implementationPaths": [
-        "src/core/storage.ts",
-        "src/components/ProjectsFactoryView.tsx",
-        "src/components/KnowledgeHubView.tsx"
-      ],
-      "evidence": [
-        "tests/foundation.test.ts"
-      ],
-      "auditStatus": "PARTIALLY_IMPLEMENTED"
+      "implementationPaths": [],
+      "evidence": []
     },
     {
       "id": "STO-007",
@@ -3714,20 +3277,7 @@
         "AT-STO-007"
       ],
       "implementationPaths": [],
-      "evidence": [],
-      "auditStatus": "NOT_STARTED"
+      "evidence": []
     }
-  ],
-  "auditSummary": {
-    "auditedAt": "2026-12-04T23:37:26.212Z",
-    "batchScope": "D00-D01",
-    "counts": {
-      "IMPLEMENTED_VERIFIED": 3,
-      "IMPLEMENTED_UNVERIFIED": 1,
-      "PARTIALLY_IMPLEMENTED": 35,
-      "PLACEHOLDER": 14,
-      "NOT_STARTED": 105,
-      "BLOCKED": 1
-    }
-  }
+  ]
 }
