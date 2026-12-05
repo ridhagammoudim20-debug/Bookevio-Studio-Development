@@ -1,12 +1,17 @@
 import React, { useState } from 'react';
-import { Download, Plus, Search } from 'lucide-react';
+import { Download, Plus, Search, Upload } from 'lucide-react';
 import { KnowledgeItem, Language } from '../core/types';
+import {
+  exportPortableKnowledgeFile,
+  parsePortableKnowledgeEnvelope,
+} from '../core/storage';
 import { t } from '../core/i18n';
 
 interface KnowledgeHubViewProps {
   lang: Language;
   items: KnowledgeItem[];
   onAddItem: (item: KnowledgeItem) => void;
+  onImportItems: (items: KnowledgeItem[]) => { added: number; skipped: number };
 }
 
 const KINDS: Array<{ id: KnowledgeItem['kind'] | 'all'; ar: string; en: string }> = [
@@ -18,7 +23,12 @@ const KINDS: Array<{ id: KnowledgeItem['kind'] | 'all'; ar: string; en: string }
   { id: 'print_rule', ar: 'قواعد الطباعة', en: 'Print Rules' },
 ];
 
-export const KnowledgeHubView: React.FC<KnowledgeHubViewProps> = ({ lang, items, onAddItem }) => {
+export const KnowledgeHubView: React.FC<KnowledgeHubViewProps> = ({
+  lang,
+  items,
+  onAddItem,
+  onImportItems,
+}) => {
   const [kindFilter, setKindFilter] = useState<KnowledgeItem['kind'] | 'all'>('all');
   const [query, setQuery] = useState('');
   const [showAdd, setShowAdd] = useState(false);
@@ -27,6 +37,7 @@ export const KnowledgeHubView: React.FC<KnowledgeHubViewProps> = ({ lang, items,
   const [titleEn, setTitleEn] = useState('');
   const [summaryAr, setSummaryAr] = useState('');
   const [summaryEn, setSummaryEn] = useState('');
+  const [importNotice, setImportNotice] = useState<string>('');
 
   const filtered = items.filter((item) => {
     if (kindFilter !== 'all' && item.kind !== kindFilter) return false;
@@ -63,27 +74,36 @@ export const KnowledgeHubView: React.FC<KnowledgeHubViewProps> = ({ lang, items,
   };
 
   const handleExportJson = () => {
-    const blob = new Blob(
-      [
-        JSON.stringify(
-          {
-            format: 'bookevio.knowledge.library',
-            exportedAt: new Date().toISOString(),
-            count: filtered.length,
-            items: filtered,
-          },
-          null,
-          2,
-        ),
-      ],
-      { type: 'application/json' },
-    );
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `bookevio-knowledge-${kindFilter}.bookevlib.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+    exportPortableKnowledgeFile(filtered, kindFilter);
+  };
+
+  const handleImportJson = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = parsePortableKnowledgeEnvelope(String(reader.result ?? ''));
+        const result = onImportItems(parsed);
+        setImportNotice(
+          t(
+            lang,
+            `تم استيراد المكتبة بنجاح: أضيف ${result.added} سجل وتخطي ${result.skipped} مكرر.`,
+            `Library imported: ${result.added} added, ${result.skipped} duplicate(s) skipped.`,
+          ),
+        );
+      } catch (err) {
+        setImportNotice(
+          t(
+            lang,
+            `رفض الاستيراد: ${err instanceof Error ? err.message : 'ملف غير صالح'}`,
+            `Import rejected: ${err instanceof Error ? err.message : 'Invalid file'}`,
+          ),
+        );
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
   };
 
   return (
@@ -102,7 +122,12 @@ export const KnowledgeHubView: React.FC<KnowledgeHubViewProps> = ({ lang, items,
           </p>
         </div>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2.5">
+          <label className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg cursor-pointer whitespace-nowrap">
+            <Upload className="w-3.5 h-3.5" />
+            <span>{t(lang, 'استيراد .bookevlib.json', 'Import .bookevlib.json')}</span>
+            <input type="file" accept=".json" onChange={handleImportJson} className="hidden" />
+          </label>
           <button
             type="button"
             onClick={handleExportJson}
@@ -121,6 +146,12 @@ export const KnowledgeHubView: React.FC<KnowledgeHubViewProps> = ({ lang, items,
           </button>
         </div>
       </div>
+
+      {importNotice && (
+        <p className="text-xs font-medium text-indigo-700 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-900 rounded-lg px-3.5 py-2.5">
+          {importNotice}
+        </p>
+      )}
 
       {/* Filters & Search */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">

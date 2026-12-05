@@ -12,12 +12,17 @@ interface BlueprintTraceabilityViewProps {
 
 interface TraceabilityItem {
   id: string;
-  phase: string;
+  phase?: string;
+  group?: string;
   requirement: string;
   acceptance: string;
   status: string;
-  newWorkstream: string;
-  batch: string;
+  auditStatus?: string;
+  newWorkstream?: string;
+  implementationOwner?: string;
+  batch?: string;
+  startBatch?: string;
+  gateBatch?: string;
   testIds: string[];
 }
 
@@ -27,21 +32,28 @@ export const BlueprintTraceabilityView: React.FC<BlueprintTraceabilityViewProps>
 
   const items = requirementsData.items as TraceabilityItem[];
 
+  const getBatch = (item: TraceabilityItem) => item.batch ?? item.gateBatch ?? 'R02';
+  const getWorkstream = (item: TraceabilityItem) =>
+    item.newWorkstream ?? item.group ?? item.implementationOwner ?? '—';
+
   const batches = useMemo(() => {
-    const set = new Set<string>(items.map((i) => i.batch));
+    const set = new Set<string>(items.map((i) => i.batch ?? i.gateBatch ?? 'R02'));
     return ['ALL', ...Array.from(set).sort()];
   }, [items]);
 
   const filtered = useMemo(() => {
     return items.filter((item) => {
-      if (batchFilter !== 'ALL' && item.batch !== batchFilter) return false;
+      const batch = item.batch ?? item.gateBatch ?? 'R02';
+      const workstream = item.newWorkstream ?? item.group ?? item.implementationOwner ?? '';
+      if (batchFilter !== 'ALL' && batch !== batchFilter) return false;
       if (!query.trim()) return true;
       const q = query.toLowerCase();
       return (
         item.id.toLowerCase().includes(q) ||
         item.requirement.toLowerCase().includes(q) ||
-        item.newWorkstream.toLowerCase().includes(q) ||
-        item.batch.toLowerCase().includes(q)
+        workstream.toLowerCase().includes(q) ||
+        batch.toLowerCase().includes(q) ||
+        (item.auditStatus ?? '').toLowerCase().includes(q)
       );
     });
   }, [items, batchFilter, query]);
@@ -177,10 +189,10 @@ export const BlueprintTraceabilityView: React.FC<BlueprintTraceabilityViewProps>
                     {item.id}
                   </td>
                   <td className="py-3 px-4 font-mono text-xs text-slate-600 dark:text-slate-400 whitespace-nowrap align-top">
-                    {item.batch}
+                    {getBatch(item)}
                   </td>
                   <td className="py-3 px-4 text-xs text-slate-600 dark:text-slate-400 whitespace-nowrap align-top">
-                    {item.newWorkstream}
+                    {getWorkstream(item)}
                   </td>
                   <td className="py-3 px-4 text-xs text-slate-800 dark:text-slate-200 leading-relaxed align-top">
                     <p>{item.requirement}</p>
@@ -189,8 +201,13 @@ export const BlueprintTraceabilityView: React.FC<BlueprintTraceabilityViewProps>
                       {item.acceptance}
                     </p>
                   </td>
-                  <td className="py-3 px-4 font-mono text-xs text-end text-amber-700 dark:text-amber-400 whitespace-nowrap align-top">
-                    {item.status}
+                  <td className="py-3 px-4 font-mono text-xs text-end whitespace-nowrap align-top">
+                    <div className="text-amber-700 dark:text-amber-400">{item.status}</div>
+                    {item.auditStatus && (
+                      <div className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                        {item.auditStatus}
+                      </div>
+                    )}
                   </td>
                 </tr>
               ))}

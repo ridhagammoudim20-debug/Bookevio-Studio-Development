@@ -1,0 +1,16 @@
+{
+  "product": "Bookevio Studio v1.0",
+  "target": "portable-file-protocol",
+  "entrypoint": "dist-portable/index.html",
+  "builtAt": "2026-12-04T23:46:26.013Z",
+  "bytes": 529199,
+  "sha256": "f8f6a966351e67e7caad9975c0c6740ed5988827906a551458a4f148f53b0c8e",
+  "checks": {
+    "singleSelfContainedHtml": true,
+    "classicIifeScript": true,
+    "noEsModuleScripts": true,
+    "noExternalStylesheets": true,
+    "noExternalFontsOrCdns": true,
+    "noRuntimeFetchForLocalAssets": true
+  }
+}

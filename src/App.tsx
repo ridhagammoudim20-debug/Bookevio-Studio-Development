@@ -17,9 +17,11 @@ import {
   ShieldCheck,
   Sparkles,
   Sun,
+  Upload,
 } from 'lucide-react';
 import {
   AppPreferences,
+  BlobRecord,
   BookProject,
   KnowledgeItem,
   NavSection,
@@ -29,11 +31,15 @@ import {
 import { createInitialStudioState } from './core/seedData';
 import {
   exportBookevioJson,
+  exportPortableBookFile,
   loadPreferences,
   loadStudioState,
+  parseWorkspaceBackupEnvelope,
+  registerBlobReference,
   savePreferences,
   saveStudioState,
 } from './core/storage';
+import { recoverInterruptedJobs } from './core/jobRunner';
 import { t } from './core/i18n';
 import { DashboardView } from './components/DashboardView';
 import { ProjectsFactoryView } from './components/ProjectsFactoryView';
@@ -48,6 +54,7 @@ export function App() {
   const [state, setState] = useState<StudioState>(() => createInitialStudioState());
   const [activeNav, setActiveNav] = useState<NavSection>('dashboard');
   const [hydrated, setHydrated] = useState(false);
+  const [restoreNotice, setRestoreNotice] = useState<string>('');
   const [storageStatus, setStorageStatus] = useState<StorageStatus>({
     mode: 'indexeddb',
     messageAr: 'جارٍ فحص قاعدة البيانات المحلية...',
@@ -68,16 +75,21 @@ export function App() {
     savePreferences(prefs);
   }, [prefs]);
 
-  // Hydrate from IndexedDB once on boot
+  // Hydrate from IndexedDB once on boot + recover interrupted jobs (JOB-007)
   useEffect(() => {
     let active = true;
-    loadStudioState().then(({ state: loaded, mode }) => {
+    loadStudioState().then(({ state: loaded, mode, error }) => {
       if (!active) return;
       if (loaded && loaded.books && loaded.books.length > 0) {
-        setState(loaded);
+        setState({
+          ...loaded,
+          blobs: loaded.blobs ?? {},
+          jobs: recoverInterruptedJobs(loaded.jobs ?? []),
+        });
       }
       setStorageStatus({
         mode,
+        error,
         messageAr:
           mode === 'indexeddb'
             ? 'الحفظ التلقائي المحلي نشط داخل المتصفح'
@@ -104,6 +116,7 @@ export function App() {
       if (!active) return;
       setStorageStatus({
         mode: res.mode,
+        error: res.error,
         messageAr: res.ok
           ? 'تم الحفظ التلقائي محلياً'
           : `تعذر الحفظ المحلي (${res.error ?? 'unknown'}) — صدّر ملفك يدوياً`,
@@ -122,14 +135,32 @@ export function App() {
     state.books.find((b) => b.id === state.activeBookId) ?? state.books[0];
 
   const handleUpdateActiveBook = (updater: (prev: BookProject) => BookProject) => {
-    setState((prev) => ({
-      ...prev,
-      books: prev.books.map((b) =>
-        b.id === activeBook.id
-          ? { ...updater(b), updatedAt: new Date().toISOString() }
-          : b,
-      ),
-    }));
+    setState((prev) => {
+      let nextBlobs = prev.blobs ?? {};
+      const updatedBooks = prev.books.map((b) => {
+        if (b.id !== activeBook.id) return b;
+        const nextBook = { ...updater(b), updatedAt: new Date().toISOString() };
+        // Register any newly imported SVG content into content-addressed blobs store
+        const normalizedScenes = nextBook.scenes.map((scene) => ({
+          ...scene,
+          assets: scene.assets.map((asset) => {
+            if (asset.svgContent && !asset.blobHash) {
+              const registered = registerBlobReference(
+                nextBlobs,
+                asset.svgContent,
+                'image/svg+xml',
+                asset.id,
+              );
+              nextBlobs = registered.blobs;
+              return { ...asset, blobHash: registered.hash };
+            }
+            return asset;
+          }),
+        }));
+        return { ...nextBook, scenes: normalizedScenes };
+      });
+      return { ...prev, books: updatedBooks, blobs: nextBlobs };
+    });
   };
 
   const handleSelectBook = (bookId: string) => {
@@ -144,11 +175,77 @@ export function App() {
     }));
   };
 
+  const handleImportBook = (book: BookProject, incomingBlobs: Record<string, BlobRecord>) => {
+    setState((prev) => {
+      const exists = prev.books.some((b) => b.id === book.id);
+      const nextBooks = exists
+        ? prev.books.map((b) => (b.id === book.id ? book : b))
+        : [book, ...prev.books];
+      const mergedBlobs: Record<string, BlobRecord> = { ...(prev.blobs ?? {}) };
+      for (const [hash, blob] of Object.entries(incomingBlobs)) {
+        const existing = mergedBlobs[hash];
+        if (existing) {
+          const refs = Array.from(new Set([...existing.references, ...blob.references]));
+          mergedBlobs[hash] = { ...existing, references: refs };
+        } else {
+          mergedBlobs[hash] = blob;
+        }
+      }
+      return {
+        ...prev,
+        activeBookId: book.id,
+        books: nextBooks,
+        blobs: mergedBlobs,
+      };
+    });
+  };
+
   const handleAddKnowledge = (item: KnowledgeItem) => {
     setState((prev) => ({
       ...prev,
       knowledge: [item, ...prev.knowledge],
     }));
+  };
+
+  const handleImportKnowledge = (incoming: KnowledgeItem[]) => {
+    const existingIds = new Set(state.knowledge.map((k) => k.id));
+    const uniqueNew = incoming.filter((k) => !existingIds.has(k.id));
+    if (uniqueNew.length > 0) {
+      setState((prev) => ({
+        ...prev,
+        knowledge: [...uniqueNew, ...prev.knowledge],
+      }));
+    }
+    return { added: uniqueNew.length, skipped: incoming.length - uniqueNew.length };
+  };
+
+  const handleRestoreWorkspaceBackup = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const restored = parseWorkspaceBackupEnvelope(String(reader.result ?? ''));
+        setState(restored);
+        setRestoreNotice(
+          t(
+            prefs.language,
+            `تمت استعادة النسخة الاحتياطية بنجاح (${restored.books.length} كتب).`,
+            `Workspace backup restored successfully (${restored.books.length} books).`,
+          ),
+        );
+      } catch (err) {
+        setRestoreNotice(
+          t(
+            prefs.language,
+            `رفض استعادة النسخة الاحتياطية: ${err instanceof Error ? err.message : 'ملف غير صالح'}`,
+            `Backup restore rejected: ${err instanceof Error ? err.message : 'Invalid file'}`,
+          ),
+        );
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
   };
 
   const lang = prefs.language;
@@ -313,6 +410,17 @@ export function App() {
               {prefs.theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
 
+            <label className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-md transition-colors cursor-pointer whitespace-nowrap">
+              <Upload className="w-3.5 h-3.5" />
+              <span>{t(lang, 'استعادة', 'Restore')}</span>
+              <input
+                type="file"
+                accept=".json"
+                onChange={handleRestoreWorkspaceBackup}
+                className="hidden"
+              />
+            </label>
+
             <button
               type="button"
               onClick={() => exportBookevioJson(state)}
@@ -327,6 +435,19 @@ export function App() {
         {/* Workspace Viewport */}
         <main className="flex-1 overflow-y-auto p-6 lg:p-8">
           <div className="max-w-6xl mx-auto">
+            {restoreNotice && (
+              <div className="mb-6 flex items-center justify-between gap-3 px-4 py-2.5 text-xs font-medium text-indigo-800 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900 rounded-lg">
+                <span>{restoreNotice}</span>
+                <button
+                  type="button"
+                  onClick={() => setRestoreNotice('')}
+                  className="text-indigo-600 dark:text-indigo-400 hover:underline cursor-pointer"
+                >
+                  {t(lang, 'إغلاق', 'Dismiss')}
+                </button>
+              </div>
+            )}
+
             {activeNav === 'dashboard' && (
               <DashboardView
                 lang={lang}
@@ -346,6 +467,8 @@ export function App() {
                 activeBookId={activeBook.id}
                 onSelectBook={handleSelectBook}
                 onCreateBooksBatch={handleCreateBooksBatch}
+                onExportBook={(book) => exportPortableBookFile(book, state.blobs)}
+                onImportBook={handleImportBook}
               />
             )}
 
@@ -362,6 +485,7 @@ export function App() {
                 lang={lang}
                 items={state.knowledge}
                 onAddItem={handleAddKnowledge}
+                onImportItems={handleImportKnowledge}
               />
             )}
 

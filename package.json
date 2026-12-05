@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3000",
     "build": "tsc --noEmit && vite build",
+    "build:portable": "tsc --noEmit && NODE_ENV=production vite build --mode production --config vite.portable.config.ts && node scripts/build-portable.mjs",
+    "test": "vitest run",
     "lint": "eslint .",
     "preview": "vite preview --host 0.0.0.0 --port 3000"
   },
@@ -19,14 +21,17 @@
     "@tailwindcss/vite": "^4.0.9",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
     "eslint": "^9.19.0",
     "eslint-plugin-react-hooks": "^5.1.0",
     "eslint-plugin-react-refresh": "^0.4.19",
+    "fake-indexeddb": "^6.2.9",
     "globals": "^15.14.0",
+    "jsdom": "^31.0.1",
     "tailwindcss": "^4.0.9",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.24.0",
     "vite": "^6.1.0",
-    "@vitejs/plugin-react": "^4.3.4"
+    "vitest": "^5.1.2"
   }
 }

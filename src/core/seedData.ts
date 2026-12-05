@@ -1,5 +1,6 @@
-import { BookProject, StudioState } from './types';
+import { BlobRecord, BookProject, StudioState } from './types';
 import { computeContextFingerprint, inspectSvgMarkup } from './promptEngine';
+import { CURRENT_SCHEMA_VERSION, registerBlobReference } from './storage';
 
 const SAMPLE_COZY_CAT_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
   <rect x="28" y="28" width="744" height="744" rx="24" fill="#FFFFFF" stroke="#111827" stroke-width="6"/>
@@ -39,23 +40,30 @@ const SAMPLE_MANDALA_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0
 
 export function createInitialStudioState(): StudioState {
   const now = new Date().toISOString();
+  let blobs: Record<string, BlobRecord> = {};
+
+  const catBlob = registerBlobReference(blobs, SAMPLE_COZY_CAT_SVG, 'image/svg+xml', 'AST-001-R1');
+  blobs = catBlob.blobs;
+  const mandalaBlob = registerBlobReference(blobs, SAMPLE_MANDALA_SVG, 'image/svg+xml', 'AST-M01-R1');
+  blobs = mandalaBlob.blobs;
+
   const cozyBook: BookProject = {
     id: 'BK-COZY-001',
     seriesId: 'SER-COZY-01',
     titleAr: 'زوايا القطة لونا الدافئة',
     titleEn: 'Luna the Cat: Cozy Corners',
-    category: 'cozy' as const,
+    category: 'cozy',
     audience: 'Kids & Teens (6-14) / Cozy Coloring Fans',
     artStyle: 'Bold & Easy / Cozy Hygge',
-    lineStyle: 'monoline' as const,
-    complexity: 'L2' as const,
-    defaultOutputMode: 'svg' as const,
+    lineStyle: 'monoline',
+    complexity: 'L2',
+    defaultOutputMode: 'svg',
     printProfile: {
       trimWidthIn: 8.5,
       trimHeightIn: 8.5,
       bleedIn: 0,
-      paperType: 'white_55lb' as const,
-      inkType: 'black_white' as const,
+      paperType: 'white_55lb',
+      inkType: 'black_white',
       singleSided: true,
       rulesSource: 'KDP Official Paperback Specs (Local Snapshot)',
       rulesDate: '2026-12-01',
@@ -66,10 +74,10 @@ export function createInitialStudioState(): StudioState {
         nameAr: 'لونا القطة',
         nameEn: 'Luna the Cat',
         species: 'Cat',
-        role: 'hero' as const,
+        role: 'hero',
         features: 'Round cheeks, big expressive eyes, small heart nose, fluffy tail',
         outfit: 'Oversized knitted cardigan and small knit scarf',
-        sheetMode: '2x2' as const,
+        sheetMode: '2x2',
         approved: true,
       },
       {
@@ -77,10 +85,10 @@ export function createInitialStudioState(): StudioState {
         nameAr: 'ميلو الطائر الصغير',
         nameEn: 'Milo the Little Robin',
         species: 'Bird',
-        role: 'companion' as const,
+        role: 'companion',
         features: 'Plump round body, tiny crest feathers, cheerful eyes',
         outfit: 'Tiny woven bow',
-        sheetMode: 'single' as const,
+        sheetMode: 'single',
         approved: true,
       },
     ],
@@ -114,11 +122,11 @@ export function createInitialStudioState(): StudioState {
         actionEn: 'Luna holds a steaming cocoa mug while watching gentle rain outside the window',
         characterIds: ['CHR-LUNA'],
         environmentId: 'ENV-TEA-CORNER',
-        outputMode: 'svg' as const,
+        outputMode: 'svg',
         composition: {
-          framing: 'framed_margin' as const,
-          perspective: 'eye_level' as const,
-          density: 'balanced' as const,
+          framing: 'framed_margin',
+          perspective: 'eye_level',
+          density: 'balanced',
           subjectScale: 0.65,
         },
         prompts: [],
@@ -126,17 +134,18 @@ export function createInitialStudioState(): StudioState {
           {
             id: 'AST-001-R1',
             revision: 1,
-            outputMode: 'svg' as const,
+            blobHash: catBlob.hash,
+            outputMode: 'svg',
             svgContent: SAMPLE_COZY_CAT_SVG,
             fileName: 'scn-001-luna-window.svg',
             inspection: inspectSvgMarkup(SAMPLE_COZY_CAT_SVG),
-            rightsStatus: 'VERIFIED' as const,
+            rightsStatus: 'VERIFIED',
             rightsNotes: 'Original Bookevio starter vector artwork',
             approved: true,
             createdAt: now,
           },
         ],
-        qaStatus: 'PASS' as const,
+        qaStatus: 'PASS',
       },
       {
         id: 'SCN-002',
@@ -147,16 +156,16 @@ export function createInitialStudioState(): StudioState {
         actionEn: 'Luna and Milo arrange freshly baked croissants inside wicker baskets',
         characterIds: ['CHR-LUNA', 'CHR-MILO'],
         environmentId: 'ENV-BAKERY',
-        outputMode: 'svg' as const,
+        outputMode: 'svg',
         composition: {
-          framing: 'framed_margin' as const,
-          perspective: 'three_quarter' as const,
-          density: 'balanced' as const,
+          framing: 'framed_margin',
+          perspective: 'three_quarter',
+          density: 'balanced',
           subjectScale: 0.6,
         },
         prompts: [],
         assets: [],
-        qaStatus: 'NOT_RUN' as const,
+        qaStatus: 'NOT_RUN',
       },
     ],
     frontMatter: {
@@ -167,7 +176,7 @@ export function createInitialStudioState(): StudioState {
       includeCertificate: true,
     },
     cover: {
-      mode: 'full_wrap' as const,
+      mode: 'full_wrap',
       subtitleAr: '40 مشهداً مريحاً بخطوط سميكة سهلة التلوين',
       subtitleEn: '40 Bold & Easy Relaxing Coloring Scenes',
       authorName: 'Bookevio Press',
@@ -184,10 +193,9 @@ export function createInitialStudioState(): StudioState {
       samplePageLimit: 10,
     },
     updatedAt: now,
-    schemaVersion: 1,
+    schemaVersion: CURRENT_SCHEMA_VERSION,
   };
 
-  // Seed initial prompt revision deterministically
   cozyBook.scenes[0].prompts.push({
     id: 'PRM-001-R1',
     revision: 1,
@@ -204,18 +212,18 @@ export function createInitialStudioState(): StudioState {
     seriesId: 'SER-MND-01',
     titleAr: 'هندسة الماندالا الهادئة',
     titleEn: 'Botanical Mandala Symmetry',
-    category: 'mandala' as const,
+    category: 'mandala',
     audience: 'Adults & Mindfulness Coloring',
     artStyle: 'Mandala / Geometric Symmetry',
-    lineStyle: 'monoline' as const,
-    complexity: 'L5' as const,
-    defaultOutputMode: 'svg' as const,
+    lineStyle: 'monoline',
+    complexity: 'L5',
+    defaultOutputMode: 'svg',
     printProfile: {
       trimWidthIn: 8.5,
       trimHeightIn: 11,
       bleedIn: 0,
-      paperType: 'white_55lb' as const,
-      inkType: 'black_white' as const,
+      paperType: 'white_55lb',
+      inkType: 'black_white',
       singleSided: true,
       rulesSource: 'KDP Official Paperback Specs (Local Snapshot)',
       rulesDate: '2026-12-01',
@@ -231,11 +239,11 @@ export function createInitialStudioState(): StudioState {
         actionAr: 'تكوين دائري متناظر بثماني بتلات ومركز هندسي متدرج',
         actionEn: 'Symmetric radial eight-petal lotus pattern with layered geometric rings',
         characterIds: [],
-        outputMode: 'svg' as const,
+        outputMode: 'svg',
         composition: {
-          framing: 'centered_vignette' as const,
-          perspective: 'top_down' as const,
-          density: 'intricate' as const,
+          framing: 'centered_vignette',
+          perspective: 'top_down',
+          density: 'intricate',
           subjectScale: 0.78,
         },
         prompts: [],
@@ -243,17 +251,18 @@ export function createInitialStudioState(): StudioState {
           {
             id: 'AST-M01-R1',
             revision: 1,
-            outputMode: 'svg' as const,
+            blobHash: mandalaBlob.hash,
+            outputMode: 'svg',
             svgContent: SAMPLE_MANDALA_SVG,
             fileName: 'scn-m01-lotus-mandala.svg',
             inspection: inspectSvgMarkup(SAMPLE_MANDALA_SVG),
-            rightsStatus: 'VERIFIED' as const,
+            rightsStatus: 'VERIFIED',
             rightsNotes: 'Original Bookevio geometric SVG vector',
             approved: true,
             createdAt: now,
           },
         ],
-        qaStatus: 'PASS' as const,
+        qaStatus: 'PASS',
       },
     ],
     frontMatter: {
@@ -264,7 +273,7 @@ export function createInitialStudioState(): StudioState {
       includeCertificate: false,
     },
     cover: {
-      mode: 'full_wrap' as const,
+      mode: 'full_wrap',
       subtitleAr: 'تصاميم متناظرة متجهية للهدوء والتركيز',
       subtitleEn: 'Crisp Vector Mandalas for Calm & Focus',
       authorName: 'Bookevio Press',
@@ -281,11 +290,11 @@ export function createInitialStudioState(): StudioState {
       samplePageLimit: 8,
     },
     updatedAt: now,
-    schemaVersion: 1,
+    schemaVersion: CURRENT_SCHEMA_VERSION,
   };
 
   return {
-    schemaVersion: 1,
+    schemaVersion: CURRENT_SCHEMA_VERSION,
     activeBookId: cozyBook.id,
     series: [
       {
@@ -393,6 +402,8 @@ export function createInitialStudioState(): StudioState {
         revision: 1,
       },
     ],
+    blobs,
+    jobs: [],
     lastSavedAt: now,
   };
 }

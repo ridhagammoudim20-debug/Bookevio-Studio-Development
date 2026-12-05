@@ -24,6 +24,18 @@ export type QAStatus =
 
 export type RightsStatus = 'VERIFIED' | 'UNKNOWN' | 'RESTRICTED';
 
+export type JobState =
+  | 'QUEUED'
+  | 'RUNNING'
+  | 'PAUSED'
+  | 'CANCEL_REQUESTED'
+  | 'CANCELLED'
+  | 'FAILED'
+  | 'INTERRUPTED'
+  | 'SUCCEEDED'
+  | 'STALE'
+  | 'BLOCKED';
+
 export type NavSection =
   | 'dashboard'
   | 'projects'
@@ -75,7 +87,7 @@ export interface CompositionProfile {
   framing: 'full_bleed' | 'framed_margin' | 'centered_vignette';
   perspective: 'eye_level' | 'top_down' | 'three_quarter';
   density: 'open' | 'balanced' | 'intricate';
-  subjectScale: number; // 0.3 - 0.9 normalized
+  subjectScale: number;
 }
 
 export interface AssetInspection {
@@ -86,9 +98,19 @@ export interface AssetInspection {
   warnings: string[];
 }
 
+export interface BlobRecord {
+  hash: string;
+  byteLength: number;
+  mediaType: string;
+  content: string;
+  references: string[];
+  createdAt: string;
+}
+
 export interface AssetRevision {
   id: string;
   revision: number;
+  blobHash?: string;
   outputMode: OutputMode;
   svgContent?: string;
   fileName: string;
@@ -206,6 +228,20 @@ export interface KnowledgeItem {
   revision: number;
 }
 
+export interface JobRecord {
+  jobId: string;
+  kind: 'svg_inspect' | 'qa_evaluate' | 'portable_export' | 'batch_prompt';
+  bookId: string;
+  targetId: string;
+  inputFingerprint: string;
+  idempotencyKey: string;
+  state: JobState;
+  attempts: number;
+  createdAt: string;
+  updatedAt: string;
+  error?: string;
+}
+
 export interface QACheckItem {
   id: string;
   scope: 'vector' | 'print' | 'cover' | 'rights' | 'identity' | 'pages';
@@ -223,6 +259,8 @@ export interface StudioState {
   series: SeriesTemplate[];
   books: BookProject[];
   knowledge: KnowledgeItem[];
+  blobs: Record<string, BlobRecord>;
+  jobs: JobRecord[];
   lastSavedAt: string;
 }
 
@@ -231,10 +269,36 @@ export interface StorageStatus {
   messageAr: string;
   messageEn: string;
   lastSavedAt: string;
+  error?: string;
 }
 
 export interface AppPreferences {
   language: Language;
   theme: ThemeMode;
   sidebarCollapsed: boolean;
+}
+
+export interface WorkspaceBackupEnvelope {
+  format: 'bookevio.workspace.portable';
+  schemaVersion: number;
+  exportedAt: string;
+  checksum: string;
+  data: StudioState;
+}
+
+export interface PortableBookEnvelope {
+  format: 'bookevio.project.portable';
+  schemaVersion: number;
+  exportedAt: string;
+  checksum: string;
+  book: BookProject;
+  blobs: Record<string, BlobRecord>;
+}
+
+export interface PortableKnowledgeEnvelope {
+  format: 'bookevio.knowledge.library';
+  schemaVersion: number;
+  exportedAt: string;
+  checksum: string;
+  items: KnowledgeItem[];
 }

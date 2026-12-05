@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { CopyPlus, FolderPlus, Layers } from 'lucide-react';
-import { BookCategory, BookProject, Language, SeriesTemplate } from '../core/types';
+import { CopyPlus, Download, FolderPlus, Layers, Upload } from 'lucide-react';
+import { BlobRecord, BookCategory, BookProject, Language, SeriesTemplate } from '../core/types';
+import { parsePortableBookEnvelope } from '../core/storage';
 import { t } from '../core/i18n';
 
 interface ProjectsFactoryViewProps {
@@ -10,6 +11,8 @@ interface ProjectsFactoryViewProps {
   activeBookId: string;
   onSelectBook: (bookId: string) => void;
   onCreateBooksBatch: (newBooks: BookProject[]) => void;
+  onExportBook: (book: BookProject) => void;
+  onImportBook: (book: BookProject, blobs: Record<string, BlobRecord>) => void;
 }
 
 export const ProjectsFactoryView: React.FC<ProjectsFactoryViewProps> = ({
@@ -19,6 +22,8 @@ export const ProjectsFactoryView: React.FC<ProjectsFactoryViewProps> = ({
   activeBookId,
   onSelectBook,
   onCreateBooksBatch,
+  onExportBook,
+  onImportBook,
 }) => {
   const [selectedSeriesId, setSelectedSeriesId] = useState<string>(series[0]?.id ?? '');
   const [batchTitles, setBatchTitles] = useState<string>(
@@ -132,19 +137,56 @@ export const ProjectsFactoryView: React.FC<ProjectsFactoryViewProps> = ({
     }
   };
 
+  const handleImportProject = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const { book, blobs } = parsePortableBookEnvelope(String(reader.result ?? ''));
+        onImportBook(book, blobs);
+        setFeedback(
+          t(
+            lang,
+            `تم استيراد المشروع المحمول ${book.id} بنجاح بعد التحقق من البصمة والإصدار.`,
+            `Imported portable project ${book.id} after checksum and schema verification.`,
+          ),
+        );
+      } catch (err) {
+        setFeedback(
+          t(
+            lang,
+            `رفض استيراد المشروع: ${err instanceof Error ? err.message : 'ملف تالف'}`,
+            `Project import rejected: ${err instanceof Error ? err.message : 'Corrupted file'}`,
+          ),
+        );
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
+
   return (
     <div className="space-y-8">
-      <div className="border-b border-slate-200 dark:border-slate-800 pb-5">
-        <h1 className="text-2xl font-semibold text-slate-900 dark:text-slate-50">
-          {t(lang, 'إدارة المشاريع ومصنع الكتب (Series Factory)', 'Projects & Series Book Factory')}
-        </h1>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-          {t(
-            lang,
-            'توسعة BFT (NEW-01): توريث انتقائي من قوالب السلاسل مع overrides صريحة وعزل كامل لكل كتاب دون نسخ حالات QA.',
-            'R02 BFT extension: selective inheritance from pinned series templates with explicit overrides and strict per-book isolation.',
-          )}
-        </p>
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-5">
+        <div>
+          <h1 className="text-2xl font-semibold text-slate-900 dark:text-slate-50">
+            {t(lang, 'إدارة المشاريع ومصنع الكتب (Series Factory)', 'Projects & Series Book Factory')}
+          </h1>
+          <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+            {t(
+              lang,
+              'توسعة BFT (NEW-01): توريث انتقائي من قوالب السلاسل مع overrides صريحة وعزل كامل لكل كتاب دون نسخ حالات QA.',
+              'R02 BFT extension: selective inheritance from pinned series templates with explicit overrides and strict per-book isolation.',
+            )}
+          </p>
+        </div>
+
+        <label className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg cursor-pointer whitespace-nowrap shrink-0">
+          <Upload className="w-3.5 h-3.5" />
+          <span>{t(lang, 'استيراد مشروع .bookevio.json', 'Import .bookevio.json')}</span>
+          <input type="file" accept=".json" onChange={handleImportProject} className="hidden" />
+        </label>
       </div>
 
       {/* Series Templates */}
@@ -291,10 +333,15 @@ export const ProjectsFactoryView: React.FC<ProjectsFactoryViewProps> = ({
                     </span>
                   </p>
                 </div>
-                <div className="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
-                  <span className="text-xs text-slate-500 dark:text-slate-400">
-                    {book.seriesId ?? t(lang, 'كتاب مستقل', 'Standalone')}
-                  </span>
+                <div className="flex items-center justify-between gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+                  <button
+                    type="button"
+                    onClick={() => onExportBook(book)}
+                    className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 cursor-pointer"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>{t(lang, 'تصدير محمول', 'Export Portable')}</span>
+                  </button>
                   <button
                     type="button"
                     onClick={() => onSelectBook(book.id)}

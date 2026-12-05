@@ -1,18 +1,37 @@
 {
   "target": "Bookevio Studio v1.0 Portable Professional Edition",
   "blueprintRevision": "R02",
-  "status": "BLUEPRINT_ONLY",
-  "currentBatch": "D00",
-  "implementation": "NOT_STARTED_NEW_REPOSITORY",
+  "status": "D00_D01_AUDITED_BLOCKED_NO_GO",
+  "currentBatch": "D01",
+  "implementation": "D01_FOUNDATION_AND_PORTABLE_BUILD_HEADLESS_VERIFIED",
   "releaseGate": "NO_GO",
+  "gates": {
+    "D00": {
+      "decision": "NO_GO",
+      "reason": "Reference ZIP archives (v5.4.1, R03, Alpha01, Market Intelligence) are absent from workspace; only SOURCE_INVENTORY.json metadata was auditable (BLK-D00-01)."
+    },
+    "D01": {
+      "decision": "NO_GO",
+      "reason": "Headless foundation, storage adapter, JobRunner, and single-file dist-portable/index.html verified (10/10 Vitest PASS), but native desktop Chrome/Edge offline file:// verification cannot run in container without browser binaries (BLK-D01-01)."
+    },
+    "D02_UNLOCKED": false
+  },
   "requirements": {
     "legacy": 59,
     "baseline": 51,
     "r02": 49,
     "total": 159,
-    "passed": 0
+    "passed": 3,
+    "auditBreakdown": {
+      "IMPLEMENTED_VERIFIED": 3,
+      "IMPLEMENTED_UNVERIFIED": 1,
+      "PARTIALLY_IMPLEMENTED": 35,
+      "PLACEHOLDER": 14,
+      "NOT_STARTED": 105,
+      "BLOCKED": 1
+    }
   },
-  "next": "Complete D00 source audit, then implement D01 after gate; no code execution implied by this package.",
+  "next": "Do NOT proceed to D02. Clean-room waiver REJECTED. Resolve BLK-D00-01 by supplying extracted reference source directories (or archives) under references/, and resolve BLK-D01-01 on Windows using dist-portable/Bookevio_Studio_v1.0_Portable_Windows.zip and WINDOWS_OFFLINE_VERIFICATION_CHECKLIST_AR.md.",
   "deferred": [
     "Desktop",
     "Web/SaaS",
@@ -22,10 +41,56 @@
     "unapproved NEW-03/05/07/08/09/10/14/15 additions"
   ],
   "tests": {
-    "referenceArchiveIntegrity": "PASS",
-    "newApplication": "NOT_RUN"
+    "referenceArchiveIntegrity": "BLOCKED_EXCLUDED_BY_AISTUDIO_IMPORT",
+    "newApplication": "PARTIAL_10_OF_10_VITEST_PASS_DESKTOP_FILE_PROTOCOL_BLOCKED",
+    "acceptanceMatrix": {
+      "PASS": 3,
+      "PARTIAL": 29,
+      "BLOCKED": 1,
+      "NOT_RUN": 126,
+      "FAIL": 0
+    }
   },
-  "blockers": [],
-  "artifacts": [],
-  "note": "Historical Alpha01 is reference only. All active test results NOT_RUN."
+  "blockers": [
+    {
+      "id": "BLK-D00-01",
+      "batch": "D00",
+      "severity": "HIGH",
+      "waiverAllowed": false,
+      "summary": "Google AI Studio excluded references/ and all four historical reference ZIP archives during import (container has unzip/python3 available). Clean-room waiver rejected; extracted source files (~2.28 MB priority set) or archives must be supplied."
+    },
+    {
+      "id": "BLK-D01-01",
+      "batch": "D01",
+      "severity": "HIGH",
+      "summary": "No desktop Chrome/Edge/Chromium binary is installed in container and user is on mobile. Downloadable package dist-portable/Bookevio_Studio_v1.0_Portable_Windows.zip and WINDOWS_OFFLINE_VERIFICATION_CHECKLIST_AR.md prepared; AT-V6-FND-02 stays BLOCKED until executed on Windows."
+    }
+  ],
+  "artifacts": [
+    "dist/index.html",
+    "dist-portable/index.html",
+    "dist-portable/BUILD_MANIFEST.json",
+    "dist-portable/Bookevio_Studio_v1.0_Portable_Windows.zip",
+    "WINDOWS_OFFLINE_VERIFICATION_CHECKLIST_AR.md",
+    "tests/foundation.test.ts",
+    "TEST_RESULTS.json",
+    "FUNCTIONAL_INVENTORY.md",
+    "D00_SOURCE_AUDIT.md",
+    "D01_FOUNDATION_REPORT.md",
+    "PORTABLE_BUILD_REPORT.md",
+    "BLOCKERS.md",
+    "CHANGELOG.md"
+  ],
+  "checkpoint": {
+    "id": "CHK-D00-D01-2026-12-04",
+    "recoverable": true,
+    "verifiedBy": [
+      "tsc --noEmit",
+      "vite build",
+      "npm run build:portable",
+      "vitest run (10/10 PASS)",
+      "eslint ."
+    ]
+  },
+  "note": "Original R02 blueprint documents preserved untouched. Zero invented passes. D02 remains locked pending resolution of BLK-D00-01 and BLK-D01-01."
 }

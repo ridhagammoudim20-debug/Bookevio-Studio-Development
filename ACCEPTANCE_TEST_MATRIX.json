@@ -1,6 +1,6 @@
 {
   "revision": "R02",
-  "status": "NOT_RUN",
+  "status": "D00_D01_PARTIAL_AUDIT_NO_GO",
   "tests": [
     {
       "id": "AT-BFT-001",
@@ -11,7 +11,9 @@
       "procedure": "حفظ قالب ثم إغلاق وإعادة فتح وتصديره واستعادته، مع تطابق خصائصه ومعرفاته.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-BFT-002",
@@ -66,7 +68,9 @@
       "procedure": "اختبار 6 كتب بحالات مخططة/معالجة/معتمدة/فاشلة؛ عد صحيح، إبطال الحالة عند تغيير الأصل.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-BFT-007",
@@ -98,8 +102,10 @@
       "batch": "D05",
       "procedure": "تعديل موجه ثم تغيير DNA؛ الإصدار القديم وsnapshot والنص الفعلي يبقون قابلين للفتح والتصدير.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-PLB-002",
@@ -131,8 +137,10 @@
       "batch": "D05",
       "procedure": "تبديل ملف مزود يغير الصياغة التقنية المسموحة فقط، لا الهوية؛ مزود غير مثبت القدرة على SVG يظهر تنبيهاً ولا يعد بمخرج أصلي.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-PLB-005",
@@ -384,8 +392,10 @@
       "batch": "D09",
       "procedure": "SBOM/THIRD_PARTY_NOTICES ومصادر وإصدارات وأذونات توزيع؛ أي رخصة غير واضحة تمنع التوزيع المعني حتى مراجعتها؛ لا ربط بنجاح فحص محتوى الكتاب.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "D00_SOURCE_AUDIT.md"
+      ]
     },
     {
       "id": "AT-JOB-001",
@@ -395,8 +405,10 @@
       "batch": "D08",
       "procedure": "تسجيل 10 مهام من كتابين وتبعياتها، عرض حالة فعلية وتقدم محسوب؛ إغلاق وإعادة فتح يعرض آخر checkpoint.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-JOB-002",
@@ -428,8 +440,10 @@
       "batch": "D08",
       "procedure": "تغيير bookId/إصدار أصل أثناء مهمة؛ لا كتابة في كتاب آخر أو اعتماد ناتج stale؛ إدارة المهام التابعة بشكل صحيح.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-JOB-005",
@@ -461,8 +475,10 @@
       "batch": "D08",
       "procedure": "تبويبان يحاولان المهمة نفسها؛ عامل واحد أو رفض آمن؛ إغلاق أثناء التنفيذ ثم INTERRUPTED/استئناف، لا SUCCEEDED بلا دليل.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-STO-001",
@@ -472,8 +488,10 @@
       "batch": "D09",
       "procedure": "مقارنة مجموع bytes الفعلية مع الفئات والتخزين المشترك دون احتساب مزدوج؛ quota مجهول يظهر مجهولاً، لا قيم افتراضية كحقائق.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-STO-002",
@@ -483,8 +501,10 @@
       "batch": "D09",
       "procedure": "استيراد نفس الملف مرتين في كتابين؛ نسخة bytes واحدة ومراجع/حقوق مستقلة؛ حذف مرجع لا يحذف المحتوى المشترك.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-STO-003",
@@ -505,8 +525,10 @@
       "batch": "D09",
       "procedure": "حقن فشل قبل/أثناء commit وتجربة تخزين حقيقية؛ آخر نسخة سليمة ومسودة قابلة للتصدير؛ لا علامة حفظ كاذبة ولا فقد سابق.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-STO-005",
@@ -527,8 +549,10 @@
       "batch": "D09",
       "procedure": "تصدير مشروع كبير ثم استعادة في ملف متصفح مستقل؛ تطابق البصمات والروابط والموجهات والحقوق والمشتقات؛ رفض أرشيف تالف؛ لا حذف الأصل تلقائياً.",
       "expected": "تحقق الشرط المذكور بأدلة فعلية قابلة للتكرار",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-STO-007",
@@ -549,8 +573,10 @@
       "batch": "D04",
       "procedure": "تغيير نوع الشخصية ونوع الورقة ينعكس على كل المخرجات دون قيم قديمة؛ تحميل مرجع واعتماده وإعادة فتحه.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-IMP-001",
@@ -780,8 +806,11 @@
       "batch": "D01",
       "procedure": "عدد وترتيب الصفحات يطابق PDF الفعلي؛ بيان كل صفحة مضافة وسببها.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-QA-002",
@@ -825,7 +854,9 @@
       "procedure": "استعادة المساحة فعلياً دون إعادة تحميل أو ضياع تعديلات أو zoom.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-BUG-003",
@@ -836,7 +867,9 @@
       "procedure": "تعديلات متتابعة لا تراكم رسائل؛ فشل الحفظ ظاهر ولا يدعي نجاحاً.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-IMP-007",
@@ -1000,8 +1033,11 @@
       "batch": "D01",
       "procedure": "أصل غير قابل للتغيير ونقاط استعادة ونسخ مصححة وتعديل يدوي وحدود تخزين.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-REC-012",
@@ -1044,8 +1080,11 @@
       "batch": "D01",
       "procedure": "اختبار إغلاق مفاجئ وامتلاء التخزين وفشل الكتابة وترحيل البيانات واستعادة ZIP.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "TEST_RESULTS.json"
+      ]
     },
     {
       "id": "AT-REC-016",
@@ -1056,7 +1095,9 @@
       "procedure": "حصر STAGE_RENDERERS وإزالة wrapping المكرر بعد اختبار التبعيات.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-REC-017",
@@ -1066,8 +1107,11 @@
       "batch": "D01",
       "procedure": "events/versioning/invalidation، منع حلقات التحديث والتعارض.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-REC-018",
@@ -1077,8 +1121,11 @@
       "batch": "D01",
       "procedure": "IDs وschema migration وmanifest مشترك، حفظ توافق النسخ القديمة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "TEST_RESULTS.json"
+      ]
     },
     {
       "id": "AT-REC-019",
@@ -1143,8 +1190,11 @@
       "batch": "D01",
       "procedure": "اختبار مشروعين قط وجرو، تبديل سريع، تغيير العنوان والهوية والمقاس والصفحة واللغة، تعديل يدوي ثم تبديل وعودة؛ النسخ والتنزيل يطابقان السياق والإصدار، لا بيانات قديمة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "TEST_RESULTS.json"
+      ]
     },
     {
       "id": "AT-UX-008",
@@ -1155,7 +1205,9 @@
       "procedure": "كل موجه مرتبط بعنصر صحيح؛ لا موجه دفعات في صانع الكتاب دون سبب واضح؛ الانتقال للمصدر والعودة، طي البطاقة، تحديث الحالة، وفحص النسخ والتصدير.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-DOC-001",
@@ -1177,7 +1229,9 @@
       "procedure": "جرد تغطية المساعدة وربط المعرفات بالدليل؛ تحقق RTL/LTR ولوحة المفاتيح واللمس والوصول دون إنترنت، عدم حجب العمل.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-UX-010",
@@ -1188,7 +1242,9 @@
       "procedure": "فحص جميع المراحل في أحجام شاشة وثيمات مختلفة، عدم تداخل أو قص أو ازدواجية، حالات تركيز وتعطيل وتحميل واضحة، أزرار تعمل فعلياً ومقارنة قبل/بعد.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-FND-01",
@@ -1198,8 +1254,12 @@
       "batch": "D01",
       "procedure": "اختبار النواة بمحول ذاكرة وبمحول محلي فعلي؛ لا استدعاءات DOM أو network داخل قواعد المجال.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "TEST_RESULTS.json",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-FND-02",
@@ -1209,8 +1269,13 @@
       "batch": "D01",
       "procedure": "فك ZIP في مسار جديد يحوي العربية والمسافات، فتح index.html في Chrome وEdge مع الشبكة مقطوعة، إثبات جميع الوظائف الأساسية وعدم طلب HTTP.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "BLOCKED",
+      "evidence": [
+        "dist-portable/BUILD_MANIFEST.json",
+        "PORTABLE_BUILD_REPORT.md",
+        "BLOCKERS.md",
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-FND-03",
@@ -1220,8 +1285,12 @@
       "batch": "D01",
       "procedure": "اختبار quota وفشل المعاملة وإغلاق مفاجئ وتعارض تبويبين؛ آخر حالة سليمة قابلة للاستعادة؛ لا فقد مسودة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "TEST_RESULTS.json",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-FND-04",
@@ -1231,8 +1300,11 @@
       "batch": "D01",
       "procedure": "نقل بين مجلدين وملفي متصفح وجهازين عند توفرهما؛ تطابق البصمات والعلاقات؛ رفض الأرشيف التالف واجتياز round-trip.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-FND-05",
@@ -1242,8 +1314,12 @@
       "batch": "D01",
       "procedure": "لا تبعيات تشغيل خاصة بمنصة في النواة؛ وثيقة امتداد لاحقة؛ بناء محلي قابل للتكرار دون خدمة خارجية.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "dist-portable/BUILD_MANIFEST.json",
+        "PORTABLE_BUILD_REPORT.md",
+        "TEST_RESULTS.json"
+      ]
     },
     {
       "id": "AT-V6-FND-06",
@@ -1253,8 +1329,11 @@
       "batch": "D01",
       "procedure": "عينات هجومية آمنة ترفض قبل الحفظ أو العرض؛ لا تعديل للمصدر أو الشبكة؛ تقرير سبب الرفض.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "TEST_RESULTS.json"
+      ]
     },
     {
       "id": "AT-V6-UX-01",
@@ -1264,8 +1343,11 @@
       "batch": "D01",
       "procedure": "مصفوفة تنقل كاملة؛ كل وظيفة قديمة ذات موقع جديد؛ التتبع والجودة مستمران.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-UX-02",
@@ -1275,8 +1357,11 @@
       "batch": "D01",
       "procedure": "لقطات فعلية عربية وإنجليزية فاتحة وداكنة بأحجام متعددة؛ لوحة مفاتيح ولمس؛ لا تداخل أو فقد مسودة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts",
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-UX-03",
@@ -1287,7 +1372,9 @@
       "procedure": "اختيار مرئي يغير التفاصيل والموجه الصحيح؛ إظهار المكتبة كاملة عند تجاوز الترشيح.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-UX-04",
@@ -1298,7 +1385,9 @@
       "procedure": "جرد كل أنواع الموجهات واختبار النسخ والتعديل وإخفاء اللوحة واستعادة السياق.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-UX-05",
@@ -1309,7 +1398,9 @@
       "procedure": "100 رسمة؛ لا ترتيب مكرر؛ فشل الحفظ يمنع الإغلاق ويظهر السبب؛ معاينة وتصدير متطابقان.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-PAI-01",
@@ -1320,7 +1411,9 @@
       "procedure": "إنشاء Cozy وMandala وتعليمي وواقعي من نفس النموذج دون حقول إلزامية غير ملائمة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-PAI-02",
@@ -1331,7 +1424,9 @@
       "procedure": "توليد مواصفات مشتركة من تركيبات مختلفة؛ إضافة أسلوب مخصص وتصديره واستعادته.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-PAI-03",
@@ -1342,7 +1437,9 @@
       "procedure": "تحذير عند تعقيد مرتفع لصغير السن مع حل قابل للتجاوز؛ حماية الفروق الفنية المقصودة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-PAI-04",
@@ -1364,7 +1461,9 @@
       "procedure": "استيراد عين جديدة داخل سياق الشخصية ثم اختيارها؛ العودة للسياق نفسه.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-KHI-02",
@@ -1375,7 +1474,9 @@
       "procedure": "بحث وتصفية متعددة وإدارة التصنيفات دون قطع العلاقات عند إعادة التسمية.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-KHI-03",
@@ -1385,8 +1486,10 @@
       "batch": "D03",
       "procedure": "تصدير قالب العيون والأحداث والمطبخ؛ استيراد بيانات جديدة صحيحة بلا فقد الحقول أو العلاقات.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-KHI-04",
@@ -1397,7 +1500,9 @@
       "procedure": "تغيير الفلاتر يغير الموجه والمخطط والفهرس الصحيحين؛ لا طلب صور إلزامي عند إثراء النصوص.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-KHI-05",
@@ -1407,8 +1512,10 @@
       "batch": "D03",
       "procedure": "اختبار Unicode وCSV مقتبس وXLSX وملف ناقص ومعرف متكرر وعلاقة مجهولة؛ rollback كامل.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-KHI-06",
@@ -1517,8 +1624,10 @@
       "batch": "D04",
       "procedure": "تبديل الصيغة يغير فقط كتلة المخرج والتعليمات التقنية؛ المشهد وDNA ثابتان؛ مشروع جديد SVG.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-VEC-02",
@@ -1528,8 +1637,10 @@
       "batch": "D04",
       "procedure": "اختبار قط وجرو وتبديل سريع وتغيير عنوان وهوية ولغة ومقاس؛ نسخ وتنزيل يطابقان السياق؛ رفض async قديم.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-VEC-03",
@@ -1539,8 +1650,10 @@
       "batch": "D02",
       "procedure": "استيراد SVG حقيقي وSVG مزيف يحتوي image وPNG/WebP/JPG؛ تصنيف المحتوى لا الامتداد وإظهار السبب.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-VEC-04",
@@ -1649,8 +1762,10 @@
       "batch": "D06",
       "procedure": "تغيير الورق والمقاس والصفحات يحدث التبعيات؛ المقاسات من PDF الفعلي؛ فحص مستقل.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-COV-01",
@@ -1661,7 +1776,9 @@
       "procedure": "تعديل ثم حفظ واستعادة ومقارنة PDF؛ اختبار مقاسات وكعب مختلفة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-COV-02",
@@ -1672,7 +1789,9 @@
       "procedure": "غلاف مرفوع لا يتلقى نصاً ثانياً؛ المعاينة الإرشادية لا تظهر في ملف الطباعة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-MKT-01",
@@ -1683,7 +1802,9 @@
       "procedure": "تصدير عينة نحو 10 صفحات قابلة للتعديل؛ نقص الأصول الاختيارية لا يمنعها ويبلغ؛ لا خلط Read Sample مع A+.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-MKT-02",
@@ -1694,7 +1815,9 @@
       "procedure": "جزء جديد يحتفظ بالهوية المطلوبة دون حالات قديمة؛ تقرير تكرار دقيق/تشابه للمراجعة.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
       "status": "NOT_RUN",
-      "evidence": []
+      "evidence": [
+        "D01_FOUNDATION_REPORT.md"
+      ]
     },
     {
       "id": "AT-V6-MKT-03",
@@ -1715,8 +1838,10 @@
       "batch": "D09",
       "procedure": "تغيير أصل أو مقاس أو قاعدة يبطل النتائج المتأثرة؛ مهمة قديمة لا تستبدل الجديدة؛ الانتقال إلى الخطأ.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-QA-02",
@@ -1726,8 +1851,10 @@
       "batch": "D09",
       "procedure": "فحص ملفات PDF نفسها بأداة مستقلة؛ تسجيل التغطية لكل صفحة وأصل، لا ادعاء جمالية أو رؤية دون دليل.",
       "expected": "تحقق معيار القبول الأصلي مع تفسير تعارضات R02 المعتمدة",
-      "status": "NOT_RUN",
-      "evidence": []
+      "status": "PARTIAL",
+      "evidence": [
+        "tests/foundation.test.ts"
+      ]
     },
     {
       "id": "AT-V6-QA-03",
@@ -1751,5 +1878,17 @@
       "status": "NOT_RUN",
       "evidence": []
     }
-  ]
+  ],
+  "summary": {
+    "auditedAt": "2026-12-04T23:37:26.212Z",
+    "total": 159,
+    "counts": {
+      "PASS": 3,
+      "PARTIAL": 29,
+      "BLOCKED": 1,
+      "NOT_RUN": 126,
+      "FAIL": 0
+    },
+    "note": "Zero invented passes. Native desktop Chrome/Edge file:// execution and legacy ZIP source inspection are blocked in container (see BLOCKERS.md)."
+  }
 }

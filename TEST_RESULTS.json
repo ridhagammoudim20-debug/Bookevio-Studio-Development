@@ -1,0 +1,149 @@
+{
+  "product": "Bookevio Studio v1.0",
+  "blueprintRevision": "R02",
+  "batchScope": "D00-D01",
+  "executedAt": "2026-12-04T23:38:04Z",
+  "environment": {
+    "node": "v22.23.5",
+    "os": "linux",
+    "desktopBrowsersInstalled": [],
+    "referenceArchivesPresent": false
+  },
+  "gates": {
+    "D00": "NO_GO",
+    "D01": "NO_GO",
+    "D02_UNLOCKED": false
+  },
+  "commands": [
+    {
+      "name": "TypeScript Compilation & Web Production Build",
+      "command": "npm run build",
+      "status": "PASS",
+      "durationMs": 3960,
+      "artifacts": [
+        "dist/index.html (1.10 kB)",
+        "dist/assets/index-CCtelI8c.css (32.31 kB)",
+        "dist/assets/index-BQYoL9a4.js (772.29 kB)"
+      ]
+    },
+    {
+      "name": "Portable Single-File Build & Static Compliance Audit",
+      "command": "npm run build:portable",
+      "status": "PASS",
+      "durationMs": 3130,
+      "artifact": "dist-portable/index.html",
+      "bytes": 529199,
+      "sha256": "f8f6a966351e67e7caad9975c0c6740ed5988827906a551458a4f148f53b0c8e",
+      "staticChecks": {
+        "singleSelfContainedHtml": true,
+        "classicIifeScript": true,
+        "noEsModuleScripts": true,
+        "noExternalStylesheets": true,
+        "noExternalFontsOrCdns": true,
+        "noRuntimeFetchForLocalAssets": true
+      }
+    },
+    {
+      "name": "Automated Foundation Test Suite (Vitest + fake-indexeddb + jsdom)",
+      "command": "npm test -- --reporter=verbose",
+      "status": "PASS",
+      "total": 10,
+      "passed": 10,
+      "failed": 0,
+      "durationMs": 1780,
+      "cases": [
+        {
+          "suite": "Task 1: R02 Requirements Baseline Integrity",
+          "test": "reconciles all 159 requirements across traceability, test matrix, and merge map",
+          "status": "PASS",
+          "durationMs": 6
+        },
+        {
+          "suite": "Task 4: Storage Architecture, Persistence, Failure & Backup/Restore",
+          "test": "persists and reloads state cleanly using real IndexedDB object stores",
+          "status": "PASS",
+          "durationMs": 13
+        },
+        {
+          "suite": "Task 4: Storage Architecture, Persistence, Failure & Backup/Restore",
+          "test": "handles storage write failures explicitly without fake success and keeps last-known-good state",
+          "status": "PASS",
+          "durationMs": 2
+        },
+        {
+          "suite": "Task 4: Storage Architecture, Persistence, Failure & Backup/Restore",
+          "test": "round-trips workspace backups, portable projects, and knowledge libraries while rejecting tampered or future schemas",
+          "status": "PASS",
+          "durationMs": 7
+        },
+        {
+          "suite": "Task 4: Storage Architecture, Persistence, Failure & Backup/Restore",
+          "test": "deduplicates identical asset bytes without merging asset identities or auto-deleting shared blobs",
+          "status": "PASS",
+          "durationMs": 2
+        },
+        {
+          "suite": "Task 5 & 6: Project Isolation, Prompt Sync, SVG Security, QA & JobRunner",
+          "test": "isolates Cat and Puppy books completely during prompt rendering and updates",
+          "status": "PASS",
+          "durationMs": 2
+        },
+        {
+          "suite": "Task 5 & 6: Project Isolation, Prompt Sync, SVG Security, QA & JobRunner",
+          "test": "detects native pure SVG vs embedded raster SVG and strips active script payloads",
+          "status": "PASS",
+          "durationMs": 1
+        },
+        {
+          "suite": "Task 5 & 6: Project Isolation, Prompt Sync, SVG Security, QA & JobRunner",
+          "test": "enforces QA Go/No-Go gate, canonical page counts, and live spine calculation",
+          "status": "PASS",
+          "durationMs": 1
+        },
+        {
+          "suite": "Task 5 & 6: Project Isolation, Prompt Sync, SVG Security, QA & JobRunner",
+          "test": "validates JobRunner idempotency, state transitions, stale invalidation, and crash recovery",
+          "status": "PASS",
+          "durationMs": 1
+        },
+        {
+          "suite": "Task 3 & 6: Portable Build Static Audit & Headless DOM file:// Execution",
+          "test": "verifies dist-portable/index.html has zero ESM, zero external CDNs/fonts, zero cloud/AI deps, and boots in jsdom under a Unicode file:// URL",
+          "status": "PASS",
+          "durationMs": 576
+        }
+      ]
+    },
+    {
+      "name": "ESLint Static Validation",
+      "command": "npm run lint",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "blockedOrNotRunChecks": [
+    {
+      "id": "CHK-DESKTOP-FILE-CHROME-EDGE",
+      "relatedRequirements": ["V6-FND-02", "V6-FND-03", "V6-UX-02"],
+      "status": "BLOCKED",
+      "blockerId": "BLK-D01-01",
+      "reason": "Container lacks desktop Chrome/Edge/Chromium binaries; real browser offline file:// execution, zero-HTTP DevTools Network audit, real browser file:// IndexedDB persistence, and multi-tab lock testing could not execute."
+    },
+    {
+      "id": "CHK-LEGACY-ARCHIVE-SOURCE-INSPECTION",
+      "relatedRequirements": ["D00"],
+      "status": "BLOCKED",
+      "blockerId": "BLK-D00-01",
+      "reason": "The four historical reference ZIP archives are absent from the container workspace; extraction and line-by-line source inspection could not execute."
+    }
+  ],
+  "acceptanceMatrixSummary": {
+    "total": 159,
+    "PASS": 3,
+    "PARTIAL": 29,
+    "BLOCKED": 1,
+    "NOT_RUN": 126,
+    "FAIL": 0
+  }
+}

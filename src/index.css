@@ -3,9 +3,9 @@
 
 @layer base {
   :root {
-    --font-sans-latin: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    --font-sans-arabic: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
-    --font-mono-data: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --font-sans-latin: "Plus Jakarta Sans", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    --font-sans-arabic: "IBM Plex Sans Arabic", "Tajawal", "Cairo", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+    --font-mono-data: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, Menlo, monospace;
   }
 
   html[lang="ar"] body {
